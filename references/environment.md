@@ -2,7 +2,7 @@
 
 > 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
 
-更新时间：2026-11-25
+更新时间：2026-11-29
 
 ## 技能依赖
 
@@ -11,10 +11,7 @@
 | animate | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | beautify-github-readme | — | 引用 | GitHub oil-oil/beautify-github-readme › skills/beautify-github-readme | npx skills add oil-oil/beautify-github-readme --skill beautify-github-readme |
 | bilibili-skill | — | 只写步骤 | GitHub justinzm/bilibili_skill | npx skills add justinzm/bilibili_skill |
-| citycraft | — | 引用 | GitHub oil-oil/citycraft | npx skills add oil-oil/citycraft |
 | design-reference-library | 0.2.0 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
-| frontend-design | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
-| frontend-ui-engineering | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | image-gen | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | kdocs | — | 只写步骤 | 插件 kdocs | 安装插件 kdocs |
 | oil-art-landing | 0.34.5 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
@@ -25,13 +22,13 @@
 | oil-ppt | — | 引用 | GitHub oil-oil/oil-ppt › oil-ppt | npx skills add oil-oil/oil-ppt --skill oil-ppt |
 | oil-showcase | 0.3.0 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | oil-tone | — | 引用 | GitHub oil-oil/oil-tone › skills/oil-tone | npx skills add oil-oil/oil-tone --skill oil-tone |
-| oil-ui-pro | 0.34.5 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
+| oil-ui-pro | 0.34.9 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | oil-visual | — | 引用 | GitHub oil-oil/oil-visual | npx skills add oil-oil/oil-visual |
 | project-map | 0.2.0 | 引用 | GitHub hayou2002/project-map | npx skills add hayou2002/project-map |
 | review-animations | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | vibehub | — | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx skills add oil-oil/vibe-hub-skill --skill vibehub |
 | web-design-guidelines | 1.0.0 | 引用 | GitHub oil-oil/agent-skills › skills/web-design-guidelines | npx skills add oil-oil/agent-skills --skill web-design-guidelines |
-| wf-agent-team | 0.8.0 | 引用 | GitHub hayou2002/wf-agent-team | npx skills add hayou2002/wf-agent-team |
+| wf-agent-team | 0.18.0 | 引用 | GitHub hayou2002/wf-agent-team | npx skills add hayou2002/wf-agent-team |
 
 ## 自定义配置
 

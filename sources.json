@@ -4,7 +4,7 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-11-25",
+  "updated": "2026-11-29",
   "sources": [
     {
       "name": "animate",
@@ -70,48 +70,6 @@
       "credentials": "扫码登录；Cookie 与刷新令牌仅存 Windows 凭据管理器 codex/bilibili-research/session，不写入仓库或日志"
     },
     {
-      "name": "citycraft",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "oil-oil/citycraft",
-        "subpath": "",
-        "commit": "",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "citycraft"
-      },
-      "recorded": "2026-11-21",
-      "uses": "阶段 3-4：城市主题整页的视觉样板与完整制作",
-      "digest": "sha256:a994878b83653c8d81ca6f8809c6865bc0a963eb88a9ea768bc209ac7938f0c2",
-      "files": {
-        ".gitignore": "sha256:b52fa317b7e44ff1e7f35330daf12b7d1c41daab56b908c7f6bf2a9f048bd6d1",
-        "assets/clip-paths.css": "sha256:be00ecbe4322403ecb15236d1847ae8b837c8243046278ee77f3bfd82f09521d",
-        "assets/gsap-snippets.js": "sha256:d968dd99485fd9624f26431efa55b1c8074a248434f70283ee9fd210481c5074",
-        "assets/options-preview-template.html": "sha256:68b101298cfb2b9790ec6b0744215af61dc610f621f1a1bd3dfa0122ca24c836",
-        "assets/scripts/extract_variant.py": "sha256:5fbc5cef35daa77960989edb2299ba6caffd23081d5b97c5f8bb7b6e541fffe1",
-        "assets/scripts/get_city_tokens.py": "sha256:80655baaeef2cf55677026011b74d14c65fd6f2fb0e08565217c51d7da96edde",
-        "assets/scripts/receiver.py": "sha256:560dd810ba1589f5612a22f1dc1a78d88824d3f625d95a5561def83112c1cc93",
-        "assets/scripts/run_preview.ps1": "sha256:7131bb8f51e0e5e8dda825672d950b9c2c39835439f334930396715ba2f60acb",
-        "assets/scripts/run_preview.py": "sha256:b10d961da0f3694cd03a60ea0c5801704e4bd60e7e28e74b2fcd8b2c44586bcd",
-        "assets/sections/conversion-variants.html": "sha256:f1b083923564641f9645c1be8a149fe017c6b5b67f7e191d54265e9cd75aa7f6",
-        "assets/sections/features-variants.html": "sha256:5bfd808b1efd9976172ca54d2f89a067365af70caf4b70ee7647f94c9fbabdad",
-        "assets/sections/hero-variants.html": "sha256:c5b100f5ae05c0a549960bee0719671cab9ab9dd84086c3b9a29db6d02ee80b8",
-        "assets/sections/testimonial-variants.html": "sha256:adc99c26424b88370a858891324769ce98ef62a07674bf08a0e81975dcb14445",
-        "assets/style-preview-template.html": "sha256:f736e46d50597f06dcc48c1baacaa7d75f9c7e7264367c8612dc5be72c2edd3f",
-        "assets/textures.css": "sha256:3dee17dcc6bdac466ed9f4189d55bec9f56c32dd970360dfa030ebdde07cdfc5",
-        "evals/evals.json": "sha256:3fdff7c019cce7c894be5b0b61b41a1e385b5e6047fb7e1ad1551a31810d0ccf",
-        "README.md": "sha256:cbe76885b6067e321302b5453554a6be8e37cbecec836378886056aad4acb100",
-        "references/city-styles.md": "sha256:fbedc9a1ecd51ef090866f7f1a3af9dc00997eb9d94df1eb8c2407b4e093fefd",
-        "references/imagery-derivation.md": "sha256:24ded2d1c65494805913c73a2b2631ec3ae6acddf1c473e704096510d577bf4d",
-        "references/nav-catalog.md": "sha256:5ebb47d8edb57cf39a2d0ab17b048ab12102153c80c742ebde496ac086d50b84",
-        "references/preview-workflow.md": "sha256:d136567e7a104ddbbe0fd6e68ff6fdf75ffcbf034f5cea74ca29c47b990ea869",
-        "references/product-demo-hero.md": "sha256:2eed27115a448055486cad6b698e74d2da0a395475c17a7590aabaf8eae2c91e",
-        "SKILL.md": "sha256:1c4449d4051eb7d0b559625a1eb997e7e72748d9b20cc5b75d55d97d3414f26a",
-        "tests/test_preview_security.py": "sha256:08fc3b7cbf68a47084fdc309501c1fb71dc0680d0e9b18573d80937ec5896d8b"
-      }
-    },
-    {
       "name": "design-reference-library",
       "mode": "reference",
       "source": {
@@ -149,40 +107,6 @@
         "scripts/test_design_md.py": "sha256:2a5a324d4d779aec29a709b904c71fb69d4f7678b6b878bb2470c468075c3f09",
         "scripts/test_react_bits.py": "sha256:367fbaecc4c0a2d8cb880f623c0ceafbc97af94c8ce821a12b87437d2ff34c31",
         "SKILL.md": "sha256:2941ba44cc46122c9008aa9d42344da03c6f67122bb1c0611e47383bdcddf913"
-      }
-    },
-    {
-      "name": "frontend-design",
-      "mode": "reference",
-      "source": {
-        "kind": "local",
-        "label": "本机目录",
-        "root": "shared",
-        "rel": "frontend-design"
-      },
-      "recorded": "2026-11-25",
-      "uses": "阶段 3：全新视觉方向时补业务相关的设计原则、排版与模板感自查；不替代 oil-ui-pro",
-      "digest": "sha256:47fe54bd7cb793ad3f98ea946eff40cc4a8899516baf5d99bfce150fb62903a4",
-      "files": {
-        "LICENSE.txt": "sha256:eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
-        "SKILL.md": "sha256:b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8"
-      }
-    },
-    {
-      "name": "frontend-ui-engineering",
-      "mode": "reference",
-      "source": {
-        "kind": "local",
-        "label": "本机目录",
-        "root": "shared",
-        "rel": "frontend-ui-engineering"
-      },
-      "recorded": "2026-11-25",
-      "uses": "阶段 3、5-7：按需补组件组合、状态分层、响应式与可访问性检查；不替代 oil-frontend",
-      "digest": "sha256:5175677c8c8c14a2307ccebddceb66a6caba76f4d6a900ded4987391e03bb31f",
-      "files": {
-        "references/shared/accessibility-checklist.md": "sha256:290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
-        "SKILL.md": "sha256:f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a"
       }
     },
     {
@@ -600,5 +524,5 @@
       }
     }
   ],
-  "env_digest": "d87ee50e347ec26f914bccb7ae4ea8ae535bf58b1da64011cd5dffb20cbe3b60"
+  "env_digest": "78046ebe6e7fb3684fcc96bc2d0150dba8b63b4ce4403428a775e0db02622dd3"
 }
