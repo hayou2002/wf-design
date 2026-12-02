@@ -480,7 +480,7 @@
       },
       "recorded": "2026-12-02",
       "uses": "可选小队：中文阶段沟通、探索与设计分工、单切片执行、审查与长任务交接；每批获准后派遣",
-      "digest": "sha256:221552df01f5299513f571c1836bf771b09febc055a1d815c157489d777d7afd",
+      "digest": "sha256:41e720e67639faf21b45bce86db5e67c7d8168e045d373705c60862e3d00deeb",
       "files": {
         ".gitignore": "sha256:e0ac0c1739ae11953937bc94422ad5a44177151b84e430eaa09d41928fd8fd9b",
         "agents/Designer.toml": "sha256:42ac664f1dcc5bcb73b4e59c2a4ada8384750085046407927dba8a1aa1717385",
@@ -491,7 +491,7 @@
         "assets/agent-dashboard.html": "sha256:147dac7c1a3471e0554b9712507137aa8f9d743546f8d478a31a630bc83a6d9a",
         "assets/readme/hero.svg": "sha256:46ea9cf90a935465fb298ca221defb9b35f88e6bd607503150128c6f73533f08",
         "LICENSE": "sha256:f435b27ecc295bf62191ae26ea5eeb292c7cf864a15a52406fb38ff83c4c0c22",
-        "README.md": "sha256:4e71c03c3f3103e38b98e13a229858e43f8aaaf3f3ff1cad93cca7bc1a6d347b",
+        "README.md": "sha256:24430c2bf58be00a346fd16ac74e975135da8db59653010a040cc45c2e2750b8",
         "references/backends.md": "sha256:30256a538a23cdd5dc969c43b87412ea8b6ee41f6d849ef8b02659083f690a48",
         "references/communication.md": "sha256:4b9f3f7717736959527b2b64f32fcdeb3f3312097dc4d7b9d584be5716707e6e",
         "references/default-sentinel.toml.example": "sha256:efb17dab35669dfda8cdae704f790e655c93ac9bc7706a974022a87d5fab2067",
