@@ -2,7 +2,7 @@
 
 > 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
 
-更新时间：2026-11-29
+更新时间：2026-12-02
 
 ## 技能依赖
 
@@ -28,7 +28,7 @@
 | review-animations | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | vibehub | — | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx skills add oil-oil/vibe-hub-skill --skill vibehub |
 | web-design-guidelines | 1.0.0 | 引用 | GitHub oil-oil/agent-skills › skills/web-design-guidelines | npx skills add oil-oil/agent-skills --skill web-design-guidelines |
-| wf-agent-team | 0.18.0 | 引用 | GitHub hayou2002/wf-agent-team | npx skills add hayou2002/wf-agent-team |
+| wf-agent-team | 0.18.1 | 引用 | GitHub hayou2002/wf-agent-team | npx skills add hayou2002/wf-agent-team |
 
 ## 自定义配置
 

@@ -4,7 +4,7 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "sources": [
     {
       "name": "animate",
@@ -15,7 +15,7 @@
         "root": "shared",
         "rel": "animate"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "阶段 6：界面微交互先判断该不该动，再按项目规范实现；不用于视频",
       "digest": "sha256:b12ce8026c395cda0f94e0e22cb3209c063d419afd81b64c707f5b1b8eb02b78",
       "files": {
@@ -35,7 +35,7 @@
         "root": "library",
         "rel": "beautify-github-readme"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "阶段 6：README 配图、徽章与项目原生 SVG 视觉素材；公开展示投稿必须另行明确授权",
       "digest": "sha256:6d4818ed30aa1c4bb887f5a2b23e0081bdd37471c9bbeca8ed29cc16562ba8bd",
       "files": {
@@ -78,7 +78,7 @@
         "root": "codex",
         "rel": "design-reference-library"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "阶段 2：优先现成官方接口；仅四个本地适配器已验收，在线库按需读取选中条目，未核实来源只留链接",
       "digest": "sha256:83ab9949fb649a1a5228f90a6bfd2684e1079b8ac042b451cc17ed3f82c64653",
       "files": {
@@ -118,7 +118,7 @@
         "root": "shared",
         "rel": "image-gen"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 3-4：图片与视觉素材的本机生图/改图通道",
       "digest": "sha256:107891b34bfeaa0ce59cd4e36ac23b8e999b4c76c1254ef7e252f36d0663713e",
       "files": {
@@ -147,7 +147,7 @@
         "root": "codex",
         "rel": "oil-art-landing"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 2-4：艺术官网参考与首屏视觉样板；确认后交 oil-ui-pro 还原",
       "digest": "sha256:aaead8cfaf66bb9123ac8de8d3a54715652b240477558f43526bea189158424d",
       "file_count": 62
@@ -164,9 +164,9 @@
         "root": "library",
         "rel": "oil-frontend"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 4：应用与模块的交互、状态、响应式和交互动画实现",
-      "digest": "sha256:4b748f371552e661dee49326796d66bee9cf47def384f44808db0087abd8e9ee",
+      "digest": "sha256:c3c5fcb51f5fe966843c928c619e1fd0ef2224ba840b5f0e807f685df53474e6",
       "files": {
         ".gitignore": "sha256:32b2dd7912ea54e02bcb2d85d94ee2a1fe0e74675f20bbbabeb7823055acb249",
         "agents/openai.yaml": "sha256:445f72090d9209a6d471dff60c6ff57aec5a7014d3332b6dbfb5849259f22de8",
@@ -175,21 +175,18 @@
         "evals/evals.json": "sha256:315923b5a4d28a48fb6ac08096b883d6113ac78837b1fe9d80e7d4c68e39723e",
         "evals/triggers.json": "sha256:717eb923fff4dccd679152b2bb51f45814cbc4578e9383e8fd3265ee69855f72",
         "LICENSE": "sha256:d44a3ca218007a85d3be41a0b76553d746e42336c7a63c6c6687d2619199c3c4",
-        "README.md": "sha256:dabb0dc908db411f969d08a225bbde87e462072e425223a47043823e2b1311fa",
+        "README.md": "sha256:ceeb730c10d83dd2419b2afffbfa5ff1e39db2ab184f56ece35215d6fc9cc3fd",
         "references/automation-contract.md": "sha256:8c738af132f0a9078763f18a1e7d72a9ce84198ee89d5235abc2403143aefa15",
-        "references/collection-and-detail-contract.md": "sha256:0052a779b39730d1c2363c94ef6f7e89ccb598d828e59285c222dee923471532",
-        "references/component-contract.md": "sha256:97e7a07569a0a7a5e060a01ec4f7a3f48b2ab8501c11f78834c28c4b14d3d39e",
-        "references/information-and-action-contract.md": "sha256:4fa804987694d2486f60b132045fbe54237bfc6f99395b8cae32bbecd79f92f5",
-        "references/interaction-and-editing-contract.md": "sha256:b22da626a893fd28bae9494ecc86b98618cfc037b0b90b0717c8238a080373e3",
+        "references/component-contract.md": "sha256:8045255df6d70b73872ef3e9b7cf722e0774f71d63c6e868234f261c5584e9b8",
         "references/motion-performance-contract.md": "sha256:ff57beafd1ba1efe3420a28f28d5ad4cff515312dfa02e86e109219af7cb7256",
-        "references/overlay-contract.md": "sha256:5485bb28d2fdab0553b7294414b1467c4c329941858e915184476f2786428067",
-        "references/resource-recognition-contract.md": "sha256:05ec4f6a4905da27970ed8d73bdc700b091d09d6129accebfc865e67b8d92ab8",
+        "references/overlay-contract.md": "sha256:a36d6b5c09049633e3e167cfcad88c536ff09327b2810bf7cfb19d62fcbb40e0",
         "references/scope-and-state-integrity-contract.md": "sha256:79d9b3c3f71fea58594e4fe37528ceedf7bb29a89de5321a27c050f74c1967ae",
         "references/state-and-loading-contract.md": "sha256:85650d017185cb30c6dc803fa4478dfab0e10a40f596cdc4d653a5a91f9930c1",
-        "references/style-implementation-contract.md": "sha256:2eb85946434d165dd1470848576ff3d431806d682e76ed274c252a7e12666b8d",
-        "references/viewport-and-dialog-contract.md": "sha256:05bcc6f8725b74429f9e8a3b520433cf86ff41c4742cbbb368df425517a155f7",
+        "references/style-implementation-contract.md": "sha256:89fe5b9e2812b9c5506739eaba21ebaf5f95b28943277fa7acc68adc4be7b0d5",
+        "scripts/audit_layout.js": "sha256:b8f6c92c61aa50337e9a269054c79b90a1c4a1813873fa209870061695e4a110",
+        "scripts/check_layout.mjs": "sha256:b54bb32870b164274d46bea44b4526447849195bc93ed9fe6671bfd04a73acae",
         "scripts/recommend_once.py": "sha256:c0f2b51064f2395288c307c694ec633e92138d90d1ed20e1ed75ec7bf88f6089",
-        "SKILL.md": "sha256:802f70dd9d4171c0f3f3b3020b28b7d87786c8237fbe0ac58f6da02fbacc6a99"
+        "SKILL.md": "sha256:dc9970b222a2a1f1c82bc92f5a86b4121f74951a3bfd27c953cc7b54eb74274f"
       }
     },
     {
@@ -204,7 +201,7 @@
         "root": "library",
         "rel": "oil-html"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 3-4：用户点名 oil-html 风格时制作 HTML 分享文档",
       "digest": "sha256:7b9b05915abc7bb8bdd65cd17a5cb0e6cf1f0bc08faf4d378fdf8de606f9993b",
       "files": {
@@ -229,7 +226,7 @@
         "root": "library",
         "rel": "oil-icon"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 3-5：成套图标的样板、完整制作与一致性检查",
       "digest": "sha256:4bd799e1e4670c6c906a585feb291a70e40cc35a76bc3e9763b03f1977b89abb",
       "file_count": 91,
@@ -247,7 +244,7 @@
         "root": "library",
         "rel": "oil-motion"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 3-5：连续镜头与视频素材，以及素材的网页交互接入；不用于独立成片剪辑",
       "digest": "sha256:3094ace489b2ac33431995d5cd240535a8572a3b814cd4178afa1aec3403378e",
       "file_count": 86,
@@ -265,7 +262,7 @@
         "root": "library",
         "rel": "oil-ppt"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 3-4：16:9 HTML 演示的关键页样板与完整制作",
       "digest": "sha256:dd2367f3de6970830c67ba066e01f9d07f9b9d8432d988a0ed3c2666e1678bd4",
       "file_count": 71
@@ -279,7 +276,7 @@
         "root": "codex",
         "rel": "oil-showcase"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "阶段 6：用确定性本地脚本截取真实页面或组件，生成展示卡与离线总览",
       "digest": "sha256:1d99ed43e3e7a5b7284f3fe46c531d2264629f452f6da35367696418bef123b4",
       "files": {
@@ -311,13 +308,13 @@
         "root": "library",
         "rel": "oil-tone"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 1-5：面向读者的内容表达与交付前文案检查",
-      "digest": "sha256:5b49ffbc81b70d08acccf7c9e428d2ea003f667181f954af2091f69bec84e96d",
+      "digest": "sha256:ca2e32887a555776a9f6a950385a75d9bb8ccef9e4d5bc265c831a9d2e5dcb9b",
       "files": {
         "agents/openai.yaml": "sha256:bfa517852281b0de7d999938a99137fbd07d4517f558395919cdb8dc5d9e372b",
-        "scripts/tone_lint.py": "sha256:6dd67656a1475e5c5ebe3caf8ce4f135d22309a222ec19a91bb438f0ff483bda",
-        "SKILL.md": "sha256:4c41226e5abe9e50035ca2e4edb0615f41d1d9bcac1de2d166bb3265837ca059"
+        "scripts/tone_lint.py": "sha256:0d9fcd279888bf2d9e1956b10e29bee9d0e1363cd6b7cbe681612b9291592dde",
+        "SKILL.md": "sha256:731851f2c1d5fe01c8cc183b549ba8ab649bf77e019128691a67f3b9051ce0a9"
       }
     },
     {
@@ -329,9 +326,9 @@
         "root": "shared",
         "rel": "oil-ui-pro"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "阶段 3-4：设计契约、视觉方向与关键样板的主责技能",
-      "digest": "sha256:b9897b0cfcb658b1e5480b1566145bda0916b024e1571a9d40ae46737298169d",
+      "digest": "sha256:f6230ac96757ffe9f17e0951ef070e8e46c971911c436fdb9b6f9b17f23da268",
       "file_count": 157
     },
     {
@@ -346,7 +343,7 @@
         "root": "library",
         "rel": "oil-visual"
       },
-      "recorded": "2026-11-21",
+      "recorded": "2026-12-02",
       "uses": "阶段 3-5：解释图与透明插画的样板、完整制作与视觉检查",
       "digest": "sha256:05e766dda21aab4ebe936768316338b41e3c989f4e02a8f24c4643b4439af77f",
       "files": {
@@ -381,7 +378,7 @@
         "root": "library",
         "rel": "project-map"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "阶段 5：按需将页面地图和结构化项目状态渲染为可更新的项目导览",
       "digest": "sha256:cc5536191007d89ba3a5ffb946d36bf6a9e9e55d89cbcc53b21f6eeef286b06e",
       "files": {
@@ -420,7 +417,7 @@
         "root": "shared",
         "rel": "review-animations"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "阶段 7：存在界面动效时显式调用，输出问题、修复建议与通过或阻断结论",
       "digest": "sha256:c6d5179d7ea2e820428fe22149a3afb04896eb57ad73380b668b37017445067f",
       "files": {
@@ -440,7 +437,7 @@
         "root": "library",
         "rel": "vibehub"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "阶段 1-2：把模糊需求转成专业、可验收的表达，提供术语解释与 VibeHub 导航",
       "digest": "sha256:0fd2989d222e89745818d7e51876277be090cbf0f28e9e9e830ed36553494f7f",
       "files": {
@@ -462,7 +459,7 @@
         "root": "library",
         "rel": "web-design-guidelines"
       },
-      "recorded": "2026-11-13",
+      "recorded": "2026-12-02",
       "uses": "车道 ① 验收：可读性、可访问性与网页通用规范",
       "digest": "sha256:08e68b45423a19d2d357f8da7a3a05f28f6c45858450535fb35a94ce9ba2407a",
       "files": {
@@ -481,48 +478,62 @@
         "root": "library",
         "rel": "wf-agent-team"
       },
-      "recorded": "2026-11-25",
+      "recorded": "2026-12-02",
       "uses": "可选小队：中文阶段沟通、探索与设计分工、单切片执行、审查与长任务交接；每批获准后派遣",
-      "digest": "sha256:18b4772eddc8eb16f1f7f1a83bb2a25d876e7218e96d404ea682c3ac43ce2f2b",
+      "digest": "sha256:221552df01f5299513f571c1836bf771b09febc055a1d815c157489d777d7afd",
       "files": {
         ".gitignore": "sha256:e0ac0c1739ae11953937bc94422ad5a44177151b84e430eaa09d41928fd8fd9b",
-        "agents/Designer.toml": "sha256:e74d93a6c03d6591ce0d641e5c45d1d2e4045615f33a94c8e93043bbec31a115",
-        "agents/Executor.toml": "sha256:98155129c1c318681fa2d66f7eaf70ddc4ed24e0eae6ccbbd1e0f8e0f51c8c06",
-        "agents/ExpertAdvisor.toml": "sha256:7ae1b14ae57e84fc52899f8c67ae399421bec0c82e301505e7b962bad41fc6df",
+        "agents/Designer.toml": "sha256:42ac664f1dcc5bcb73b4e59c2a4ada8384750085046407927dba8a1aa1717385",
+        "agents/Executor.toml": "sha256:905632dbfaf3a4849ca937edd7b8f9d497bad397b321aa2575ed6805082cc489",
+        "agents/ExpertAdvisor.toml": "sha256:49a0594b533bd5f457d56f9f84aac3f842d483c3df47c145afbd2411020811dd",
         "agents/Explorer.toml": "sha256:c922a99183b7b95a298b4caf82106689cf53b70d9b805701bee20d6e1fd345af",
         "agents/Reviewer.toml": "sha256:56936ec99f36873925f12247c9b159076b620e0707493c6b5ad8f1b543306e31",
+        "assets/agent-dashboard.html": "sha256:147dac7c1a3471e0554b9712507137aa8f9d743546f8d478a31a630bc83a6d9a",
         "assets/readme/hero.svg": "sha256:46ea9cf90a935465fb298ca221defb9b35f88e6bd607503150128c6f73533f08",
         "LICENSE": "sha256:f435b27ecc295bf62191ae26ea5eeb292c7cf864a15a52406fb38ff83c4c0c22",
-        "README.md": "sha256:4e01e4c862cf063e49aeba6c1e09b9dddbfe6958e35e72c027bbdb725909768a",
-        "references/backends.md": "sha256:2fd1a6fc40c87a216d8ab53b3102530f45254c359e17892f26a4338d9baaebed",
-        "references/communication.md": "sha256:055266fc2573da5a5b06028131927d6a08c71c41fbc09b34dc95b825b9c7113b",
+        "README.md": "sha256:4e71c03c3f3103e38b98e13a229858e43f8aaaf3f3ff1cad93cca7bc1a6d347b",
+        "references/backends.md": "sha256:30256a538a23cdd5dc969c43b87412ea8b6ee41f6d849ef8b02659083f690a48",
+        "references/communication.md": "sha256:4b9f3f7717736959527b2b64f32fcdeb3f3312097dc4d7b9d584be5716707e6e",
         "references/default-sentinel.toml.example": "sha256:efb17dab35669dfda8cdae704f790e655c93ac9bc7706a974022a87d5fab2067",
-        "references/environment.md": "sha256:a3270c17997999ae15fa5dca7d4fe594ed7bab517f67ac2178f654453c8a43d5",
+        "references/environment.md": "sha256:3582a28400d990b74cbea695aa31e8df5069e9b716c25c096833e22c1b526bc2",
         "references/habits/README.md": "sha256:2bd7e45e46fdeb70140cbd3cb4a4a2a17e631f20d1e375c29b53d4dd0b117810",
-        "references/habits/teams.local.json": "sha256:3bc5700baee8ce9c1b1abc7479c98c0eb0f15ab3471a291d8c2e3571ec0ae697",
-        "references/habits.md": "sha256:1bdc401cd93d39d9408252b46e92bd6345f29c19e49158c823a6f8c4eabc3f84",
+        "references/habits/teams.local.json": "sha256:1120fd81b3d1cfc4ce7137a931b1531e19fcb58a1904266762658baed67b70ff",
+        "references/habits.md": "sha256:254d884dd0411d29f0d92e5d5ee2130c71cb07c2359b4e67ea02d5c30600c6f1",
         "references/kimi-mcp.md": "sha256:bb06d24a08ffca3f086e0a0dccf243f23e5f06eebd23a5104c734069ba0a6aa2",
-        "references/model-evidence.md": "sha256:8979e58dc8fe7fa312fbbcf29e7dc4a2dadffca94357ecfac2bf94e29ae43a65",
-        "references/playbook.md": "sha256:709290266da8c3cdbcdc7b23d7592a70bc8fa28cdf9069baa0015d178da6dfeb",
-        "references/project-management.md": "sha256:1fa8229b5f2005bce86d3c23ddcef3fc3cce95364a5f7c1736db3e1e97db73e2",
-        "references/roles.md": "sha256:013e3b78f19810576b16af684f2dd6a7f807db3dd73273f9d3b718825050a208",
-        "references/setup.md": "sha256:6ac47ec42d384a614b989a83cbeaed08784bee813fadb6eb3f8186c978bd93d4",
-        "references/sops/_template.md": "sha256:0b5f656d2bceabfb533a3c11b0f1e45e42eeec2f81c05e6be6fcc46ea5c211ce",
-        "references/sops/handoff.md": "sha256:10d968bcd69ae37f320d47427dd35f147b744c8c1ab92cea8eb1c350656c4ec5",
-        "references/sops/index.md": "sha256:41430c5e45aafc56aa39b2e4bfd110b6a79386d87da5e3bbce22249f07b52071",
-        "references/sops/vibecode.md": "sha256:602f6b93d34f51384cfe92cf3056b87d45adb4818a44a8eada031239d939ca97",
-        "references/teams.example.json": "sha256:eef9888e04be905462c7880ae63d5ac87df66e2a537e864c16bda362f7ebd05a",
-        "scripts/check_handoff.py": "sha256:f6b83ee86607eb8405c3127f5531cba628629246c827382f0cb9318e577df656",
+        "references/model-evidence.md": "sha256:04a4bdc3e29b8bd1a8b125840bb0c59d34732a15fe1105ebe8687f0eb587abc2",
+        "references/playbook.md": "sha256:e6d51defb4969d3636acafd237bfb9646cf91ab9f2f77ae328b5aa41ae56777c",
+        "references/project-management.md": "sha256:1f83a65762a5acacba0782dd9b29ac4855a1cb7299f5d3fdab48487622d2d133",
+        "references/roles.md": "sha256:0d199a2b3fefe1f29a484dc3b3bfb5f9791cb7918a2408559cadb741f6220425",
+        "references/setup.md": "sha256:c2cf8fd8fad8a24780aadce8b8602c7332b533fd27a02b9792402c1b193d8f10",
+        "references/sops/_template.md": "sha256:997128dd00aab016fa449cf7c34abc1d94bbcbaab787af19224554b4fd3d295b",
+        "references/sops/handoff.md": "sha256:81abb0260be06cca2dc6fd2fda01b0cf0b72408ee27d7e7cb4ad6379d9547053",
+        "references/sops/index.md": "sha256:350ebf5b932f61a15d566151488ed9c43d13b3c06d1359ea0274deb6eacfa005",
+        "references/sops/vibecode.md": "sha256:cf7264082f8fbacb16cb3a4fd57b9cba3072cf9b1f9b01dca50b1538395a0d44",
+        "references/teams.example.json": "sha256:50e7cf86e783ffa8b9fe07cf6b8a141194665fb514016bd51ceb5452ad25f559",
+        "scripts/agent_dashboard.py": "sha256:8128263157e65f26d858f221f73a6e0643e5551a2b7e0403c773b5a2d24e6a07",
+        "scripts/check_handoff.py": "sha256:78706b19a2f6769ae02f92de74f334ef05f7f4759e24ef91065ba4d5a9337af8",
         "scripts/ensure_agent_effort.py": "sha256:d23fb3df7a45a6163262e45f82da2a1151ca74622caa67455874e6cc85f10a6b",
         "scripts/ensure_kimi_mcp.py": "sha256:9738f92a59e91cb26827f2e40f5beeca73295a965d07c57e219f43a019f5409f",
-        "scripts/preflight.py": "sha256:268a3223963918118ee7428cb507bd8dcf91055b8a94b221f5f67aa5e2063b31",
-        "scripts/team_tools.py": "sha256:1ca790668292fbebc27fdd6f6afbe8841bbedbcba3af85a961374c4c677592fb",
-        "SKILL.md": "sha256:f3decfa5fafd984112b596d757ece0ab5b9c1742fbfcce2cbc065fe3045def0e",
-        "sources.json": "sha256:03a78d71942ad4679e08966837a8a9ea51fafbb86df3aa231f5afad07dc8a783",
+        "scripts/preflight.py": "sha256:6444dcd7c31ac063e9c1f69fd47022e5d74f97ea975132ddbb2076adbc946b43",
+        "scripts/team_tools.py": "sha256:2bc1fda3cf676ecb6865e873fddec42abacddda14c5e16fb70e2c508ca6e0f10",
+        "SKILL.md": "sha256:422ec77effdb3bbc0982c9e141c506dd739d5d4a4042c64870a61b30b8c6125d",
+        "sources.json": "sha256:eb44555ff96f44954c86b2675c8c99743114b8bbb7f2baf35bacba682be386ac",
         "tests/test_ensure_kimi_mcp.py": "sha256:36d26349dd83024d322d50fd4674f36a44dfd74a56559cfa2de7195f0e47e183",
-        "tests/test_team_tools.py": "sha256:7b4bd1dac541d2947337f78c96fc78b8abd7181343c53e921b5e672599fbd40b"
+        "tests/test_team_tools.py": "sha256:82a722e887b4a86346d571a2ada5ce0e1dc7b0c138d4d95a8a47e2d3e71a3e55"
       }
     }
   ],
-  "env_digest": "78046ebe6e7fb3684fcc96bc2d0150dba8b63b4ce4403428a775e0db02622dd3"
+  "env_digest": "7c862b565b25953de3c906d03e3771616673caa21fa00d531c00d5fcfc8120e3",
+  "scripts": [
+    {
+      "name": "design_check",
+      "purpose": "交付前设计产出自检，挑出占位、断链和明显阻断项",
+      "kind": "detector",
+      "lang": "python",
+      "entry": "scripts/design_check.py",
+      "test": "",
+      "target": "",
+      "last_verified": "2026-11-14"
+    }
+  ]
 }
