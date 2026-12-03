@@ -4,7 +4,7 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "sources": [
     {
       "name": "animate",
@@ -70,6 +70,42 @@
       "credentials": "扫码登录；Cookie 与刷新令牌仅存 Windows 凭据管理器 codex/bilibili-research/session，不写入仓库或日志"
     },
     {
+      "name": "clone-website",
+      "mode": "reference",
+      "source": {
+        "kind": "local",
+        "label": "本机目录",
+        "root": "codex",
+        "rel": "clone-website"
+      },
+      "recorded": "2026-12-04",
+      "uses": "阶段 2：有授权的参考站拆解与本地重建",
+      "digest": "sha256:f5a641f3b2e2d93017ee6abc5713e3ce62bd59249774388eb27e09a2c78cabed",
+      "files": {
+        "LICENSE": "sha256:0f10e1da67c105e6f02e831688607f0b7a276b965d3a6397217bdbdef0527e9d",
+        "references/framer-and-motion.md": "sha256:8bd6db68d678fb116b184a014b91aafefe45920ad441f21b3bb0b3444564e00c",
+        "references/inspection-guide.md": "sha256:43a46d952cf4f31405474d0d2416f8766d3e2f4bc5587b98504113bf4615c3b0",
+        "SKILL.md": "sha256:d2227c70d1c00e9023c41c2ba97e4afdc166d8587869165e0baa6c196e3b8d1b",
+        "SOURCE.md": "sha256:a0dd0166378097d40d427bca5bb74830f965126e83bf6e34c7ede4cf03aa1669"
+      }
+    },
+    {
+      "name": "data-visualization",
+      "mode": "reference",
+      "source": {
+        "kind": "local",
+        "label": "本机目录",
+        "root": "shared",
+        "rel": "data-visualization"
+      },
+      "recorded": "2026-12-04",
+      "uses": "阶段 2-5：数据图表选型与制作；与 oil-visual 的解释插画分开",
+      "digest": "sha256:46dd67f1d0e0200bb4f8a1f7eed91dfd98ee61df2ce032bb634935cd9170e238",
+      "files": {
+        "SKILL.md": "sha256:6745bf103619eaccfd35fbb7241b2016ab5deb9f181e8571996fa65c6860339a"
+      }
+    },
+    {
       "name": "design-reference-library",
       "mode": "reference",
       "source": {
@@ -108,6 +144,20 @@
         "scripts/test_react_bits.py": "sha256:367fbaecc4c0a2d8cb880f623c0ceafbc97af94c8ce821a12b87437d2ff34c31",
         "SKILL.md": "sha256:2941ba44cc46122c9008aa9d42344da03c6f67122bb1c0611e47383bdcddf913"
       }
+    },
+    {
+      "name": "diagram-design",
+      "mode": "reference",
+      "source": {
+        "kind": "local",
+        "label": "本机目录",
+        "root": "codex",
+        "rel": "diagram-design"
+      },
+      "recorded": "2026-12-04",
+      "uses": "阶段 3-5：架构图、流程图、时序、ER、桑基等 54 类 HTML/SVG 图表",
+      "digest": "sha256:df365e3d74659e65a7c6b04c848baf00c24f240e78d225fc9c8b4c39269f4768",
+      "file_count": 338
     },
     {
       "name": "image-gen",
@@ -523,7 +573,7 @@
       }
     }
   ],
-  "env_digest": "7c862b565b25953de3c906d03e3771616673caa21fa00d531c00d5fcfc8120e3",
+  "env_digest": "82e562af5a8287dd81fff62b68b243b851a3573b8018ee5127b7af32b86acaa6",
   "scripts": [
     {
       "name": "design_check",

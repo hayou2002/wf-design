@@ -2,16 +2,67 @@
 
 只在阶段 2 确实需要外部参考时读取。按真实任务选来源，不全量浏览；参考检索不是每个设计任务的必经步骤。
 
-## 四种资源不要混淆
+## 四种处置
 
-| 类型 | 用途 | 当前边界 |
+| 处置 | 含义 | 约束 |
 | --- | --- | --- |
-| 本地能力 Skill | 提供设计方法、工程规则或专项验收 | 已安装不等于每步都用；由主流程按需调用 |
-| 在线参考与接口 | 按任务搜索、选择并读取设计提示词、规范或素材 | 只读取选中条目；接口、费用和权限须先核实 |
-| 本地适配器 | 为特定官方来源提供发现、索引、验证或预览 | 当前仅有 Ant Design、APG、React Bits、DESIGN.md 四个试点 |
-| 仅链接来源 | 提供人工或 AI 的按需参考 | 未接入、未验证或受限，不声称已经可程序化调用 |
+| 安装 | 技能在本机，可被触发，由 `sources.json` 登记哈希 | 有明确的单一职责，不与 oil-* 抢同一件事 |
+| 提炼 | 只把规则或数值写进本工作流，原仓库作溯源 | 不复制主题包、模板和整段文案 |
+| 取样 | 不常驻；需要时读上游的单个文件或条目 | 一次最多取样 2 个，不整库下载 |
+| 仅链接 | 付费、受限、未验证或体量过大 | 只记入口、条件和许可，不假装可用 |
 
-OpenDesign 等在线库的目标使用方式是“搜索 → 选择 → 读取/下载选中条目 → 记录来源与许可”，不是整库镜像。OpenDesign 的真实按需接口与额度尚未核实，当前不得写成已接入能力。
+先本地 oil-*，再外部；同一职责只留一个主用。选路结果写进设计简报。
+
+## 已安装
+
+| 技能 | 来源与许可 | 用在哪 | 边界 |
+| --- | --- | --- | --- |
+| diagram-design | cathrynlavery/diagram-design，MIT，commit `8a6398c` | 阶段 3–5：架构图、流程图、时序、ER、桑基、甘特等 54 类 HTML/SVG 图表 | 新项目首次使用要过 style guide gate；Windows 用 `py -3` 跑 `scripts/self_check.py` |
+| clone-website | JCodesMore/ai-website-cloner-template，MIT，commit `14085f8` | 阶段 2：有授权的参考站拆解与本地重建 | 只装方法，不装 Next.js 模板工程；不复制品牌素材、文案和整站代码 |
+
+## 已提炼
+
+| 来源 | 提炼到 | 取了什么 | 没取什么 |
+| --- | --- | --- | --- |
+| Hallmark（Nutlope/hallmark，MIT） | [quality.md](quality.md) 的底线与方向 | 14 条 Floor、镜像测试、材料三栏、1280×800 首屏 | 50 套主题、英文文案、sloplint 流程 |
+| Jakub's Skills（jakubkrehel/skills，MIT） | [quality.md](quality.md) 的细节补遗 | 动效时长与弹簧、hover 门控、overscroll、图标描边、tabular-nums、图片描边 | 17 个子技能、排版与配色全文 |
+
+## 评估后不采用
+
+| 资源 | 原因 |
+| --- | --- |
+| UI UX Pro Max | 规则库是真实的 CSV（styles/colors/typography/charts/ux-guidelines），但与 oil-ui-pro 职责重叠；需要垂直行业配色或字体时按“取样”查单个表，不装成第二套主规则 |
+| Taste Skill | 9 条 House rules 质量高，但绑定 award-site（shader 只给 tech、hover 抬升 2px），与 oil-art-landing 的视觉系统冲突 |
+| Scroll World | 依赖 Monid/Higgsfield 付费生成（1080p 一条链约 $27），只在用户明确要 3D 飞行且接受成本时按链接使用 |
+| Frontend Slides | 16:9 HTML 预设与 oil-ppt 重叠；中文和正式 PPTX 交付仍走 oil-ppt，只在英文 bold keynote 时取样 |
+| Archify | 128MB、346 个模块；交互式架构图与 diagram-design、project-map 部分重叠，体量不划算 |
+| Google Stitch Skills | 需要 Stitch MCP 与 API Key，本机未配置，未验证 |
+
+## 模板怎么找
+
+不复制模板目录；每个技能自己的索引才是最新版本。先看索引，再打开一个具体文件，不整目录通读。
+
+| 需要 | 去哪里选 |
+| --- | --- |
+| 图表类型 | diagram-design 的 `SKILL.md` §3 visual-type guide，再读对应 `references/type-*.md`；示例在 `assets/example-*.html` |
+| 项目状态卡 | project-map 的 `recipes/` 选配方，再用 `templates/` 对应 HTML |
+| 演示页 | oil-ppt 的 `assets/starters`、`assets/starter` 与 `references/components.md` |
+| 界面方向与组件 | oil-ui-pro 的 `references/` 按任务选，先看 design-direction、existing-project、visual-polish |
+| 英文演示风格 | frontend-slides 的 `STYLE_PRESETS.md` 与 `bold-template-pack/`，只取样一个预设 |
+| 插画与解释图 | oil-visual 的 `examples/` 对照风格，不在工作流里复制图片 |
+
+## 冲突对与配额
+
+| 不能同时当主规则 | 处理 |
+| --- | --- |
+| Hallmark 主题 vs 项目 token | 项目 token 优先；Hallmark 只取底线 |
+| Taste House rules vs oil-art-landing | 不混用；只有 award-site 方向才考虑 Taste |
+| Scroll World vs 性能/成本预算 | 用户明确批准后才用，并写清加载与费用 |
+| diagram-design 默认皮肤 vs 品牌 | 先过 style guide gate，再画第一张图 |
+| Frontend Slides vs oil-ppt | 中文、正式交付用 oil-ppt；英文风格页才取样 |
+| UI UX Pro Max vs oil-ui-pro | 只做查询，不成为第二套主规则 |
+
+每个任务最多：1 个方向来源 + 1 个结构/模板来源 + 1 个动效来源。超出就说明为什么必须加，并记进设计契约。
 
 ## AI 先检索具体问题
 
@@ -20,7 +71,7 @@ py -3 <design-reference-library>/scripts/search_references.py "数据表格 筛�
 py -3 <design-reference-library>/scripts/search_references.py "抽屉和弹窗怎么选" --json
 ```
 
-优先返回具体设计模式、选择规则、验收点和官方示例；未命中时才返回候选来源，由 AI 继续查具体内容。默认用 `--json`，只向用户呈现最相关的 1–2 条及选择理由，不转发目录、整份 JSON 或库名列表。
+优先返回具体设计模式、选择规则、验收点和官方示例；未命中时才返回候选来源。默认用 `--json`，只向用户呈现最相关的 1–2 条及选择理由，不转发目录或整份 JSON。
 
 ## 参考顺序
 
@@ -33,36 +84,24 @@ py -3 <design-reference-library>/scripts/search_references.py "抽屉和弹窗�
 
 可下载源码只读分析，不自动执行第三方脚本。搜索入口与证据质量分开：优先定位官方原页，二手文章只作线索。
 
-## 重点知识与经验
+## 灵感库（仅链接）
 
-| 资源 | 适合参考 | 使用边界 |
+| 站点 | 用在哪 | 边界 |
 | --- | --- | --- |
-| [Oil Book：AI UI 设计](https://book.oiloil.org/articles/ai-ui-design) | 设计认知、参考筛选、真实截图评审与风格形成 | 方法参考，不代替当前项目事实 |
-| [Oil Book：长期开发复杂项目](https://book.oiloil.org/articles/agent-long-project-management) | 里程碑、并行分工、规范沉淀、测试与发版治理 | 作者实战复盘，不直接当普遍规则 |
-| [Oil Book：Vibe Coding 从零做网站](https://book.oiloil.org/articles/vibe-coding-website-from-scratch) | 从定位、视觉方向到真实网站上线的完整过程 | 个人网站案例，复杂业务需另做闭环 |
-| [Oil Book：长周期应用 Harness](https://book.oiloil.org/articles/harness-design-long-running-apps) | 把审美与真实浏览器操作变成验收标准 | 关键技术结论回到原始出处 |
-| [VibeHub](https://vibe-hub.org) | 设计、交互、开发与 Agent 术语的认知补全 | 词典不是设计系统；只链接真实匹配词条 |
+| Fontshare | 阶段 3 字体选择 | 免费商用，但以单款字体许可为准；不整库下载 |
+| 60fps.design | 阶段 4、6 微交互参考 | 只看行为与节奏，不下载视频或代码 |
+| cta.gallery | 阶段 3 CTA、定价、注册区 | 参考结构，不复制文案与品牌 |
+| footer.design | 阶段 3 页脚 | 同上 |
+| motionsites.ai | 阶段 4 3D 电影感落地页 | 付费提示词，不缓存、不转售 |
+| studio.motionsites.ai | 阶段 4 品牌化 3D | 付费工具，仅链接 |
 
-## 本地优先
+## 从 URL 逆向参考
 
-| 资源 | 适合参考 | 呈现方式 |
-| --- | --- | --- |
-| 项目现有设计体系 | 存量产品、品牌和组件 | 直接沿用，不重新找风格 |
-| design-reference-library | 具体组件、交互模式、选择规则与官方示例 | AI 检索并筛选最相关结果 |
-| oil-ui-pro | 后台、数据密集工作区、交互状态与规范 | 按领域读取对应入口 |
-| oil-art-landing | 艺术感品牌官网、多屏落地页 | 按本地目录选择锚点 |
+只提取结构：栅格、层级、间距、组件状态和交互节奏。
 
-## 外部参考状态
-
-| 资源 | 当前使用方式 | 未解决边界 |
-| --- | --- | --- |
-| Ant Design、APG、React Bits、DESIGN.md | 使用已有本地适配器与各自查询/验证入口 | APG 预览仍可能受限；DESIGN.md 无专属官方预览 |
-| OpenDesign | 目标为在线按需检索与读取 | 接口、登录、额度与价格未核实，不接为事实能力 |
-| Carbon、assistant-ui、Ant Design X | 调研发现官方 Skill/MCP/CLI 候选 | 尚未安装或接入；使用前重新核实费用与凭据 |
-| Aceternity、Uiverse、Anime.js、Base UI、Motion、Open Props | 按任务参考官方文档、归档或公开接口 | 不把调研候选当本地能力；许可与免费/Pro 范围分开 |
-| MotionSites、Showreel | 仅链接参考 | 付费、授权或 robots 限制，不缓存受限提示词、视频或帧 |
-
-需要查看完整调研证据时，读项目工作区的候选报告，不把调研总表直接交给设计用户。
+1. 用户必须对参考站有使用权或明确授权；不确定时只做文字与结构分析。
+2. 不下载或复用品牌标识、专有插画、字体文件和原文案；成品不得让读者误认成原站。
+3. 记录参考 URL、采集日期和提取项；像素级复刻需求单独确认授权后再做。
 
 ## 预览与许可
 
@@ -72,16 +111,18 @@ py -3 <design-reference-library>/scripts/search_references.py "抽屉和弹窗�
 4. 需要登录、付费、授权不明或接入成本过高的来源，及时止损，只保留链接。
 5. 无可靠预览时只保留文字参考，不用 AI 伪造界面截图。
 
-参考结构、决策依据可以学习；不复制品牌、专有素材或整页设计。`oil-art-landing` 负责视觉锚点，`oil-showcase` 只把已核实的真实素材编成展示材料。
+参考结构、决策依据可以学习；不复制品牌、专有素材或整页设计。
 
 ## 参考库维护
 
 只有用户明确要求扩充或修正参考库时才进行，不在普通设计任务中顺手抓网站。
 
-- 优先官方 Skill、MCP、CLI、API、registry、现成索引，再考虑成熟社区工具；不默认自写爬虫。
+- 先读候选仓库的 `SKILL.md` 与目录树，再决定是否下载；只下载要安装或提炼的，避免整库镜像。
+- 优先官方 Skill、MCP、CLI、API、registry，再考虑成熟社区工具；不默认自写爬虫。
 - 新来源先确认任务分类、调用契约、费用、许可与止损条件，再决定是否接入。
-- 复杂抓取、特殊页面结构和稳定截图需求不构成继续开发的理由；已有链接能满足参考时停止。
-- 新增或替换来源修改参考目录的登记，不重写 `wf-design` 主流程。
+- 榜单、星标只记录采集日期与口径；先读内容质量、许可证和依赖，不因热度直接接入。
+- 安装或提炼的来源记录 commit；升级单独开任务，不顺手更新。
+- 新增或替换来源只改这份索引与 `sources.json`，不重写 `wf-design` 主流程。
 
 ## 视频经验
 

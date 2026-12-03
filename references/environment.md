@@ -2,7 +2,7 @@
 
 > 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
 
-更新时间：2026-12-02
+更新时间：2026-12-04
 
 ## 技能依赖
 
@@ -11,7 +11,10 @@
 | animate | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | beautify-github-readme | — | 引用 | GitHub oil-oil/beautify-github-readme › skills/beautify-github-readme | npx skills add oil-oil/beautify-github-readme --skill beautify-github-readme |
 | bilibili-skill | — | 只写步骤 | GitHub justinzm/bilibili_skill | npx skills add justinzm/bilibili_skill |
+| clone-website | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
+| data-visualization | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | design-reference-library | 0.2.0 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
+| diagram-design | 2.6 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | image-gen | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | kdocs | — | 只写步骤 | 插件 kdocs | 安装插件 kdocs |
 | oil-art-landing | 0.34.5 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
