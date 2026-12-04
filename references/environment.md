@@ -31,7 +31,7 @@
 | review-animations | — | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | vibehub | — | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx skills add oil-oil/vibe-hub-skill --skill vibehub |
 | web-design-guidelines | 1.0.0 | 引用 | GitHub oil-oil/agent-skills › skills/web-design-guidelines | npx skills add oil-oil/agent-skills --skill web-design-guidelines |
-| wf-agent-team | 0.18.1 | 引用 | GitHub hayou2002/wf-agent-team | npx skills add hayou2002/wf-agent-team |
+| wf-agent-team | 0.0.1 | 引用 | GitHub hayou2002/wf-agent-team | npx skills add hayou2002/wf-agent-team |
 
 ## 自定义配置
 
@@ -44,9 +44,6 @@
 本清单不记录任何密钥值。需要你自行准备的项目：
 
 - bilibili-skill：扫码登录；Cookie 与刷新令牌仅存 Windows 凭据管理器 codex/bilibili-research/session，不写入仓库或日志
-- image-gen：默认无：走 MCP 的 magpie-image，不用另配 Key；也可以自己配置生图服务（自选）
-- oil-icon：默认无：生图走 MCP 的 magpie-image；也可以自己配置（自选），技能自带的 Key 配置页只在通道缺失时才用
-- oil-motion：AI 生成需要 ZenMux API Key，由技能配置页写入系统凭据库；纯本地处理不需要 Key
 
 ## 恢复步骤
 
