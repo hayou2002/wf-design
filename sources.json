@@ -514,7 +514,7 @@
       },
       "recorded": "2026-12-04",
       "uses": "可选小队：中文阶段沟通、探索与设计分工、单切片执行、审查与长任务交接；每批获准后派遣",
-      "digest": "sha256:aa5862afdadef065aae33a6e9ff80c2e88f53a5727511e1552c39efa469f69cc",
+      "digest": "sha256:d584ab7e7b3063bc8fb797c0f6b79fdeb3b30f10c4ca6cbf27c7cc69a767d790",
       "files": {
         "agents/Designer.toml": "sha256:42ac664f1dcc5bcb73b4e59c2a4ada8384750085046407927dba8a1aa1717385",
         "agents/Executor.toml": "sha256:905632dbfaf3a4849ca937edd7b8f9d497bad397b321aa2575ed6805082cc489",
@@ -522,7 +522,7 @@
         "agents/Explorer.toml": "sha256:c922a99183b7b95a298b4caf82106689cf53b70d9b805701bee20d6e1fd345af",
         "agents/Reviewer.toml": "sha256:56936ec99f36873925f12247c9b159076b620e0707493c6b5ad8f1b543306e31",
         "assets/agent-dashboard.html": "sha256:147dac7c1a3471e0554b9712507137aa8f9d743546f8d478a31a630bc83a6d9a",
-        "assets/readme/hero.svg": "sha256:1cdf061fa05b420974716000f5258547226c9633d2eb7d2028ce90c95efb70ec",
+        "assets/readme/hero.svg": "sha256:3d295c9554315ac0831afa2ee312f7d3d56ee1ed077dd1221f890756b2d4446a",
         "references/backends.md": "sha256:30256a538a23cdd5dc969c43b87412ea8b6ee41f6d849ef8b02659083f690a48",
         "references/communication.md": "sha256:4b9f3f7717736959527b2b64f32fcdeb3f3312097dc4d7b9d584be5716707e6e",
         "references/constraints.md": "sha256:228cf0cb1ea9895eb05a45f74eccb8ac1f2e5ff60aa628ad9e9d9f741f9313f2",
