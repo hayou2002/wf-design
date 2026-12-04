@@ -1,39 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">wf-design 工作流示意</title>
-  <desc id="hero-desc">没设计基础也能参与：先定契约，再确认样板；复杂项目按切片制作、逐片验收</desc>
-  <defs>
-    <clipPath id="frame"><rect width="1200" height="460" rx="28"/></clipPath>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#D8D0C1" opacity="0.42"/></pattern>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="460" fill="#F6F2E9"/>
-    <rect width="1200" height="460" fill="url(#dots)"/>
-    <path d="M0 404 C 180 374, 340 430, 540 406 S 900 372, 1200 412 L1200 460 L0 460 Z" fill="#EEE7DA" opacity="0.72"/>
-
-    <rect x="62" y="56" width="236" height="32" rx="16" fill="#E7ECE5"/>
-    <circle cx="80" cy="72" r="4.5" fill="#2F5D50"/>
-    <text x="94" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="650" letter-spacing="1.5" fill="#2F5D50">WORKFLOW · 设计</text>
-
-    <text x="60" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="62" font-weight="760" letter-spacing="-1.6" fill="#2B2822">wf-design</text>
-    <text x="62" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="27" font-weight="520" fill="#47423B">没设计基础也能参与：先定契约，再确认样板</text>
-    <text x="62" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="27" font-weight="520" fill="#47423B">复杂项目按切片制作、逐片验收</text>
-    <text x="62" y="286" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#777064">事实、建议、待核实分开</text>
-    <rect x="62" y="316" width="158" height="44" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/><circle cx="80" cy="338" r="4" fill="#2F5D50"/><text x="92" y="343" font-size="14" font-weight="600" fill="#47423B">真实画面</text><rect x="232" y="316" width="158" height="44" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/><circle cx="250" cy="338" r="4" fill="#2F5D50"/><text x="262" y="343" font-size="14" font-weight="600" fill="#47423B">一个主技能</text><rect x="402" y="316" width="158" height="44" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/><circle cx="420" cy="338" r="4" fill="#2F5D50"/><text x="432" y="343" font-size="14" font-weight="600" fill="#47423B">分批验收</text>
-    <text x="62" y="416" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#8A8377">v0.0.1 · 2026-12-04 · 先计划 · 再执行 · 有证据才交付</text>
-
-    <rect x="666" y="38" width="490" height="384" rx="20" fill="#F1ECE2" stroke="#DAD2C5"/>
-    <rect x="667" y="39" width="488" height="53" rx="19" fill="#FFFDF8"/>
-    <rect x="667" y="74" width="488" height="18" fill="#FFFDF8"/>
-    <rect x="690" y="50" width="30" height="30" rx="9" fill="#2F5D50"/>
-    <path d="M699 58h12v14h-12z M702 61h6 M702 65h6 M702 69h4" stroke="#FFFDF8" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-    <text x="732" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#2B2822">wf-design</text>
-    <circle cx="1040" cy="65" r="3" fill="#2F5D50"/>
-    <text x="1050" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#777064">v0.0.1</text>
-
-    <rect x="690" y="104" width="442" height="32" rx="16" fill="#FFFDF8" stroke="#DAD2C5"/>
-    <text x="708" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#8A8377">当前阶段</text>
-    <text x="778" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#2F5D50">核验事实</text>
-    <rect x="690" y="152" width="442" height="44" rx="10" fill="#FFFDF8" stroke="#DDD5C8"/><circle cx="714" cy="174" r="12" fill="#E7ECE5"/><text x="714" y="179" font-size="12" font-weight="700" text-anchor="middle" fill="#2F5D50">1</text><text x="738" y="179" font-size="15" font-weight="600" fill="#47423B">分档选路</text><text x="1116" y="179" font-size="12" text-anchor="end" fill="#8A8377">步骤</text><rect x="690" y="202" width="442" height="44" rx="10" fill="#FFFDF8" stroke="#DDD5C8"/><circle cx="714" cy="224" r="12" fill="#E7ECE5"/><text x="714" y="229" font-size="12" font-weight="700" text-anchor="middle" fill="#2F5D50">2</text><text x="738" y="229" font-size="15" font-weight="600" fill="#47423B">核验事实</text><text x="1116" y="229" font-size="12" text-anchor="end" fill="#8A8377">步骤</text><rect x="690" y="252" width="442" height="44" rx="10" fill="#FFFDF8" stroke="#DDD5C8"/><circle cx="714" cy="274" r="12" fill="#E7ECE5"/><text x="714" y="279" font-size="12" font-weight="700" text-anchor="middle" fill="#2F5D50">3</text><text x="738" y="279" font-size="15" font-weight="600" fill="#47423B">设计契约</text><text x="1116" y="279" font-size="12" text-anchor="end" fill="#8A8377">步骤</text><rect x="690" y="302" width="442" height="44" rx="10" fill="#FFFDF8" stroke="#DDD5C8"/><circle cx="714" cy="324" r="12" fill="#E7ECE5"/><text x="714" y="329" font-size="12" font-weight="700" text-anchor="middle" fill="#2F5D50">4</text><text x="738" y="329" font-size="15" font-weight="600" fill="#47423B">方向样板</text><text x="1116" y="329" font-size="12" text-anchor="end" fill="#8A8377">步骤</text><rect x="690" y="352" width="442" height="44" rx="10" fill="#FBF3DD" stroke="#D9A441"/><circle cx="714" cy="374" r="12" fill="#F3E9C8"/><text x="714" y="379" font-size="12" font-weight="700" text-anchor="middle" fill="#8A4D0C">5</text><text x="738" y="379" font-size="15" font-weight="600" fill="#47423B">三层验收</text><text x="1116" y="379" font-size="12" text-anchor="end" fill="#8A8377">交付</text>
-    <text x="690" y="410" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8A8377">workflow · constrained · file-governed</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">wf-design：先选参考，再确认样板</title>
+  <desc id="desc">给没有设计基础的人一条能参与、能确认、能验收的设计工作流：选择参考，确认关键样板，再完成成品。</desc>
+  <rect width="1200" height="340" rx="24" fill="#F7F5F0"/>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <text x="64" y="88" font-size="62" font-weight="700" fill="#20231F">wf-design</text>
+    <text x="66" y="128" font-size="23" fill="#62675E">先选参考，再确认样板，最后完整制作</text>
+    <path d="M66 160H442" stroke="#C8C9C1"/>
+    <text x="66" y="200" font-size="20" fill="#62675E">给没有设计基础的人，一条能参与、</text>
+    <text x="66" y="232" font-size="20" fill="#62675E">能确认、能验收的设计工作流。</text>
+    <rect x="66" y="270" width="146" height="30" rx="15" fill="#E2E8D9"/>
+    <text x="84" y="291" font-size="18" fill="#43513B">参考驱动</text>
+  </g>
+  <g transform="translate(520 44)" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <text x="0" y="20" font-size="19" fill="#62675E">01 选择参考</text>
+    <g transform="translate(0 38)">
+      <rect width="82" height="82" rx="8" fill="#E3E0D8"/>
+      <rect x="94" width="82" height="82" rx="8" fill="#D7DDD0" stroke="#43513B" stroke-width="3"/>
+      <rect x="188" width="82" height="82" rx="8" fill="#E7E1D5"/>
+      <path d="M12 60L32 40L50 54L70 28" fill="none" stroke="#9B9D94" stroke-width="3"/>
+      <circle cx="135" cy="41" r="22" fill="#89967C"/>
+      <path d="M106 68H164" stroke="#43513B" stroke-width="4"/>
+      <path d="M200 60L222 42L240 52L258 28" fill="none" stroke="#B4A58F" stroke-width="3"/>
+      <circle cx="170" cy="102" r="13" fill="#43513B"/>
+      <path d="M164 102L169 107L177 96" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    </g>
+    <path d="M282 79H306" stroke="#8A8D84" stroke-width="2"/>
+    <path d="M299 72L307 79L299 86" fill="none" stroke="#8A8D84" stroke-width="2"/>
+    <text x="322" y="20" font-size="19" fill="#62675E">02 确认样板</text>
+    <rect x="322" y="38" width="142" height="82" rx="8" fill="#FFFFFF" stroke="#C8C9C1"/>
+    <rect x="336" y="52" width="56" height="8" rx="4" fill="#43513B"/>
+    <rect x="336" y="70" width="108" height="5" rx="2" fill="#D7D8D1"/>
+    <rect x="336" y="82" width="82" height="5" rx="2" fill="#D7D8D1"/>
+    <rect x="336" y="96" width="44" height="14" rx="7" fill="#89967C"/>
+    <path d="M476 79H500" stroke="#8A8D84" stroke-width="2"/>
+    <path d="M493 72L501 79L493 86" fill="none" stroke="#8A8D84" stroke-width="2"/>
+    <text x="516" y="20" font-size="19" fill="#62675E">03 完整成品</text>
+    <g transform="translate(516 38)">
+      <rect width="100" height="82" rx="8" fill="#43513B"/>
+      <rect x="10" y="12" width="80" height="12" rx="3" fill="#D7DDD0"/>
+      <rect x="10" y="34" width="36" height="36" rx="4" fill="#89967C"/>
+      <path d="M56 40H88M56 51H82M56 62H88" stroke="#AEB9A5" stroke-width="4"/>
+    </g>
+    <path d="M0 154H616" stroke="#C8C9C1"/>
+    <text x="0" y="190" font-size="20" fill="#20231F">参考不是成品 · 样板不是全站</text>
+    <text x="0" y="224" font-size="18" fill="#62675E">两次确认，把大修改留在成本最低的时候</text>
   </g>
 </svg>
