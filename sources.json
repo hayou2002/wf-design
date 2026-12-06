@@ -4,7 +4,7 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sources": [
     {
       "name": "animate",
@@ -186,6 +186,43 @@
       "file_count": 337
     },
     {
+      "name": "draw-ui",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "oil-oil/draw-ui",
+        "subpath": "",
+        "commit": "0bfd1fd195e7ee1ed5f46eeee642c58fd5e634e5",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "draw-ui"
+      },
+      "recorded": "2026-12-07",
+      "uses": "阶段 4、6：成图设计稿（App、后台、游戏界面、完整落地页）与按设计稿/截图还原 HTML·CSS·小程序",
+      "digest": "sha256:3f617b5327e843d743e584ea0e4fa00e51c2c9c04324d6bfb83e13e0311c445d",
+      "file_count": 71
+    },
+    {
+      "name": "frontend-design",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "anthropics/skills",
+        "subpath": "",
+        "commit": "",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "frontend-design"
+      },
+      "recorded": "2026-12-07",
+      "uses": "阶段 3-4：避免模板化的视觉方向、字体与首屏取舍（方向输入）",
+      "digest": "sha256:47fe54bd7cb793ad3f98ea946eff40cc4a8899516baf5d99bfce150fb62903a4",
+      "files": {
+        "LICENSE.txt": "sha256:eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
+        "SKILL.md": "sha256:b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8"
+      }
+    },
+    {
       "name": "image-gen",
       "mode": "bundle",
       "source": {
@@ -253,8 +290,8 @@
         "root": "library",
         "rel": "oil-frontend"
       },
-      "recorded": "2026-12-04",
-      "uses": "阶段 4：应用与模块的交互、状态、响应式和交互动画实现",
+      "recorded": "2026-12-07",
+      "uses": "阶段 5-6：把已确认方向落成前端代码——组件与归属、Token/样式工程、数据流与异步竞态、弹层定位、动效性能、最小测试门禁",
       "digest": "sha256:c06f3f53ac2fc532875a7e644bcba6d202cd01824a7f3c77088137b3799c518c",
       "files": {
         "agents/openai.yaml": "sha256:445f72090d9209a6d471dff60c6ff57aec5a7014d3332b6dbfb5849259f22de8",
@@ -609,7 +646,7 @@
       }
     }
   ],
-  "env_digest": "a0b194a21a18d676d09e8e8120cff9281c6e573550594aa568d0c19d8a4fb862",
+  "env_digest": "f7a65d0159f2fcdefc094d77a58ee423e12a29d3eed93a035b534a5008380ad4",
   "scripts": [
     {
       "name": "design_check",
@@ -652,6 +689,11 @@
       "date": "2026-12-04",
       "version": "0.0.1",
       "reason": "审阅盖章：2026-12-04 版本体系统一重置为 0.0.1；内容审阅沿用本轮结论"
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.1.0",
+      "reason": "接入 draw-ui、oil-frontend、frontend-design：新增「按内容分派」与选路条目，明确阶段 3-6 分工"
     }
   ],
   "schema": 2,

@@ -2,7 +2,7 @@
 
 > 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
 
-更新时间：2026-12-06
+更新时间：2026-12-07
 
 ## 开工前自检
 
@@ -24,10 +24,12 @@
 | data-visualization | 93a4bd1e3f6d | 引用 | GitHub anthropics/knowledge-work-plugins › data/skills/data-visualization | npx --yes skills add anthropics/knowledge-work-plugins --skill data-visualization | 阶段 2-5：数据图表选型与制作；与 oil-visual 的解释插画分开 |
 | design-reference-library | 0.2.0 | 内置 | 内置副本 | 随工作流内置（vendor/design-reference-library） | 阶段 2：优先现成官方接口；仅四个本地适配器已验收，在线库按需读取选中条目，未核实来源只留链接 |
 | diagram-design | 2.6 | 引用 | GitHub cathrynlavery/diagram-design › skills/diagram-design | npx --yes skills add cathrynlavery/diagram-design --skill diagram-design | 阶段 3-5：架构图、流程图、时序、ER、桑基等 54 类 HTML/SVG 图表 |
+| draw-ui | — | 引用 | GitHub oil-oil/draw-ui | npx --yes skills add oil-oil/draw-ui | 阶段 4、6：成图设计稿（App、后台、游戏界面、完整落地页）与按设计稿/截图还原 HTML·CSS·小程序 |
+| frontend-design | — | 引用 | GitHub anthropics/skills | npx --yes skills add anthropics/skills | 阶段 3-4：避免模板化的视觉方向、字体与首屏取舍（方向输入） |
 | image-gen | — | 内置 | 内置副本 | 随工作流内置（vendor/image-gen） | 阶段 3-4：图片与视觉素材的本机生图/改图通道 |
 | kdocs | — | 只写步骤 | 插件 kdocs | 安装插件 kdocs | 阶段 4-5：在线协作文档制作与交付；由插件提供 |
 | oil-art-landing | 0.34.5 | 引用 | https://ui.oiloil.org | npx github:oil-oil/oil-cli install oil-ui-pro | 阶段 2-4：艺术官网参考与首屏视觉样板；确认后交 oil-ui-pro 还原 |
-| oil-frontend | — | 引用 | GitHub oil-oil/oil-frontend | npx --yes skills add oil-oil/oil-frontend | 阶段 4：应用与模块的交互、状态、响应式和交互动画实现 |
+| oil-frontend | — | 引用 | GitHub oil-oil/oil-frontend | npx --yes skills add oil-oil/oil-frontend | 阶段 5-6：把已确认方向落成前端代码——组件与归属、Token/样式工程、数据流与异步竞态、弹层定位、动效性能、最小测试门禁 |
 | oil-html | — | 引用 | GitHub oil-oil/oil-html | npx --yes skills add oil-oil/oil-html | 阶段 3-4：用户点名 oil-html 风格时制作 HTML 分享文档 |
 | oil-icon | — | 引用 | GitHub oil-oil/oil-icon | npx --yes skills add oil-oil/oil-icon | 阶段 3-5：成套图标的样板、完整制作与一致性检查 |
 | oil-motion | e89f2344c6f5 | 引用 | GitHub oil-oil/oil-motion | npx --yes skills add oil-oil/oil-motion | 阶段 3-5：连续镜头与视频素材，以及素材的网页交互接入；不用于独立成片剪辑 |
