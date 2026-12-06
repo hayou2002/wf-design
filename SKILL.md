@@ -9,6 +9,7 @@ metadata:
 # 设计工作流
 
 让没有设计基础的人看懂当前决定、进度和结果。工作流只负责选路、质量门和验收；具体方法留在专项技能本体，不在这里复制。
+> 开工先跑 `py -3 scripts/check_deps.py --bootstrap`：齐全只回一行，缺项按提示装；之后不重复全量检查，真正缺依赖时跑 `--need 名字`。
 
 ## 先分档
 
@@ -128,3 +129,4 @@ HTML 分享文档只在用户点名 oil-html 风格时使用；普通网页走�
 - 经验：[habits](references/habits.md)。
 - 参考：[参考资源索引](references/references-library.md)。
 - 依赖：[environment](references/environment.md)。
+- 内置副本：[design-reference-library](vendor/design-reference-library/ENTRY.md)、[image-gen](vendor/image-gen/ENTRY.md)；正文提到同名技能时直接读这里。

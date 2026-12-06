@@ -1,0 +1,6 @@
+# WAI-ARIA APG pilot (Python 3.11+)
+markdownify==1.2.4
+beautifulsoup4==4.15.0
+
+# Preview only
+Pillow==13.0.0

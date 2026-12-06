@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-25",
+  "patterns": [
+    {
+      "id": "drawer-or-modal",
+      "title": "抽屉与模态弹窗怎么选",
+      "kind": "overlay_pattern",
+      "categories": ["navigation", "overlay", "forms"],
+      "aliases": ["drawer", "sheet", "flyout", "tray", "modal", "dialog", "popup", "抽屉", "侧栏", "弹窗", "模态"],
+      "problem": "连续编辑、补充详情、查看上下文或必须确认的决策，应放在哪一种覆盖层。",
+      "decision_rules": [
+        "需要保留页面位置并连续处理相邻内容时，优先比较抽屉；复杂独立流程不强行塞入窄侧栏。",
+        "必须中断并明确决策、内容短小且独立时，比较模态弹窗；不要默认所有表单都用弹窗。",
+        "移动端小屏全屏面板要重新验收，不把桌面侧栏机械缩小。"
+      ],
+      "verify": ["触发与关闭", "键盘焦点与返回", "Esc 与遮罩", "未保存内容", "窄屏宽度与滚动", "连续编辑下一条"],
+      "references": [
+        {
+          "name": "Ant Design Drawer",
+          "url": "https://ant.design/components/drawer",
+          "role": "implementation_example",
+          "focus": "侧边面板的尺寸、位置、附加内容和操作区",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "Ant Design Modal",
+          "url": "https://ant.design/components/modal",
+          "role": "implementation_example",
+          "focus": "确认、异步关闭、上下文保持与信息展示",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "WAI-ARIA Modal Dialog Pattern",
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+          "role": "accessibility_contract",
+          "focus": "焦点进入、焦点约束、关闭与焦点返回",
+          "license": "W3C Document License",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "Component Gallery Drawer",
+          "url": "https://component.gallery/components/drawer/",
+          "role": "cross_system_comparison",
+          "focus": "不同设计系统的 Drawer、Sheet、Flyout 实现",
+          "license": "Unknown; reference only",
+          "verified_at": "2026-11-25"
+        }
+      ],
+      "status": "verified",
+      "last_verified": "2026-11-25"
+    },
+    {
+      "id": "data-table-actions",
+      "title": "数据表格的筛选、行操作与批量操作",
+      "kind": "data_display_pattern",
+      "categories": ["data-display", "forms", "workspace"],
+      "aliases": ["table", "data table", "grid", "filter", "bulk actions", "row actions", "表格", "数据表格", "筛选", "批量操作", "行操作"],
+      "problem": "高密度列表怎样支持比较、定位、筛选、单条处理和多选批处理，而不把每行变成大卡片。",
+      "decision_rules": [
+        "先确定主要比较列与唯一标识，再安排筛选和动作；不要把所有字段平铺成默认列。",
+        "筛选条件、已选数量、批量作用范围与清空选择必须可见；跨页选择要单独定义。",
+        "行内动作与详情入口避免争夺同一次点击；危险批量操作必须有明确对象与结果反馈。"
+      ],
+      "verify": ["长文本与空值", "固定列与横向滚动", "筛选后计数", "选择与跨页", "加载与空结果", "批量执行中和部分失败", "窄屏信息优先级"],
+      "references": [
+        {
+          "name": "Ant Design Table",
+          "url": "https://ant.design/components/table",
+          "role": "implementation_example",
+          "focus": "筛选、选择、固定列、展开行、分页与空表格",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "Component Gallery Table",
+          "url": "https://component.gallery/components/table/",
+          "role": "cross_system_comparison",
+          "focus": "不同设计系统的数据密度、列组织与行结构",
+          "license": "Unknown; reference only",
+          "verified_at": "2026-11-25"
+        }
+      ],
+      "status": "verified",
+      "last_verified": "2026-11-25"
+    },
+    {
+      "id": "loading-empty-error",
+      "title": "加载、无数据、无结果与请求失败",
+      "kind": "feedback_pattern",
+      "categories": ["feedback", "data-display", "accessibility"],
+      "aliases": ["loading", "skeleton", "spinner", "empty state", "no results", "error state", "加载", "骨架屏", "空状态", "无数据", "无结果", "失败"],
+      "problem": "首次加载、局部刷新、真实为零、没有匹配结果和读取失败需要可区分，不能用同一张空白页。",
+      "decision_rules": [
+        "已有内容刷新时保留上下文；首次加载可用骨架表达预期结构，但不能假装已经取得数据。",
+        "无数据与筛选无结果要分别给出下一步；失败状态要说明能否重试及已有数据是否仍可用。",
+        "未知、权限不足、接口未接入不能显示为真实 0。"
+      ],
+      "verify": ["首次加载", "局部刷新", "真实空集合", "筛选无结果", "请求失败", "权限不足", "重试与恢复", "读屏状态通知"],
+      "references": [
+        {
+          "name": "Ant Design Skeleton",
+          "url": "https://ant.design/components/skeleton",
+          "role": "implementation_example",
+          "focus": "结构化占位与局部加载",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "Ant Design Empty",
+          "url": "https://ant.design/components/empty",
+          "role": "implementation_example",
+          "focus": "空内容展示与可配置说明",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "Component Gallery Empty State",
+          "url": "https://component.gallery/components/empty-state/",
+          "role": "cross_system_comparison",
+          "focus": "不同系统的空状态内容和后续动作",
+          "license": "Unknown; reference only",
+          "verified_at": "2026-11-25"
+        }
+      ],
+      "status": "verified",
+      "last_verified": "2026-11-25"
+    },
+    {
+      "id": "navigation-app-shell",
+      "title": "后台导航与页面骨架",
+      "kind": "layout_pattern",
+      "categories": ["navigation", "layout", "workspace"],
+      "aliases": ["app shell", "sidebar", "navigation", "menu", "breadcrumbs", "后台导航", "侧边导航", "页面骨架", "菜单", "面包屑"],
+      "problem": "多页面工作台怎样组织主导航、当前位置、二级入口和主工作区，避免每页独立发明导航。",
+      "decision_rules": [
+        "先按用户任务确定一级入口和页面关系，再决定侧栏、顶栏或组合导航。",
+        "当前位置、返回路径、折叠状态与权限导致的入口缺失必须一致。",
+        "窄屏优先保留当前任务和主导航入口，不压缩整个桌面工作区。"
+      ],
+      "verify": ["当前页标识", "层级与返回", "折叠与展开", "键盘导航", "无权限入口", "窄屏导航", "主内容最小宽度"],
+      "references": [
+        {
+          "name": "Ant Design Layout",
+          "url": "https://ant.design/components/layout",
+          "role": "implementation_example",
+          "focus": "页面区域、侧边栏与响应式布局",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "Ant Design Menu",
+          "url": "https://ant.design/components/menu",
+          "role": "implementation_example",
+          "focus": "导航层级、折叠、选中与展开状态",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        }
+      ],
+      "status": "verified",
+      "last_verified": "2026-11-25"
+    },
+    {
+      "id": "form-validation",
+      "title": "复杂表单分组、校验与提交反馈",
+      "kind": "form_pattern",
+      "categories": ["forms", "feedback", "workspace"],
+      "aliases": ["form", "validation", "field", "step form", "表单", "校验", "分步表单", "必填", "错误提示"],
+      "problem": "多个字段、依赖关系和异步提交怎样组织，使用户能理解输入要求、定位错误并安全完成。",
+      "decision_rules": [
+        "先按任务分组，再决定是否分步；字段多并不自动意味着使用步骤条。",
+        "校验提示靠近字段，同时提供可定位的提交失败摘要；不要只用颜色表达错误。",
+        "提交中防止重复操作，失败保留输入，离开未保存表单前明确后果。"
+      ],
+      "verify": ["必填与可选", "字段依赖", "键盘顺序", "错误定位", "异步校验", "重复提交", "失败保留输入", "移动端输入"],
+      "references": [
+        {
+          "name": "Ant Design Form",
+          "url": "https://ant.design/components/form",
+          "role": "implementation_example",
+          "focus": "字段布局、校验、动态字段与提交状态",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "WAI-ARIA Combobox Pattern",
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/",
+          "role": "accessibility_contract",
+          "focus": "带候选输入时的键盘、焦点和弹出层行为",
+          "license": "W3C Document License",
+          "verified_at": "2026-11-25"
+        }
+      ],
+      "status": "verified",
+      "last_verified": "2026-11-25"
+    },
+    {
+      "id": "notification-feedback",
+      "title": "页面提示、全局消息与结果反馈",
+      "kind": "feedback_pattern",
+      "categories": ["feedback", "overlay"],
+      "aliases": ["alert", "message", "toast", "notification", "snackbar", "提示", "消息", "通知", "反馈", "轻提示"],
+      "problem": "操作成功、局部异常、持续风险和需要处理的通知，应选择何种强度与停留方式。",
+      "decision_rules": [
+        "短时轻反馈不打断任务；需要阅读或处理的内容不能只闪现几秒。",
+        "与具体字段或模块相关的问题就近展示，系统性问题再使用页面级或全局提示。",
+        "相同原因重复出现时合并并保留计数、时间和影响范围。"
+      ],
+      "verify": ["成功反馈", "持续错误", "重复消息", "关闭与暂停", "键盘可达", "读屏通知", "移动端遮挡"],
+      "references": [
+        {
+          "name": "Ant Design Message",
+          "url": "https://ant.design/components/message",
+          "role": "implementation_example",
+          "focus": "轻量操作反馈、加载与异步结果",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        },
+        {
+          "name": "Ant Design Alert",
+          "url": "https://ant.design/components/alert",
+          "role": "implementation_example",
+          "focus": "持续页面提示、关闭与附加操作",
+          "license": "MIT",
+          "verified_at": "2026-11-25"
+        }
+      ],
+      "status": "verified",
+      "last_verified": "2026-11-25"
+    }
+  ]
+}
+

@@ -4,16 +4,20 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "sources": [
     {
       "name": "animate",
       "mode": "reference",
       "source": {
-        "kind": "local",
+        "kind": "github",
         "label": "本机目录",
         "root": "shared",
-        "rel": "animate"
+        "rel": "animate",
+        "repo": "emilkowalski/skills",
+        "subpath": "skills/animate",
+        "url": "https://github.com/emilkowalski/skills",
+        "version": "f2a50de0df80"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 6：界面微交互先判断该不该动，再按项目规范实现；不用于视频",
@@ -73,10 +77,14 @@
       "name": "clone-website",
       "mode": "reference",
       "source": {
-        "kind": "local",
+        "kind": "github",
         "label": "本机目录",
         "root": "codex",
-        "rel": "clone-website"
+        "rel": "clone-website",
+        "repo": "JCodesMore/ai-website-cloner-template",
+        "subpath": ".agents/skills/clone-website",
+        "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+        "version": "14085f8ba2a1"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 2：有授权的参考站拆解与本地重建",
@@ -92,10 +100,14 @@
       "name": "data-visualization",
       "mode": "reference",
       "source": {
-        "kind": "local",
+        "kind": "github",
         "label": "本机目录",
         "root": "shared",
-        "rel": "data-visualization"
+        "rel": "data-visualization",
+        "repo": "anthropics/knowledge-work-plugins",
+        "subpath": "data/skills/data-visualization",
+        "url": "https://github.com/anthropics/knowledge-work-plugins",
+        "version": "93a4bd1e3f6d"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 2-5：数据图表选型与制作；与 oil-visual 的解释插画分开",
@@ -106,14 +118,14 @@
     },
     {
       "name": "design-reference-library",
-      "mode": "reference",
+      "mode": "bundle",
       "source": {
         "kind": "library",
         "label": "magpie 库",
         "root": "library",
         "rel": "design-reference-library"
       },
-      "recorded": "2026-12-04",
+      "recorded": "2026-12-06",
       "uses": "阶段 2：优先现成官方接口；仅四个本地适配器已验收，在线库按需读取选中条目，未核实来源只留链接",
       "digest": "sha256:83ab9949fb649a1a5228f90a6bfd2684e1079b8ac042b451cc17ed3f82c64653",
       "files": {
@@ -142,16 +154,31 @@
         "scripts/test_design_md.py": "sha256:2a5a324d4d779aec29a709b904c71fb69d4f7678b6b878bb2470c468075c3f09",
         "scripts/test_react_bits.py": "sha256:367fbaecc4c0a2d8cb880f623c0ceafbc97af94c8ce821a12b87437d2ff34c31",
         "SKILL.md": "sha256:2941ba44cc46122c9008aa9d42344da03c6f67122bb1c0611e47383bdcddf913"
+      },
+      "bundle": {
+        "dir": "vendor/design-reference-library",
+        "entry": "ENTRY.md",
+        "digest": "sha256:3380e292c3eefd087ed44f0a6595588936d0e04d2de4d1b24cceb5ae8cadd0c0",
+        "file_count": 25,
+        "excluded": [],
+        "renames": {
+          "SKILL.md": "ENTRY.md"
+        },
+        "rewrites": 0
       }
     },
     {
       "name": "diagram-design",
       "mode": "reference",
       "source": {
-        "kind": "local",
+        "kind": "github",
         "label": "本机目录",
         "root": "codex",
-        "rel": "diagram-design"
+        "rel": "diagram-design",
+        "repo": "cathrynlavery/diagram-design",
+        "subpath": "skills/diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "version": "2.6"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 3-5：架构图、流程图、时序、ER、桑基等 54 类 HTML/SVG 图表",
@@ -160,19 +187,30 @@
     },
     {
       "name": "image-gen",
-      "mode": "reference",
+      "mode": "bundle",
       "source": {
-        "kind": "local",
-        "label": "本机目录",
-        "root": "shared",
+        "kind": "library",
+        "label": "magpie 库",
+        "root": "library",
         "rel": "image-gen"
       },
-      "recorded": "2026-12-04",
+      "recorded": "2026-12-06",
       "uses": "阶段 3-4：图片与视觉素材的本机生图/改图通道",
       "digest": "sha256:107891b34bfeaa0ce59cd4e36ac23b8e999b4c76c1254ef7e252f36d0663713e",
       "files": {
         "scripts/image_gen.py": "sha256:a94ad092c2121a05de7f483352e283ecb3995bb74cd97776488614db758faa33",
         "SKILL.md": "sha256:7a3a55af13fdeac2373a3f86c56271dbb637b883e1396750a947f88ceb5a95a2"
+      },
+      "bundle": {
+        "dir": "vendor/image-gen",
+        "entry": "ENTRY.md",
+        "digest": "sha256:601e1f1e2e9c8ae1531f525ba9fd76d4709a7caeedd336e8bbddb8e36bd8aa49",
+        "file_count": 2,
+        "excluded": [],
+        "renames": {
+          "SKILL.md": "ENTRY.md"
+        },
+        "rewrites": 2
       }
     },
     {
@@ -190,10 +228,13 @@
       "name": "oil-art-landing",
       "mode": "reference",
       "source": {
-        "kind": "library",
+        "kind": "url",
         "label": "magpie 库",
         "root": "library",
-        "rel": "oil-art-landing"
+        "rel": "oil-art-landing",
+        "url": "https://ui.oiloil.org",
+        "install": "npx github:oil-oil/oil-cli install oil-ui-pro",
+        "version": "0.34.5"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 2-4：艺术官网参考与首屏视觉样板；确认后交 oil-ui-pro 还原",
@@ -283,7 +324,8 @@
         "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "oil-motion"
+        "rel": "oil-motion",
+        "version": "e89f2344c6f5"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 3-5：连续镜头与视频素材，以及素材的网页交互接入；不用于独立成片剪辑",
@@ -311,10 +353,14 @@
       "name": "oil-showcase",
       "mode": "reference",
       "source": {
-        "kind": "library",
+        "kind": "github",
         "label": "magpie 库",
         "root": "library",
-        "rel": "oil-showcase"
+        "rel": "oil-showcase",
+        "repo": "oil-oil/oil-showcase",
+        "subpath": "skills/oil-showcase",
+        "url": "https://github.com/oil-oil/oil-showcase",
+        "version": "0.3.0"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 6：用确定性本地脚本截取真实页面或组件，生成展示卡与离线总览",
@@ -361,10 +407,13 @@
       "name": "oil-ui-pro",
       "mode": "reference",
       "source": {
-        "kind": "local",
+        "kind": "url",
         "label": "本机目录",
         "root": "shared",
-        "rel": "oil-ui-pro"
+        "rel": "oil-ui-pro",
+        "url": "https://ui.oiloil.org",
+        "install": "npx github:oil-oil/oil-cli install oil-ui-pro",
+        "version": "0.34.9"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 3-4：设计契约、视觉方向与关键样板的主责技能",
@@ -413,7 +462,8 @@
         "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "project-map"
+        "rel": "project-map",
+        "version": "0.2.0"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 5：按需将页面地图和结构化项目状态渲染为可更新的项目导览",
@@ -446,10 +496,14 @@
       "name": "review-animations",
       "mode": "reference",
       "source": {
-        "kind": "local",
+        "kind": "github",
         "label": "本机目录",
         "root": "shared",
-        "rel": "review-animations"
+        "rel": "review-animations",
+        "repo": "emilkowalski/skills",
+        "subpath": "skills/review-animations",
+        "url": "https://github.com/emilkowalski/skills",
+        "version": "f2a50de0df80"
       },
       "recorded": "2026-12-04",
       "uses": "阶段 7：存在界面动效时显式调用，输出问题、修复建议与通过或阻断结论",
@@ -510,7 +564,8 @@
         "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "wf-agent-team"
+        "rel": "wf-agent-team",
+        "version": "0.0.1"
       },
       "recorded": "2026-12-04",
       "uses": "可选小队：中文阶段沟通、探索与设计分工、单切片执行、审查与长任务交接；每批获准后派遣",
@@ -554,7 +609,7 @@
       }
     }
   ],
-  "env_digest": "cfe037031f2046de78cfe6fcd1cfac7845a16d3e36e9457f3654854e084c128d",
+  "env_digest": "a0b194a21a18d676d09e8e8120cff9281c6e573550594aa568d0c19d8a4fb862",
   "scripts": [
     {
       "name": "design_check",
@@ -565,6 +620,16 @@
       "test": "",
       "target": "",
       "last_verified": "2026-11-14"
+    },
+    {
+      "name": "check_deps",
+      "purpose": "开工前检查技能路径、系统依赖和来源完整性；可随工作流分发",
+      "kind": "detector",
+      "lang": "python",
+      "entry": "scripts/check_deps.py",
+      "test": "",
+      "target": "",
+      "last_verified": "2026-12-06"
     }
   ],
   "history": [

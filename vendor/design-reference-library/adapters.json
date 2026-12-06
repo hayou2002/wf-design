@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-25",
+  "adapters": [
+    {
+      "id": "ant-design",
+      "source_id": "ant-design",
+      "type": "official_cli",
+      "status": "pilot",
+      "priority": 10,
+      "official": true,
+      "command": ["npx", "--yes", "--package", "@ant-design/cli@6.7.2", "antd"],
+      "package": "@ant-design/cli@6.7.2",
+      "cli_version": "6.7.2",
+      "repository": "https://github.com/ant-design/ant-design-cli",
+      "license": "MIT",
+      "license_url": "https://github.com/ant-design/ant-design-cli/blob/main/LICENSE",
+      "docs_lang": "zh",
+      "capabilities": [
+        "discover",
+        "fetch_doc",
+        "fetch_demos",
+        "fetch_demo_source",
+        "design_md",
+        "license_metadata",
+        "query",
+        "verify"
+      ],
+      "usage": {
+        "discover": ["list", "--format", "json"],
+        "fetch_doc": ["doc", "{component}", "--lang", "zh", "--format", "json"],
+        "fetch_demos": ["demo", "{component}", "--format", "json"],
+        "fetch_demo_source": ["demo", "{component}", "{demo}", "--format", "json"],
+        "design_md": ["design.md", "--format", "json"],
+        "license_metadata": ["npm view", "@ant-design/cli@6.7.2", "license", "version", "repository.url", "--json"],
+        "query": ["py -3", "scripts/ant_design.py", "query", "{question}", "--json"],
+        "verify": ["py -3", "scripts/ant_design.py", "verify"]
+      },
+      "contract": {
+        "reuse_first": true,
+        "crawler": false,
+        "network_on_sync": true,
+        "offline_rebuild": true,
+        "cache_outside_git": true,
+        "hashes": "每个 CLI 原始输出与文档文本、Demo 源码均记录 SHA-256",
+        "index_schema": 1
+      },
+      "cache": "%LOCALAPPDATA%/codex/design-reference-library/ant-design",
+      "environment": {"NO_UPDATE_CHECK": "1", "ANTD_NO_AUTO_REPORT": "1"},
+      "preview": {
+        "tool": "python-playwright",
+        "script": "scripts/ant_design_preview.py",
+        "output": "D:/AI/OH-Workspace/2026-11-25/design-reference-research/outputs/ant-design-pilot",
+        "verified_demo": "Table row-selection-and-operation",
+        "selector": "#table-demo-row-selection-and-operation"
+      },
+      "limits": [
+        "仅覆盖官方 CLI 可查询的组件与 Demo",
+        "Demo 中文标题解析自官方 Markdown 文档；CLI 的 Demo 元数据仍为英文",
+        "索引证明缓存、链接与源码，不证明页面交互已在项目版本逐项操作",
+        "预览依赖本机 Python Playwright 与 Chromium；不可用时只报告链接"
+      ],
+      "notes": "优先复用官方离线数据，不自行抓取站点。catalog.json 中该来源仍为 reference_only；本地缓存仅用于 AI 检索的 MIT 文档与源码副本，保留来源、版本和哈希，不对外再分发。"
+    },
+    {
+      "id": "design-md",
+      "source_id": "design-md",
+      "type": "official_design_md",
+      "status": "pilot",
+      "priority": 30,
+      "official": true,
+      "command": [
+        "npx",
+        "--yes",
+        "--package",
+        "@ant-design/cli@6.7.2",
+        "antd"
+      ],
+      "package": "@ant-design/cli@6.7.2",
+      "cli_version": "6.7.2",
+      "repository": "https://github.com/ant-design/ant-design",
+      "license": "MIT",
+      "license_url": "https://github.com/ant-design/ant-design/blob/master/LICENSE",
+      "license_source": "ant-design/ant-design LICENSE（MIT）+ npm view @ant-design/cli",
+      "documents": [
+        "Ant Design"
+      ],
+      "tool": {
+        "id": "google-design-md",
+        "package": "@google/design.md@0.4.0",
+        "version": "0.4.0",
+        "command": [
+          "npx",
+          "--yes",
+          "--package",
+          "@google/design.md@0.4.0",
+          "designmd"
+        ],
+        "repository": "https://github.com/google-labs-code/design.md",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/google-labs-code/design.md/blob/main/LICENSE",
+        "license_source": "仓库 LICENSE（Apache-2.0）；npm 元数据没有 license 字段，不能据此判断许可",
+        "capabilities": [
+          "lint",
+          "diff",
+          "export",
+          "spec"
+        ],
+        "preview_export": false
+      },
+      "capabilities": [
+        "discover",
+        "fetch_design_md",
+        "lint",
+        "export_probe",
+        "normalize_visual_system",
+        "license_metadata",
+        "query",
+        "verify"
+      ],
+      "usage": {
+        "discover": [
+          "antd",
+          "design.md",
+          "--format",
+          "json"
+        ],
+        "fetch_design_md": [
+          "antd",
+          "design.md",
+          "--format",
+          "json"
+        ],
+        "lint": [
+          "designmd",
+          "lint",
+          "raw/ant-design-DESIGN.md",
+          "--format",
+          "json"
+        ],
+        "export_probe": [
+          "designmd",
+          "export",
+          "raw/ant-design-DESIGN.md",
+          "--format",
+          "dtcg"
+        ],
+        "license_metadata": [
+          "npm",
+          "view",
+          "@ant-design/cli@6.7.2",
+          "license",
+          "version",
+          "repository.url",
+          "--json"
+        ],
+        "query": [
+          "py -3",
+          "scripts/design_md.py",
+          "query",
+          "{question}",
+          "--json"
+        ],
+        "verify": [
+          "py -3",
+          "scripts/design_md.py",
+          "verify"
+        ]
+      },
+      "contract": {
+        "reuse_first": true,
+        "crawler": false,
+        "network_on_sync": true,
+        "offline_rebuild": true,
+        "cache_outside_git": true,
+        "hashes": "DESIGN.md 原始字节、官方页面/仓库副本、lint/export JSON、许可证文件均记录 SHA-256",
+        "document_source": "官方 @ant-design/cli 的 design.md，再用官方页面与仓库原始文件做字节比对",
+        "index_schema": 1
+      },
+      "cache": "%LOCALAPPDATA%/codex/design-reference-library/design-md",
+      "environment": {
+        "NO_UPDATE_CHECK": "1",
+        "ANTD_NO_AUTO_REPORT": "1"
+      },
+      "preview": {
+        "design_md_specific": false,
+        "reuse": "工作区 outputs/ant-design-pilot：官方 Table live Demo 截图（Playwright 实测锚点）",
+        "why": "@google/design.md 0.4.0 只输出 lint/diff/export/spec 文本，没有 HTML 或图片导出器"
+      },
+      "limits": [
+        "只覆盖 Ant Design 默认浅色主题的官方 DESIGN.md；不含品牌素材、组件 props 或项目二次主题",
+        "version: alpha 是 DESIGN.md 规范版本，不是 antd 版本；antd 版本来自官方 changelog",
+        "front-matter 没有 motion/voice token 组；散文描述与缺失章节标为覆盖缺口，不补写成 token",
+        "lint 0.4.0 对 warning 也返回退出码 0；通过与否以 findings 的 severity 为准",
+        "没有 DESIGN.md 专属官方预览；不生成 token 卡片或截图冒充官方预览"
+      ],
+      "notes": "官方 SkillHub 只提供从渲染页面或源码抽取 DESIGN.md 的 Stitch Skill，需要 Stitch MCP 凭据，不能 lint 官方文档或建索引；本适配器只复用两个官方 CLI。"
+    },
+    {
+      "id": "apg",
+      "source_id": "wai-aria-apg",
+      "type": "official_static_source",
+      "status": "pilot",
+      "priority": 20,
+      "official": true,
+      "command": ["py", "-3", "scripts/apg.py"],
+      "repository": "https://github.com/w3c/aria-practices",
+      "commit": "f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "redirects_url": "https://w3c.github.io/aria-practices/redirects.js",
+      "index_url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/index/index.html",
+      "license": "W3C Software and Document License",
+      "license_url": "https://www.w3.org/Consortium/Legal/copyright-software",
+      "license_source": "LICENSE.md 与示例页内容；不使用 package.json 的 MIT 字段",
+      "capabilities": [
+        "discover",
+        "fetch_pattern",
+        "fetch_examples",
+        "normalize_behavior",
+        "license_metadata",
+        "query",
+        "verify",
+        "preview"
+      ],
+      "usage": {
+        "discover": ["py -3", "scripts/apg.py", "sync", "--from-cache"],
+        "fetch_pattern": ["py -3", "scripts/apg.py", "sync", "--patterns", "dialog-modal"],
+        "fetch_examples": ["py -3", "scripts/apg.py", "sync"],
+        "normalize_behavior": ["py -3", "scripts/apg.py", "sync", "--from-cache"],
+        "license_metadata": ["py -3", "scripts/apg.py", "verify"],
+        "query": ["py -3", "scripts/apg.py", "query", "{question}", "--json"],
+        "verify": ["py -3", "scripts/apg.py", "verify"],
+        "preview": ["py -3", "scripts/apg_preview.py"]
+      },
+      "contract": {
+        "reuse_first": true,
+        "crawler": false,
+        "discovery": "只解析官方 redirects.js，不遍历站点",
+        "fetch_scope": "固定 commit 的模式 raw 文件 + 模式页列出的官方示例 raw 文件",
+        "network_on_sync": true,
+        "offline_rebuild": true,
+        "cache_outside_git": true,
+        "hashes": "每个 raw 文件、索引内容与许可证记录 SHA-256",
+        "html_conversion": "markdownify 1.2.4 + BeautifulSoup 4.15.0",
+        "aria_vocabulary": "aria-query 5.3.2（Apache-2.0，仅作工具，不作为 APG 内容许可）",
+        "index_schema": 1
+      },
+      "cache": "%LOCALAPPDATA%/codex/design-reference-library/apg",
+      "preview": {
+        "tool": "python-playwright",
+        "script": "scripts/apg_preview.py",
+        "output": "D:/AI/OH-Workspace/2026-11-25/design-reference-research/outputs/apg-pilot",
+        "verified_example": "dialog-modal/examples/dialog",
+        "action": "click Add Delivery Address，Escape 关闭，再打开后截图",
+        "status": "preview_unverified",
+        "evidence": "D:/AI/OH-Workspace/2026-11-25/design-reference-research/outputs/apg-pilot/preview-unverified.json"
+      },
+      "limits": [
+        "仅覆盖 Dialog (Modal)、Combobox、Grid 三个模式",
+        "只读取模式页 Examples 章节明确列出的官方示例，不跟随其他链接",
+        "归一化保留 h3 分组与 Grid 的 dataGrid/layoutGrid/gridNav 结构；不做扁平化丢弃",
+        "索引证明缓存、文案、链接与哈希，不证明所有示例的键盘行为已逐项操作",
+        "预览依赖本机 Python Playwright 与 Chromium；不可用时只报告可用性失败"
+      ],
+      "notes": "这是无障碍/行为契约来源，不是组件 API 抓取器。内容按 W3C Software and Document License 使用，保留完整 notice、commit、时间与哈希；缓存不对外再分发。catalog.json 与 patterns.json 未修改。"
+    },
+    {
+      "id": "react-bits",
+      "source_id": "react-bits",
+      "type": "official_registry_metadata",
+      "status": "pilot",
+      "priority": 30,
+      "official": true,
+      "command": ["py", "-3", "scripts/react_bits.py"],
+      "llms_url": "https://reactbits.dev/llms.txt",
+      "registry_url": "https://reactbits.dev/r/registry.json",
+      "registry": "@react-bits",
+      "repository": "https://github.com/DavidHDev/react-bits",
+      "license": "MIT + Commons Clause License Condition v1.0",
+      "license_url": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/LICENSE.md",
+      "license_kind": "source_available_not_redistributable",
+      "license_source": "LICENSE.md 标题、Commons Clause 段与再分发限制原文；不把 llms.txt 中“free and open source”当作许可结论",
+      "capabilities": [
+        "discover",
+        "fetch_metadata",
+        "normalize_interaction",
+        "license_metadata",
+        "query",
+        "verify",
+        "preview"
+      ],
+      "usage": {
+        "discover": ["py -3", "scripts/react_bits.py", "sync"],
+        "fetch_metadata": ["py -3", "scripts/react_bits.py", "sync", "--from-cache"],
+        "normalize_interaction": ["py -3", "scripts/react_bits.py", "sync", "--from-cache"],
+        "license_metadata": ["py -3", "scripts/react_bits.py", "verify"],
+        "query": ["py -3", "scripts/react_bits.py", "query", "{question}", "--json"],
+        "verify": ["py -3", "scripts/react_bits.py", "verify"],
+        "preview": ["py -3", "scripts/react_bits_preview.py"]
+      },
+      "contract": {
+        "reuse_first": true,
+        "crawler": false,
+        "discovery": "只解析官方 llms.txt 的 Micro 分类，不硬编码整份目录",
+        "metadata": "官方 shadcn 兼容 registry 索引（只含依赖与文件路径，不含源码）",
+        "schema_sample": "单个 registry 项仅用于验证 schema/依赖，文件内容替换为 SHA-256 与长度",
+        "network_on_sync": true,
+        "offline_rebuild": true,
+        "cache_outside_git": true,
+        "hashes": "每份官方响应、许可证、索引内容与每张截图记录 SHA-256",
+        "index_schema": 1
+      },
+      "cache": "%LOCALAPPDATA%/codex/design-reference-library/react-bits",
+      "preview": {
+        "tool": "python-playwright",
+        "script": "scripts/react_bits_preview.py",
+        "output": "D:/AI/OH-Workspace/2026-11-25/design-reference-research/outputs/react-bits-pilot",
+        "verified_interactions": [
+          "bell-toggle: 点击 .bell-toggle__button 后 data-on/aria-pressed 变化",
+          "code-slots: 键入 123456 后进入 success 态",
+          "fuse-button: 点击 Archive 后进入 armed 态并可 Undo 回到 idle"
+        ]
+      },
+      "limits": [
+        "只覆盖 llms.txt Micro 分类中的 BellToggle、CodeSlots、FuseButton",
+        "组件源码为 MIT + Commons Clause：不镜像、不再分发，也不放入可复用目录",
+        "Pro 组件与模板为付费注册表，不在免费 registry 与本试点范围",
+        "官方演示页为 JS 渲染，预览依赖本机 Python Playwright 与 Chromium",
+        "预览只证明 2026-11-25 观察到的一次状态变化，不代表项目内实现"
+      ],
+      "notes": "这是视觉/微交互参考来源，不是组件 API 目录。只缓存官方元数据、许可证、URL、时间与哈希；源码不进入缓存、索引或仓库。演示截图仅作内部参考。catalog.json、patterns.json 与其它适配器未修改。"
+    }
+  ]
+}
