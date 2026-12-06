@@ -158,7 +158,7 @@
       "bundle": {
         "dir": "vendor/design-reference-library",
         "entry": "ENTRY.md",
-        "digest": "sha256:3380e292c3eefd087ed44f0a6595588936d0e04d2de4d1b24cceb5ae8cadd0c0",
+        "digest": "sha256:873c7725b21746c190c711662f9a6dcea6daf94a2b20b0ea572bd2cd22efd51a",
         "file_count": 25,
         "excluded": [],
         "renames": {

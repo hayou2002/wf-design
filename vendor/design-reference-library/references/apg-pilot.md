@@ -72,7 +72,7 @@ py -3 scripts/apg_preview.py
 - 离线测试：`scripts/test_apg.py` 11 项通过，覆盖发现、h3/Grid 结构保留、链接绝对化、许可证 notice、查询行为、缓存哈希损坏与 PNG 非空判定。
 - 预览：**`preview_unverified`**。连续 Playwright 请求触发 W3C HTTP 429（`Just a moment...`），停止刷新，未生成 Dialog PNG。更早一次成功探测观察到 `Add Delivery Address` 按钮打开 1 个可见 `role=dialog`（`aria-modal=true`），但未保存截图，因此不把 Escape、焦点循环或其他示例键盘行为标为已验证。
 
-预览证据在 `D:\AI\OH-Workspace\2026-11-25\design-reference-research\outputs\apg-pilot`：
+预览证据在 `<workspace>/2026-11-25/design-reference-research/outputs/apg-pilot`：
 
 - `verification-report.json`：核心验证通过，`preview.status = preview_unverified`。
 - `preview-unverified.json`：限流原因、早先探测记录、未证明项。

@@ -42,7 +42,7 @@ NPM_GOOGLE_REL = "raw/npm-google-design-md.json"
 PREVIEW_MANIFEST = Path(
     os.environ.get(
         "DESIGN_MD_PREVIEW_MANIFEST",
-        r"D:\AI\OH-Workspace\2026-11-25\design-reference-research\outputs\ant-design-pilot\preview.json",
+        str(Path.home() / "oh-workspace" / "2026-11-25" / "design-reference-research" / "outputs" / "ant-design-pilot" / "preview.json"),
     )
 )
 
