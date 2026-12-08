@@ -18,6 +18,7 @@
 | 技能 | 来源与许可 | 用在哪 | 边界 |
 | --- | --- | --- | --- |
 | diagram-design | cathrynlavery/diagram-design，MIT，commit `8a6398c` | 阶段 3–5：架构图、流程图、时序、ER、桑基、甘特等 54 类 HTML/SVG 图表 | 新项目首次使用要过 style guide gate；Windows 用 `py -3` 跑 `scripts/self_check.py` |
+| handraw-style | yang0/handraw-style，MIT + 署名要求，v1.9.15 | 阶段 3–6：封面、按篇配图、海报、社媒卡、信息图、IP、电商图与人像摄影的图型、画风、配色与出图 | 373 画风 / 188 图型 / 36 色，整库不 vendor；每任务 1 图型 + 1 画风 + 1–3 色，先选编号再读单条 |
 | clone-website | JCodesMore/ai-website-cloner-template，MIT，commit `14085f8` | 阶段 2：有授权的参考站拆解与本地重建 | 只装方法，不装 Next.js 模板工程；不复制品牌素材、文案和整站代码 |
 
 ## 已提炼
@@ -50,6 +51,7 @@
 | 界面方向与组件 | oil-ui-pro 的 `references/` 按任务选，先看 design-direction、existing-project、visual-polish |
 | 英文演示风格 | frontend-slides 的 `STYLE_PRESETS.md` 与 `bold-template-pack/`，只取样一个预设 |
 | 插画与解释图 | oil-visual 的 `examples/` 对照风格，不在工作流里复制图片 |
+| 画风、图型、配色 | handraw-style 的 `gallery/index.html`、`gallery/layouts.html`、`gallery/colors.html` 先选编号，再读 `references/styles.json`、`layouts.json`、`colors.json` 的单条 |
 
 ## 冲突对与配额
 
@@ -61,6 +63,7 @@
 | diagram-design 默认皮肤 vs 品牌 | 先过 style guide gate，再画第一张图 |
 | Frontend Slides vs oil-ppt | 中文、正式交付用 oil-ppt；英文风格页才取样 |
 | UI UX Pro Max vs oil-ui-pro | 只做查询，不成为第二套主规则 |
+| handraw-style vs draw-ui / oil-visual / diagram-design | 图片提示词与出图归 handraw-style；界面设计稿归 draw-ui、解释漫画归 oil-visual、图表归 diagram-design，同一任务只选一条 |
 
 每个任务最多：1 个方向来源 + 1 个结构/模板来源 + 1 个动效来源。超出就说明为什么必须加，并记进设计契约。
 

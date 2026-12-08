@@ -4,7 +4,7 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sources": [
     {
       "name": "animate",
@@ -221,6 +221,26 @@
         "LICENSE.txt": "sha256:eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
         "SKILL.md": "sha256:b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8"
       }
+    },
+    {
+      "name": "handraw-style",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "yang0/handraw-style",
+        "subpath": ".",
+        "url": "https://github.com/yang0/handraw-style",
+        "root": "shared",
+        "rel": "handraw-style",
+        "label": "GitHub",
+        "version": "1.9.15",
+        "install": "npx --yes skills add yang0/handraw-style --skill handraw-style"
+      },
+      "recorded": "2026-12-08",
+      "license_note": "MIT，附署名要求：二次开发保留作者 yang0 与原仓库地址",
+      "uses": "阶段 3-6：图片交付的图型、画风与主题色选择，以及封面/配图/海报/社媒卡/IP/电商/人像摄影的提示词与出图；命中后读子技能全文，接入口径见 references/image-design.md",
+      "digest": "sha256:57f7edc2207a0072ce39bc80554cfc8a716028d2c3899faf711e9afe3f1d77ce",
+      "file_count": 1109
     },
     {
       "name": "image-gen",
@@ -646,7 +666,7 @@
       }
     }
   ],
-  "env_digest": "f7a65d0159f2fcdefc094d77a58ee423e12a29d3eed93a035b534a5008380ad4",
+  "env_digest": "efcac9a53400ae8681d9efc3643210b8d319f93c599e32ae460bf36faafd2624",
   "scripts": [
     {
       "name": "design_check",
@@ -694,6 +714,11 @@
       "date": "2026-12-07",
       "version": "0.1.0",
       "reason": "接入 draw-ui、oil-frontend、frontend-design：新增「按内容分派」与选路条目，明确阶段 3-6 分工"
+    },
+    {
+      "date": "2026-12-08",
+      "version": "0.1.1",
+      "reason": "接入 handraw-style 图片支线：默认出图、子技能分派、图片验收与边界，细节进 references/image-design.md"
     }
   ],
   "schema": 2,

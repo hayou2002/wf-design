@@ -3,7 +3,7 @@ name: wf-design
 description: "做设计时先走这条:按任务复杂度组织事实、材料、设计契约、关键样板、真实闭环和切片验收。触发场景:网页、移动或桌面 App、模块、前端实现、图片、交互动画、视频和视觉型演示。不用于普通办公文档、知识笔记、学习材料、只改文案、一个颜色或间距，也不替代完整开发、部署与发布流程。"
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # 设计工作流
@@ -43,6 +43,7 @@ metadata:
 | 存量产品改版 | 项目设计体系 + oil-ui-pro | design-reference-library（只找局部模式） | 重新找风格（破坏一致性） |
 | 图表、架构图、数据图 | diagram-design（HTML/SVG） | data-visualization（纯数据图） | Mermaid 默认样式（达不到出版级） |
 | 视觉演示、展示物料 | oil-ppt / oil-showcase | Frontend Slides（只读方法） | 用办公 PPT 代替视觉设计 |
+| 图片交付：封面、插画、海报、社媒卡、信息图、IP、电商图、摄影 | handraw-style 选图型与画风 → 默认直接出图 | oil-visual（解释性漫画）、draw-ui（界面设计稿） | 自拟生图提示词（丢图型与配色体系，风格不可复现） |
 
 按条件启用：
 
@@ -66,14 +67,16 @@ metadata:
 | 把已确认的方向落成前端代码：组件与归属、Token 与样式工程、数据流与异步竞态、弹层定位、动效性能、最小有效测试门禁 | oil-frontend | 阶段 5-6 的默认主责；只要动到产品前端实现就走它 |
 | 产出真正的 UI 设计图（App、后台、游戏界面、完整落地页），或把设计稿/截图还原为 HTML/CSS、现有前端项目、微信小程序 | draw-ui | 交付物是「设计稿图片」或「按图还原」，而不是可运行页面本身 |
 | 方向容易落入模板感、要定字体/配色/首屏记忆点，且用户没有既定品牌或设计体系 | frontend-design | 阶段 3-4 的方向输入；用户已有规范或只做还原时跳过 |
+| 图片与图片提示词：封面、按篇配图、海报、社媒卡、信息图、IP、电商图、人像摄影 | handraw-style（按用途选一个子技能，读其正文全文） | 交付物是图片；默认出图，用户只要提示词时才只给提示词；接入口径见 [image-design.md](references/image-design.md) |
 
-职责边界：oil-ui-pro 负责设计判断（契约、方向、对比页、真实画面迭代），draw-ui 负责成图设计稿与按图还原，oil-frontend 负责代码实现，frontend-design 只做方向层输入。同一职责只留一个主技能，不叠加两个相似技能。
+职责边界：oil-ui-pro 负责设计判断（契约、方向、对比页、真实画面迭代），draw-ui 负责成图设计稿与按图还原，oil-frontend 负责代码实现，frontend-design 只做方向层输入，handraw-style 负责图片的图型、画风、配色与出图。同一职责只留一个主技能，不叠加两个相似技能。
 
 ## 质量三层
 
 - **底线**：14 条不可豁免规则，逐条过；见 [quality.md](references/quality.md)。
 - **方向**：一个记忆点、镜像测试、真实材料三栏；例外要写理由。
 - **细节**：字体、图标、动效的补遗数值；见 [quality.md](references/quality.md) 的“细节补遗”。
+- **图片**：按 [image-design.md](references/image-design.md) 验收；图真打开、文字逐字核对、编号不进画面。
 
 底线失败即阻断；方向例外要记录；细节在切片内修完，不留给集成阶段统一返工。
 
@@ -87,13 +90,13 @@ metadata:
 
 3. **写设计契约**：oil-ui-pro 主责，确定页面职责、信息层级、布局、关键状态、响应式和共享变量；补一个记忆点和镜像测试，并对照底线自查。
 
-4. **做方向样板**：用真实或脱敏代表性内容验证关键页面、状态与密度。网页先做首屏，确保 1280×800 内标题、一句话和主操作可见；确认后再铺开。要成图设计稿或做小程序高保真时改走 draw-ui；用户没有既定品牌规范、方向又容易模板化时，先用 frontend-design 定字体、配色与首屏取舍。
+4. **做方向样板**：用真实或脱敏代表性内容验证关键页面、状态与密度。网页先做首屏，确保 1280×800 内标题、一句话和主操作可见；确认后再铺开。要成图设计稿或做小程序高保真时改走 draw-ui；图片任务先出一张方向样，确认画幅、图型、画风与主题色后再批量；用户没有既定品牌规范、方向又容易模板化时，先用 frontend-design 定字体、配色与首屏取舍。
 
 5. **走通真实任务（复杂项目）**：先画页面地图，验证技术骨架和一条高风险垂直切片；让非专业用户用真实数据完成一次任务。
 
 6. **规范与分批制作**：从已确认样板提取共享规范；切片写清目标、文件边界、产物和验收标准。动效用 animate，细节按 quality.md 的补遗，工程实现交 oil-frontend；交付物是设计稿或要按图还原时交 draw-ui。
 
-7. **三层验收**：底线逐条过；方向例外有记录；细节按数值与状态检查。网页用真实浏览器，图片真看过，演示真打开；动效显式调用 review-animations，网页按需用 web-design-guidelines。分别报告设计、实现、测试和真实画面。
+7. **三层验收**：底线逐条过；方向例外有记录；细节按数值与状态检查。网页用真实浏览器，图片真看过并逐字核对图内文字，演示真打开；图片默认交付成品图，只交提示词要写明未出图；动效显式调用 review-animations，网页按需用 web-design-guidelines。分别报告设计、实现、测试和真实画面。
 
 设计稿不能证明技术能力存在，测试通过也不能替代视觉和任务验收。
 
@@ -142,5 +145,6 @@ HTML 分享文档只在用户点名 oil-html 风格时使用；普通网页走�
 - 质量：[底线、方向与细节](references/quality.md)、[验收卡](references/acceptance.md)。
 - 经验：[habits](references/habits.md)。
 - 参考：[参考资源索引](references/references-library.md)。
+- 图片：[图片支线](references/image-design.md)：进入条件、子技能选择、默认出图与验收。
 - 依赖：[environment](references/environment.md)。
 - 内置副本：[design-reference-library](vendor/design-reference-library/ENTRY.md)、[image-gen](vendor/image-gen/ENTRY.md)；正文提到同名技能时直接读这里。

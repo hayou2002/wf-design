@@ -2,7 +2,7 @@
 
 > 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
 
-更新时间：2026-12-07
+更新时间：2026-12-08
 
 ## 开工前自检
 
@@ -26,6 +26,7 @@
 | diagram-design | 2.6 | 引用 | GitHub cathrynlavery/diagram-design › skills/diagram-design | npx --yes skills add cathrynlavery/diagram-design --skill diagram-design | 阶段 3-5：架构图、流程图、时序、ER、桑基等 54 类 HTML/SVG 图表 |
 | draw-ui | — | 引用 | GitHub oil-oil/draw-ui | npx --yes skills add oil-oil/draw-ui | 阶段 4、6：成图设计稿（App、后台、游戏界面、完整落地页）与按设计稿/截图还原 HTML·CSS·小程序 |
 | frontend-design | — | 引用 | GitHub anthropics/skills | npx --yes skills add anthropics/skills | 阶段 3-4：避免模板化的视觉方向、字体与首屏取舍（方向输入） |
+| handraw-style | 1.9.15 | 引用 | GitHub yang0/handraw-style › . | npx --yes skills add yang0/handraw-style --skill handraw-style | 阶段 3-6：图片交付的图型、画风与主题色选择，以及封面/配图/海报/社媒卡/IP/电商/人像摄影的提示词与出图；命中后读子技能全文，接入口径见 references/image-design.md |
 | image-gen | — | 内置 | 内置副本 | 随工作流内置（vendor/image-gen） | 阶段 3-4：图片与视觉素材的本机生图/改图通道 |
 | kdocs | — | 只写步骤 | 插件 kdocs | 安装插件 kdocs | 阶段 4-5：在线协作文档制作与交付；由插件提供 |
 | oil-art-landing | 0.34.5 | 引用 | https://ui.oiloil.org | npx github:oil-oil/oil-cli install oil-ui-pro | 阶段 2-4：艺术官网参考与首屏视觉样板；确认后交 oil-ui-pro 还原 |
