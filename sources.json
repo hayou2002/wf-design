@@ -529,6 +529,11 @@
       "date": "2026-12-12",
       "version": "0.1.2",
       "reason": "审阅盖章：2026-12-12 审阅：0.1.2 基础六步 + 分支 SOP；补 DESIGN.md 沉淀、方向差异三维度、无上下文截图复审、组件/图标底座；validate 0 错 0 警告；deps --portable 17 项齐全；真实设计任务试用待做"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.1.3",
+      "reason": "补齐模型原生审美与 DesignArena 参考、采访与 Moodboard、Selector 精准点选、评审基准与轮数、做减法清单、绿幕序列帧动效"
     }
   ],
   "schema": 2,
