@@ -80,7 +80,7 @@
 
 ### Oil Art Landing
 
-- 本机：`~/.codex/skills/oil-art-landing`
+- 本机：按当前宿主的技能根目录查找 `oil-art-landing`；不在工作流里写死路径。
 - 价值：本地 50 套视觉锚点、索引和离线预览目录。
 - 限制：只适合匹配的艺术官网方向，不作为后台组件库。
 

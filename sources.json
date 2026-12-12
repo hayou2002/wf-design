@@ -4,118 +4,8 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "sources": [
-    {
-      "name": "animate",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "label": "本机目录",
-        "root": "shared",
-        "rel": "animate",
-        "repo": "emilkowalski/skills",
-        "subpath": "skills/animate",
-        "url": "https://github.com/emilkowalski/skills",
-        "version": "f2a50de0df80"
-      },
-      "recorded": "2026-12-04",
-      "uses": "阶段 6：界面微交互先判断该不该动，再按项目规范实现；不用于视频",
-      "digest": "sha256:b12ce8026c395cda0f94e0e22cb3209c063d419afd81b64c707f5b1b8eb02b78",
-      "files": {
-        "RECIPES.md": "sha256:646f4fa9fc7e7a0be8aa89675bee79c3ded4f6367ac7529c00161f39e84c4702",
-        "SKILL.md": "sha256:fd5e5fffd62a152da49d9529b3e12434693e198da1e2fbc3255c2babe7e2f2e8"
-      }
-    },
-    {
-      "name": "beautify-github-readme",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "oil-oil/beautify-github-readme",
-        "subpath": "skills/beautify-github-readme",
-        "commit": "850dbdcc643aa3dbe73184e6f5327d5390e5e91b",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "beautify-github-readme"
-      },
-      "recorded": "2026-12-04",
-      "uses": "阶段 6：README 配图、徽章与项目原生 SVG 视觉素材；公开展示投稿必须另行明确授权",
-      "digest": "sha256:6d4818ed30aa1c4bb887f5a2b23e0081bdd37471c9bbeca8ed29cc16562ba8bd",
-      "files": {
-        "agents/openai.yaml": "sha256:f43bc40f7fea095d63ebf2abf9fa9d1dc16ffba2159d0919fd1c1bf16ee0955a",
-        "references/content-architecture.md": "sha256:6c915f670819947df2e64d045218afe072d538c418c5b1450d5ab92d755cee0d",
-        "references/github-readme-canvas.md": "sha256:576ce0add01c3e0ea2ff2c39a0a7e59c69d3096c05796b0671527930c56cb49d",
-        "references/hybrid-svg-production.md": "sha256:ab664473785efb609461a73b957f8f69e6ed32730ce11689b6123d9d038b28b1",
-        "references/motion-production.md": "sha256:c9ada426364ee6fd089e434c01d5d34246413d4591421b41e2a5b786b94e895a",
-        "references/project-native-hero.md": "sha256:8630160574d789d04d7f7ef6553a8936a810808a822401982f231a3cc327ef29",
-        "references/showcase-contribution.md": "sha256:03f2365d1ab0dc755f350034efae542fb7940852b3afaae566a02c600cfb52cc",
-        "references/svg-production.md": "sha256:062da9b8a552b5674ca3e79fbe04c02302d0ee5c6f61a24e3db2e64a61f58198",
-        "references/visual-direction.md": "sha256:09b1d2bf38e375ffa2a1d6b337ce5b649c38a9118d9f4242837e8979f3bb4912",
-        "scripts/audit_readme.py": "sha256:266d4ff92b9cb7ea78b48a2d26ed628940a09ee6d71c74881275567b0d2828ed",
-        "scripts/render_motion_gif.py": "sha256:e7332f450943c6ea604fb724159ecac5826614382f9dbeffe274d8ae68a669b5",
-        "SKILL.md": "sha256:e089c9aafb973ea5004f9d18fc0a4b2ecbce50b47e36a9b740d042998be28f02"
-      }
-    },
-    {
-      "name": "bilibili-skill",
-      "mode": "inline",
-      "source": {
-        "kind": "github",
-        "repo": "justinzm/bilibili_skill",
-        "subpath": "",
-        "commit": "70933b0635f5143833fb6cf8d2c882205d0f2392",
-        "label": "上游参考；本地安全改造工具",
-        "path": "tools/bilibili-skill"
-      },
-      "recorded": "2026-11-25",
-      "uses": "阶段 2：按需检索 B 站视频、限定 UP 主并读取有权访问的字幕；只向用户呈现最相关资料",
-      "license_note": "上游 README 声明 MIT，但未发现 LICENSE 文件；本目录新增工具不含上游源码，复用前仍需核对",
-      "credentials": "扫码登录；Cookie 与刷新令牌仅存 Windows 凭据管理器 codex/bilibili-research/session，不写入仓库或日志"
-    },
-    {
-      "name": "clone-website",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "label": "本机目录",
-        "root": "codex",
-        "rel": "clone-website",
-        "repo": "JCodesMore/ai-website-cloner-template",
-        "subpath": ".agents/skills/clone-website",
-        "url": "https://github.com/JCodesMore/ai-website-cloner-template",
-        "version": "14085f8ba2a1"
-      },
-      "recorded": "2026-12-04",
-      "uses": "阶段 2：有授权的参考站拆解与本地重建",
-      "digest": "sha256:25cb7435731773c0c7c567820e7b46c2c3b3513490d2d492c46c138e4bda3edf",
-      "files": {
-        "references/framer-and-motion.md": "sha256:8bd6db68d678fb116b184a014b91aafefe45920ad441f21b3bb0b3444564e00c",
-        "references/inspection-guide.md": "sha256:43a46d952cf4f31405474d0d2416f8766d3e2f4bc5587b98504113bf4615c3b0",
-        "SKILL.md": "sha256:d2227c70d1c00e9023c41c2ba97e4afdc166d8587869165e0baa6c196e3b8d1b",
-        "SOURCE.md": "sha256:a0dd0166378097d40d427bca5bb74830f965126e83bf6e34c7ede4cf03aa1669"
-      }
-    },
-    {
-      "name": "data-visualization",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "label": "本机目录",
-        "root": "shared",
-        "rel": "data-visualization",
-        "repo": "anthropics/knowledge-work-plugins",
-        "subpath": "data/skills/data-visualization",
-        "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "version": "93a4bd1e3f6d"
-      },
-      "recorded": "2026-12-04",
-      "uses": "阶段 2-5：数据图表选型与制作；与 oil-visual 的解释插画分开",
-      "digest": "sha256:46dd67f1d0e0200bb4f8a1f7eed91dfd98ee61df2ce032bb634935cd9170e238",
-      "files": {
-        "SKILL.md": "sha256:6745bf103619eaccfd35fbb7241b2016ab5deb9f181e8571996fa65c6860339a"
-      }
-    },
     {
       "name": "design-reference-library",
       "mode": "bundle",
@@ -126,7 +16,7 @@
         "rel": "design-reference-library"
       },
       "recorded": "2026-12-06",
-      "uses": "阶段 2：优先现成官方接口；仅四个本地适配器已验收，在线库按需读取选中条目，未核实来源只留链接",
+      "uses": "事实与参考：优先现成官方接口；四个本地适配器已验收，在线库按需读取选中条目，未核实来源只留链接",
       "digest": "sha256:83ab9949fb649a1a5228f90a6bfd2684e1079b8ac042b451cc17ed3f82c64653",
       "files": {
         "adapters.json": "sha256:83e49ecf0d6709c49f7972f5799bdbfe5fd1c4fef7fd12d02719e423aeff944e",
@@ -158,7 +48,7 @@
       "bundle": {
         "dir": "vendor/design-reference-library",
         "entry": "ENTRY.md",
-        "digest": "sha256:873c7725b21746c190c711662f9a6dcea6daf94a2b20b0ea572bd2cd22efd51a",
+        "digest": "sha256:2951cb2915fc5450b78e4c01738b92f74460e1626908e48c3636f0c0409b4a6c",
         "file_count": 25,
         "excluded": [],
         "renames": {
@@ -181,9 +71,9 @@
         "version": "2.6"
       },
       "recorded": "2026-12-04",
-      "uses": "阶段 3-5：架构图、流程图、时序、ER、桑基等 54 类 HTML/SVG 图表",
-      "digest": "sha256:6ae9a6e527b86df263d1e9052713ac32a1c562216b6b1f1bd31e8e010e5f0b4d",
-      "file_count": 337
+      "uses": "图表 SOP：架构图、流程图、时序、ER、桑基等 54 类 HTML/SVG 图表",
+      "digest": "sha256:02b1f79c8aece845133a510dad097825b0c5e87eed1c11aa7fa41f279106b2aa",
+      "file_count": 212
     },
     {
       "name": "draw-ui",
@@ -198,49 +88,9 @@
         "rel": "draw-ui"
       },
       "recorded": "2026-12-07",
-      "uses": "阶段 4、6：成图设计稿（App、后台、游戏界面、完整落地页）与按设计稿/截图还原 HTML·CSS·小程序",
+      "uses": "界面 SOP：成图设计稿（App、后台、游戏界面、完整落地页）与按设计稿/截图还原 HTML·CSS·小程序",
       "digest": "sha256:3f617b5327e843d743e584ea0e4fa00e51c2c9c04324d6bfb83e13e0311c445d",
       "file_count": 71
-    },
-    {
-      "name": "frontend-design",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "anthropics/skills",
-        "subpath": "",
-        "commit": "",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "frontend-design"
-      },
-      "recorded": "2026-12-07",
-      "uses": "阶段 3-4：避免模板化的视觉方向、字体与首屏取舍（方向输入）",
-      "digest": "sha256:47fe54bd7cb793ad3f98ea946eff40cc4a8899516baf5d99bfce150fb62903a4",
-      "files": {
-        "LICENSE.txt": "sha256:eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
-        "SKILL.md": "sha256:b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8"
-      }
-    },
-    {
-      "name": "handraw-style",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "yang0/handraw-style",
-        "subpath": ".",
-        "url": "https://github.com/yang0/handraw-style",
-        "root": "shared",
-        "rel": "handraw-style",
-        "label": "GitHub",
-        "version": "1.9.15",
-        "install": "npx --yes skills add yang0/handraw-style --skill handraw-style"
-      },
-      "recorded": "2026-12-08",
-      "license_note": "MIT，附署名要求：二次开发保留作者 yang0 与原仓库地址",
-      "uses": "阶段 3-6：图片交付的图型、画风与主题色选择，以及封面/配图/海报/社媒卡/IP/电商/人像摄影的提示词与出图；命中后读子技能全文，接入口径见 references/image-design.md",
-      "digest": "sha256:57f7edc2207a0072ce39bc80554cfc8a716028d2c3899faf711e9afe3f1d77ce",
-      "file_count": 1109
     },
     {
       "name": "image-gen",
@@ -252,7 +102,7 @@
         "rel": "image-gen"
       },
       "recorded": "2026-12-06",
-      "uses": "阶段 3-4：图片与视觉素材的本机生图/改图通道",
+      "uses": "图片 SOP：图片与视觉素材的本机生图/改图通道",
       "digest": "sha256:107891b34bfeaa0ce59cd4e36ac23b8e999b4c76c1254ef7e252f36d0663713e",
       "files": {
         "scripts/image_gen.py": "sha256:a94ad092c2121a05de7f483352e283ecb3995bb74cd97776488614db758faa33",
@@ -261,7 +111,7 @@
       "bundle": {
         "dir": "vendor/image-gen",
         "entry": "ENTRY.md",
-        "digest": "sha256:601e1f1e2e9c8ae1531f525ba9fd76d4709a7caeedd336e8bbddb8e36bd8aa49",
+        "digest": "sha256:e92370ba2a0b16913f19b17c14c564ba165e7d8ffb1d7913ddce271c5ff4b5a2",
         "file_count": 2,
         "excluded": [],
         "renames": {
@@ -269,17 +119,6 @@
         },
         "rewrites": 2
       }
-    },
-    {
-      "name": "kdocs",
-      "mode": "inline",
-      "source": {
-        "kind": "plugin",
-        "provider": "kdocs",
-        "label": "插件 kdocs"
-      },
-      "recorded": "2026-11-21",
-      "uses": "阶段 4-5：在线协作文档制作与交付；由插件提供"
     },
     {
       "name": "oil-art-landing",
@@ -291,11 +130,11 @@
         "rel": "oil-art-landing",
         "url": "https://ui.oiloil.org",
         "install": "npx github:oil-oil/oil-cli install oil-ui-pro",
-        "version": "0.34.5"
+        "version": "0.35.3"
       },
-      "recorded": "2026-12-04",
-      "uses": "阶段 2-4：艺术官网参考与首屏视觉样板；确认后交 oil-ui-pro 还原",
-      "digest": "sha256:92713ddd7ae4511c0363ae3da44e9712ffc91a666b567921a9e01bc8bf5ba63a",
+      "recorded": "2026-12-12",
+      "uses": "默认支持层：艺术感品牌官网与多屏落地页视觉稿；选定方向后交 oil-ui-pro / oil-frontend 实现",
+      "digest": "sha256:2f6775642537cebb5eb49f464ed52547dacc6f23a0453fa0a12c10067f2f61a9",
       "file_count": 61
     },
     {
@@ -311,7 +150,7 @@
         "rel": "oil-frontend"
       },
       "recorded": "2026-12-07",
-      "uses": "阶段 5-6：把已确认方向落成前端代码——组件与归属、Token/样式工程、数据流与异步竞态、弹层定位、动效性能、最小测试门禁",
+      "uses": "界面 SOP：把已确认方向落成前端代码——组件与归属、Token/样式工程、数据流与异步竞态、弹层定位、动效性能、最小测试门禁",
       "digest": "sha256:c06f3f53ac2fc532875a7e644bcba6d202cd01824a7f3c77088137b3799c518c",
       "files": {
         "agents/openai.yaml": "sha256:445f72090d9209a6d471dff60c6ff57aec5a7014d3332b6dbfb5849259f22de8",
@@ -345,13 +184,13 @@
         "rel": "oil-html"
       },
       "recorded": "2026-12-04",
-      "uses": "阶段 3-4：用户点名 oil-html 风格时制作 HTML 分享文档",
-      "digest": "sha256:b7b34c978aacec942c8bc1d1ed6250516361228c98725e07c832aa7ee2b2e365",
+      "uses": "HTML 分享 SOP：用户点名 oil-html 风格时制作单页滚动分享文档",
+      "digest": "sha256:7b5c87ddf859bcd4a34df9dc8513d4172ada610dd244158fc4b0441585759b89",
       "files": {
-        "agents/openai.yaml": "sha256:68cf3d9276fa72698d06615b3843a91424b95353a0f425eb896f501717326bdc",
-        "assets/readme/hero.svg": "sha256:a1e7ef2dd5a1659a506ae9dc45017c64bf5107dff5c1662858e94bd0c98f7e19",
-        "oil-html.css": "sha256:58bff6baf903092d13172ea324dc1f071f6236f64a95bf7e4eb4686356f8227b",
-        "SKILL.md": "sha256:dd159bf57caf3167337853c9f3b8326d3beeeaff2c325109919613c0fe7b0d3a"
+        "agents/openai.yaml": "sha256:cbe68c395d9403e63530bc66b4f1932dcbe7e33fc0655553a33af5e45d738616",
+        "assets/readme/hero.svg": "sha256:b149eab5618f5930d5743198265ae76dc93f370acb5d740455a35b82b915a3c7",
+        "oil-html.css": "sha256:0d92621f5b3352f8fd51b36586fb062857da3e58cfca5e2902c5a4080ac63a15",
+        "SKILL.md": "sha256:7555501492c914e9ac80fcddf2257c7df7f21abeeacff58fb27338140b01e67e"
       }
     },
     {
@@ -367,8 +206,8 @@
         "rel": "oil-icon"
       },
       "recorded": "2026-12-04",
-      "uses": "阶段 3-5：成套图标的样板、完整制作与一致性检查",
-      "digest": "sha256:bf5849975f8011aa02c6df459a58de6c25c2e69aefed1ad8d9ea205e6c270613",
+      "uses": "图标 SOP：成套图标的样板、完整制作与一致性检查",
+      "digest": "sha256:3e6dc55837aacc003bd9ecb0e400ee895316b7906d0775c8852edf94cbeea057",
       "file_count": 88
     },
     {
@@ -385,9 +224,59 @@
         "version": "e89f2344c6f5"
       },
       "recorded": "2026-12-04",
-      "uses": "阶段 3-5：连续镜头与视频素材，以及素材的网页交互接入；不用于独立成片剪辑",
-      "digest": "sha256:48657e8bfd1c54acb9f433b34c98d0f51a2abb9ef2a2641b7fc524ca989728d8",
+      "uses": "动效 SOP：连续镜头与视频素材，以及素材的网页交互接入；不用于独立成片剪辑",
+      "digest": "sha256:62d83e3767ababc97327beb15139c0febdd624774cc77d39f93cd68267815335",
       "file_count": 83
+    },
+    {
+      "name": "oil-motion-effect",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "oil-motion-effect",
+        "repo": "oil-oil/oil-ui",
+        "subpath": "",
+        "url": "https://github.com/oil-oil/oil-ui",
+        "install": "npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect",
+        "version": "0.35.3"
+      },
+      "recorded": "2026-12-12",
+      "uses": "动效 SOP：界面微交互、弹层/页面转场、状态切换、滚动编排与逐帧手感检查；与 oil-motion 的连续镜头/视频素材分工",
+      "digest": "sha256:50a29f380440be0791327af122ce3551a958264cb5030384accc3a3d3e14f2bb",
+      "files": {
+        "assets/motion-kit.js": "sha256:7b1663795e69306f1d92cd265668f44ac05d61551430460fd0a21bc1984ea663",
+        "assets/water.js": "sha256:c51cbb376183e3890cf36334da650b4a81f4d675322e113817fe95b2a925ea75",
+        "references/check.md": "sha256:1f14471badd6f8828052572fc4d8ee263dddf5a13ea75d246c09d20748026b22",
+        "references/coverage.md": "sha256:1c81c7377341bc94a9d93b376073293bdb58d4be950851fcbee39ebf274c6677",
+        "references/feel.md": "sha256:ba4fef8de7af7f8db2bfb5c3124e07f25bd12ac6cf232f512bcc176a34dd8d13",
+        "references/kit.md": "sha256:6c838808d08689a1de364e9b86b13dd4e5bef4194eb12dd32c697427257b8844",
+        "references/patterns-ai.md": "sha256:3087da657e62d6929096dd01566ee1be00ad7c54f49c36e7f55db75555b570b4",
+        "references/patterns-ambient.md": "sha256:83e16cd58e9dd294271bd5b766e84b461564dffd60b9b8d7e7974da306ab1392",
+        "references/patterns-card.md": "sha256:2765ab99e0c52d460a6738f3ab435c2880aad20d6ff797474d01ecaa17496861",
+        "references/patterns-data.md": "sha256:82589d2bf95033e1fd2469cc23897af99700a721d3d1f184c484284f97d0a938",
+        "references/patterns-delight.md": "sha256:500251f6ca5f83699d5adbbae4932396c0c01137240a6584cc62069a26710e96",
+        "references/patterns-entrance.md": "sha256:139152c0a503fc5d8d7bee4a05af5195e88169b9b6de96e35882d041b3175097",
+        "references/patterns-feedback.md": "sha256:355cc9ffb56f1f83c7fcbfa6c9d37cea0bbbd29fab55960f8a6c1d679e5986fb",
+        "references/patterns-form.md": "sha256:425b22c95e0528940d95382cd1187294d1bcf64e23c0b4b7c871f8b7fbf83cf3",
+        "references/patterns-game.md": "sha256:c0e504befdc4899a49d8909b743d92a095f5ed7ea27b4baf188c91eb7d00b53e",
+        "references/patterns-gesture.md": "sha256:f04bf3b7b5429835a47805ce5433f7483fc9ed11093151f4eb1cd03b5bfc5146",
+        "references/patterns-media.md": "sha256:2aa1a215890e2088377246307b73a83a8431ad3dd25bb577d5011adf96fd9d1a",
+        "references/patterns-navigation.md": "sha256:06b43a10fdd08bcd03172441c18217e4c098a5b138543915ae2de192040909a5",
+        "references/patterns-one-take.md": "sha256:5d1f14b764c864f8aa93d28746af8fd541089db759e93ff84ad2ed935d53ab68",
+        "references/patterns-page.md": "sha256:9d6b5d9fa0b756efa3a56284f85a7f3df050fd4f169fb210ffa3766415e3d952",
+        "references/patterns-scroll-story.md": "sha256:e082574438631bb43087536668e8a9b2e74645a794750ce3a64fdfbf7e26f7f4",
+        "references/patterns-scroll.md": "sha256:340a36d3f9f2e52d289bdff539e5d0ca78801a98c2a4ac0fada65b97f40988d6",
+        "references/patterns-text.md": "sha256:55aaeb8fd0b758a6dc74b8f0f23a61ecaf29c3b36cc7bba9ab27c6bf6090e6fb",
+        "references/patterns-transition.md": "sha256:5be37ed9618b7715b096a549930c598ee4668dd7e2a71472be7e519ebadfd2f1",
+        "references/patterns.md": "sha256:b0b19dd92bc2cffd6a82bececa0e8a65fcaffb8823096039d3b91ff16bea9f79",
+        "references/principles.md": "sha256:4f724ec193f49d46ed503eba3ad4140e3c822ca1c43a65f428e34a178b00b536",
+        "references/stacks.md": "sha256:f14ac6c8c05c4ee6aa40a300a72e506d0f06eb13f0da26c36c70ab0b565cac72",
+        "scripts/motion_check.mjs": "sha256:ed607f24c2b579d2b1e23b90e4e8e336e1e06ec0ea3eb8272e0204ac6714c4f4",
+        "scripts/spring.mjs": "sha256:e718453db07912bed411260bb45f238ae78e79f4d18870d4472316b362edfc62",
+        "SKILL.md": "sha256:a08b8d0d43c7616de019929ddb08c62aa4bd6995225d444eae2f9476565660f7"
+      }
     },
     {
       "name": "oil-ppt",
@@ -402,41 +291,53 @@
         "rel": "oil-ppt"
       },
       "recorded": "2026-12-04",
-      "uses": "阶段 3-4：16:9 HTML 演示的关键页样板与完整制作",
+      "uses": "演示 SOP：轻量 16:9 HTML 演示、已有 oil-ppt 项目与按需 PPTX；与 oil-slide 的视觉型/多画幅路径分工",
       "digest": "sha256:44c3c43bcea009d4731cf98376a2f473a38c6f10a972ea73cdd1918708117198",
       "file_count": 70
     },
     {
-      "name": "oil-showcase",
+      "name": "oil-slide",
       "mode": "reference",
       "source": {
         "kind": "github",
+        "repo": "oil-oil/oil-slide",
+        "subpath": "",
+        "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "oil-showcase",
-        "repo": "oil-oil/oil-showcase",
-        "subpath": "skills/oil-showcase",
-        "url": "https://github.com/oil-oil/oil-showcase",
-        "version": "0.3.0"
+        "rel": "oil-slide",
+        "url": "https://github.com/oil-oil/oil-slide",
+        "install": "npx --yes skills add oil-oil/oil-slide",
+        "version": "0.10.0"
       },
-      "recorded": "2026-12-04",
-      "uses": "阶段 6：用确定性本地脚本截取真实页面或组件，生成展示卡与离线总览",
-      "digest": "sha256:1d99ed43e3e7a5b7284f3fe46c531d2264629f452f6da35367696418bef123b4",
+      "recorded": "2026-12-12",
+      "uses": "演示 SOP：视觉型演示、发布会、旧 PPT 翻新、3:4/9:16/1:1 图文卡片与按需原生 PPTX；与 oil-ppt 的轻量 HTML 路径分工",
+      "digest": "sha256:cb019cfb351c3b18bb53a39e5d611578bea7e9b277916210576144f942e87bce",
       "files": {
-        "assets/fonts/fonts.css": "sha256:00756a45aea62d7b7010bfce79093f918193a62d11f8315d0acbb03cdfef8bb0",
-        "assets/fonts/inter-400.woff2": "sha256:c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
-        "assets/fonts/inter-500.woff2": "sha256:c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
-        "assets/fonts/inter-600.woff2": "sha256:c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
-        "assets/fonts/jetbrains-mono-400.woff2": "sha256:2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4",
-        "assets/fonts/jetbrains-mono-500.woff2": "sha256:2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4",
-        "assets/fonts/OFL.txt": "sha256:369001c7bc6a7ad602d8302e75881fe19c02e09d94a1910bce63ddd86da0d688",
-        "assets/fonts/playfair-display-400.woff2": "sha256:5d91eb5d522a03081946c44c8ca17c902230dfed5f0f9b5014262135d47b15b2",
-        "assets/fonts/playfair-display-500.woff2": "sha256:5d91eb5d522a03081946c44c8ca17c902230dfed5f0f9b5014262135d47b15b2",
-        "assets/fonts/THIRD-PARTY-NOTICES.txt": "sha256:d0fe4fa0f078e258cdda18c1a58112a3c5fe9d77af354e897b5d4273b4165207",
-        "references/design-system.md": "sha256:dc166d191573842514cc5bcc6081da7c5b92494027db6f5450b7b0c782badbff",
-        "scripts/render_cards.py": "sha256:c55aa870bb5c80b82112ca63d1ee747b4bb5e1196bae2f38ebfe0388903c98d8",
-        "SKILL.md": "sha256:b2218e2ed0341f9277ac110a112aa588e59925727f898350843446247f406ffc",
-        "tests/test_render_cards.py": "sha256:fb3eb7b297ad45e4a846649fd200959a847efb880b743f9dd1e7e192336398ba"
+        "references/art-directions.md": "sha256:c1a329f9bb14a9ffefa598d9c628f8962125aa4794682b46bab8fe3be586e7e3",
+        "references/brand-and-canvas.md": "sha256:b57773cb69c5d49ee042f750537b75b5fda0978196269808aaa2005b550682af",
+        "references/design-baseline-en.txt": "sha256:6b0ceb8d2bc5f970e4e749e62c6c9349815a3174381415fef8d3cc24fb55ede7",
+        "references/design-baseline.txt": "sha256:c7b55ad6d7727e975f405292f948fe825f6fed2b9f1e3f2b34952151aeb7461d",
+        "references/prompt-compiler.md": "sha256:008bf75bc8bd47b6bd12e113ba6e85d24e09c2f608a421a5f5935be08f103ce7",
+        "references/restore-and-pptx.md": "sha256:ea35e04e416595d8f452a423e04aba08a88748d0a69d11a609b27f93acf16f79",
+        "scripts/_runtime_utils.py": "sha256:3cb9c108fc865bb912744fc03de62270a7d9c315ca1c18e61b7a57c5eeb04cb9",
+        "scripts/asset_sheet.py": "sha256:2650601718ce0c6b73e1e63a8e5fc43784dacf94f082260966f195dd64241553",
+        "scripts/brand_ref.py": "sha256:dcf1c375b9e8f93ac4b9fc0b7c7069d8d8b418c277e89072df9baf33acf2e950",
+        "scripts/crop_asset.py": "sha256:104f6550a210d2b31feab0446f0b17a0e126353a8eb1cc2e012c5a13a4aeea62",
+        "scripts/deck_shell.py": "sha256:bed00c3f3ac49f2b55ba28b3a291427a894abae8b8c7f8f1ab0604bdff097713",
+        "scripts/export_images.py": "sha256:291dfabcd6d4dd4ce663e0473948d50f8868298610a112dcaf20a50e98b002ed",
+        "scripts/extract_pptx.py": "sha256:8fb2ba5c884a18b1711f0928cde27c4f751f7bb3f07affddd05a360e1ac24951",
+        "scripts/extract_slide_dom.js": "sha256:b2008d51e1b092f77c859dee622cb05bba8bf2d40aa5837b974f3f57c9a48373",
+        "scripts/fill_media_slot.py": "sha256:c006bffb93cffde3df365863dc93e278ead5adb85df8dc70bf6fa7a73c3a317d",
+        "scripts/html_to_pptx.py": "sha256:9e9ff6fc9e37a61dbefa0fc17451265712c91e6162e97fdc8d49661af9670f46",
+        "scripts/measure_slide_layout.py": "sha256:ac567c1820a56b2b734d77c7e3989fe5f655eead2e4e3ee3a46fd4cff9cb0192",
+        "scripts/oiloil-connect.mjs": "sha256:4a8ca675789fcea6d30a1ca05cb4e6cdcd4dfe0bae43d4c75215e207c0825a40",
+        "scripts/oiloil-image.mjs": "sha256:5c53c08d1eec36c4f3242e5257f35e5ad44f71d11bd65a2b6ccefb5e98834243",
+        "scripts/prepare_plate.py": "sha256:ed22558dbae6e24a06cd276aee03dd472b108b022282a5363da5b3d9242b172f",
+        "scripts/reference_images.py": "sha256:02503a15341f4f0b70e84224c9393a01b564fb6223b15f39a61935bc398b8c33",
+        "scripts/render_gradient.py": "sha256:a9a8c708f67c5179875fd24d53e703b282401775a107f596a7d61afc5312ccb4",
+        "scripts/verify_deck.py": "sha256:c7e866893be0d30b3f0878bb3e1b12ff6e0d4fbe7ee33b9178266042c443340c",
+        "SKILL.md": "sha256:380413e043b1c6109f65876ab09e5a49a492e901f9b7b53f36956aeaf70b352e"
       }
     },
     {
@@ -446,13 +347,14 @@
         "kind": "github",
         "repo": "oil-oil/oil-tone",
         "subpath": "skills/oil-tone",
-        "commit": "ff2edfd4c5858bea83041bb3b23d68bec374ef31",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "oil-tone"
+        "url": "https://github.com/oil-oil/oil-tone",
+        "root": "shared",
+        "rel": "oil-tone",
+        "label": "GitHub",
+        "commit": "ff2edfd4c5858bea83041bb3b23d68bec374ef31"
       },
-      "recorded": "2026-12-04",
-      "uses": "阶段 1-5：面向读者的内容表达与交付前文案检查",
+      "recorded": "2026-12-12",
+      "uses": "默认支持层：设计契约、界面文案和最终交付前统一表达；只改文字，不改版式与视觉判断",
       "digest": "sha256:ca2e32887a555776a9f6a950385a75d9bb8ccef9e4d5bc265c831a9d2e5dcb9b",
       "files": {
         "agents/openai.yaml": "sha256:bfa517852281b0de7d999938a99137fbd07d4517f558395919cdb8dc5d9e372b",
@@ -470,12 +372,12 @@
         "rel": "oil-ui-pro",
         "url": "https://ui.oiloil.org",
         "install": "npx github:oil-oil/oil-cli install oil-ui-pro",
-        "version": "0.34.9"
+        "version": "0.35.3"
       },
       "recorded": "2026-12-04",
-      "uses": "阶段 3-4：设计契约、视觉方向与关键样板的主责技能",
-      "digest": "sha256:5aea08ea53a095da71f93e6e71e12d3813b34962037204b125fd47e2f55a58a2",
-      "file_count": 155
+      "uses": "界面产品 SOP：设计契约、视觉方向与关键样板的主责技能",
+      "digest": "sha256:2cd3a9a0af1a079e6264e294a01ca58951f8c174890ab8889a8fe99c0109c3ee",
+      "file_count": 153
     },
     {
       "name": "oil-visual",
@@ -490,12 +392,12 @@
         "rel": "oil-visual"
       },
       "recorded": "2026-12-04",
-      "uses": "阶段 3-5：解释图与透明插画的样板、完整制作与视觉检查",
-      "digest": "sha256:b38217e0a89a8769bcfac55982adaed8f2dd386012e67160f01a89939dee6b54",
+      "uses": "图片 SOP：统一漫画墨线解释图与透明角色/物件素材；不是通用生图器；与 image-gen 的六段 Brief 分工",
+      "digest": "sha256:c094b877f4612e718f47d9b271917cd1cb179991e1db05a35502225efe5c6689",
       "files": {
-        "agents/openai.yaml": "sha256:a2eb83b5f14e0cec1d1f4c6c422c61c2023f48cd6cfd4560940d64d572ecde18",
+        "agents/openai.yaml": "sha256:782d810bd90413819279042c3d0657ab32c3ab35043d2aa4f3fec7703ca30c60",
         "assets/readme/hero-character.png": "sha256:b5a4cda78a10f988ecba3bcb7aabac60ed72d49a8d17589486c13cc14b37406c",
-        "assets/readme/hero.svg": "sha256:4fde34e3e7521842224c87d300d8b0676b9587c7821937f765e2c4053b257513",
+        "assets/readme/hero.svg": "sha256:47f1c151ccfc98bb853ff1a97f9e9008cf5467a0be2ff5485e8c8d87515a2705",
         "examples/agent-workflow-square.png": "sha256:fd67822c690bb15477f667279ff0b041233f628b44a428239e6dcf401eb4f203",
         "examples/explainer-agent-workflow.png": "sha256:be9cc46eb4b45087bf6ba365965c08fcfd013751219a53e916a5b9912d1a16b4",
         "examples/explainer-cost-comparison.png": "sha256:6bec7b5c8688fe1ef19d3bbda5fabadda63c52f45432448f7889041c79677057",
@@ -505,69 +407,8 @@
         "examples/pipeline-bottleneck.png": "sha256:25610cc62a3fd413bdf65534539423d8988331da2fabf42f3148c6777e920c5a",
         "examples/simplify-trim.png": "sha256:3bc10d29fb3948edc1423b74796420ccba6641d10ba4c4b93f0f71290ac92259",
         "examples/transparent-illustration.png": "sha256:b5a4cda78a10f988ecba3bcb7aabac60ed72d49a8d17589486c13cc14b37406c",
-        "scripts/cutout.py": "sha256:a40eee984e6a3af5cf09ce41c93fbf3c8c7d7a7eccb695cc4a531e642055aac3",
-        "SKILL.md": "sha256:a536e271aff6a2f540bc6ffe97d8815e7fab206caae6ffbc9d3c95dd07a7d709"
-      }
-    },
-    {
-      "name": "project-map",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "hayou2002/project-map",
-        "subpath": "",
-        "commit": "",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "project-map",
-        "version": "0.2.0"
-      },
-      "recorded": "2026-12-04",
-      "uses": "阶段 5：按需将页面地图和结构化项目状态渲染为可更新的项目导览",
-      "digest": "sha256:4b5d500ac8a9b6f5e0a19669073ad1b1fa75523c9a1f08161fb1adbead40e97b",
-      "files": {
-        "assets/paper-texture.png": "sha256:3aa411635243064ee677bb034a1ec6e0c00019fecbbf1dc6a356f8318fdbdc84",
-        "assets/readme/hero.svg": "sha256:f2fedaaf899847910d0724f3d66040885765088add5f3c53574ed04a27bdf910",
-        "recipes/comparison.md": "sha256:a03ada1e7f01b09d3d556b24c5351236602fbaf16f35c9b15306aee1712723b3",
-        "recipes/issue-board.md": "sha256:d0690b82f961a9431add5ce8a2d9659de9cc6c5f4b570cffcedfccd587fad8cd",
-        "recipes/module-map.md": "sha256:ef6957e4bd183bb4fcd26a409ef7926c3572ced1c14e1f197e00b201781ddf79",
-        "recipes/progress.md": "sha256:fddc5a930ead91b4ca4a23a0ce502c53e86f3387fbf6d7a28f5eefad198fdc7a",
-        "recipes/roadmap.md": "sha256:c734dd712e650578daaf132667c08402c43e0cdb868560547d0d80d1d86d9fd7",
-        "recipes/status-table.md": "sha256:bd591d71d2e9eb32e46211265b954c42c7391edcd53b69866bce791b471ceddf",
-        "references/hana-style.md": "sha256:f7edaef2ad8f18cc19f1dbb248dd7e98f5bb8405e4a420ee27050fc00da0a17e",
-        "references/house-style.md": "sha256:51d16301307425032aea5349b8504c4bd7f95bf8abb95683937112f8decd7293",
-        "references/notice.md": "sha256:5b307440ff34a151da989c70181a00733b19e8d6c8506a645776f966600207d3",
-        "references/recipe-selection.md": "sha256:115e2d1da5d2526dc596e5eb1b1d9c9975365c3f2301e5ffd9d5c37201ab4bbf",
-        "references/style-recipes.md": "sha256:6ebca2ac9b5bd045b0285cc805c924ffb4a39dd8deaeb17f05d4bc6fd3d44919",
-        "scripts/build_templates.py": "sha256:8e4b5d040f43ea258c0ce15f17cfe652ce8f89898c3dfc3772e6a75fb3846b2e",
-        "SKILL.md": "sha256:9a91569aa2ea5d26c4dfc0c7b1a0c2dd193c0208a1ec2bb85baf9a3e6b2cf57c",
-        "templates/comparison.html": "sha256:7109fb76f603c985d6f3478aa0d809d0cc90c291e9f7523ee92907d9dba0adcf",
-        "templates/issue-board.html": "sha256:138c05595c0268dcf1d93683f2e229514ed80fad62bd4b6a4d9ce0370b45e4c4",
-        "templates/module-map.html": "sha256:ef9966e8954e943f1680ff918ef000781ef968133e89fe9f26dd3bc2eb95c5e5",
-        "templates/progress.html": "sha256:293ffe70ec5a9215fa0ebc3b1ce07b653b342363374586ccb5dbb27b8c0c5ecb",
-        "templates/roadmap.html": "sha256:b0a9d326154953bd3859cdd2f53d13dd4e37695cfc411c0355481a9c4c5726e1",
-        "templates/status-table.html": "sha256:53049750ef2ab648c519d2270b4651dec76ad306a33faef8b87829f7df22852a"
-      }
-    },
-    {
-      "name": "review-animations",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "label": "本机目录",
-        "root": "shared",
-        "rel": "review-animations",
-        "repo": "emilkowalski/skills",
-        "subpath": "skills/review-animations",
-        "url": "https://github.com/emilkowalski/skills",
-        "version": "f2a50de0df80"
-      },
-      "recorded": "2026-12-04",
-      "uses": "阶段 7：存在界面动效时显式调用，输出问题、修复建议与通过或阻断结论",
-      "digest": "sha256:c6d5179d7ea2e820428fe22149a3afb04896eb57ad73380b668b37017445067f",
-      "files": {
-        "SKILL.md": "sha256:665d19fe80592bf7c9d0b073c2fed287ee86eee0c8197f2dfd82fb217aa65b57",
-        "STANDARDS.md": "sha256:d1c6981a99ca5b4bd10f932e56becabdc41b60f3426600c180b82f119ba9b26d"
+        "scripts/cutout.py": "sha256:ba721fb14b9dc978243949a41100a01c7ec52cbc8a46ece8a8a94a9a2d73c938",
+        "SKILL.md": "sha256:19853cfb7ab602fa6f25194df9fb45fca99814b99aa514c1167f75aae6190f99"
       }
     },
     {
@@ -577,13 +418,14 @@
         "kind": "github",
         "repo": "oil-oil/vibe-hub-skill",
         "subpath": "skills/vibehub",
-        "commit": "260e74549ab2d0415d727a2668de61bf730530ae",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "vibehub"
+        "url": "https://vibe-hub.org",
+        "root": "shared",
+        "rel": "vibehub",
+        "label": "GitHub",
+        "commit": "260e74549ab2d0415d727a2668de61bf730530ae"
       },
-      "recorded": "2026-12-04",
-      "uses": "阶段 1-2：把模糊需求转成专业、可验收的表达，提供术语解释与 VibeHub 导航",
+      "recorded": "2026-12-12",
+      "uses": "默认支持层：把用户模糊描述转成 Vibe Coding 准确术语，并附一句通俗解释；设计采访与需求澄清",
       "digest": "sha256:6828b47e3ecd9a9e201f4605e489850840a723ce68215b22bc0b61c70ce711c5",
       "files": {
         "agents/openai.yaml": "sha256:18d92bcac85cc90093638a6835d79836e18dc398c605df17b8a3bd18d24350ad",
@@ -593,80 +435,38 @@
       }
     },
     {
-      "name": "web-design-guidelines",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "oil-oil/agent-skills",
-        "subpath": "skills/web-design-guidelines",
-        "commit": "ba46938889d4e58635362fb8f618e1178ac3ec46",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "web-design-guidelines"
-      },
-      "recorded": "2026-12-04",
-      "uses": "车道 ① 验收：可读性、可访问性与网页通用规范",
-      "digest": "sha256:08e68b45423a19d2d357f8da7a3a05f28f6c45858450535fb35a94ce9ba2407a",
-      "files": {
-        "SKILL.md": "sha256:f4647ca866a3accf763777f83e7682954f0187cd6bea7eea0399796652414e8f"
-      }
-    },
-    {
       "name": "wf-agent-team",
       "mode": "reference",
       "source": {
         "kind": "github",
         "repo": "hayou2002/wf-agent-team",
         "subpath": "",
-        "commit": "",
-        "label": "magpie 库",
-        "root": "library",
+        "url": "https://github.com/hayou2002/wf-agent-team",
+        "root": "shared",
         "rel": "wf-agent-team",
-        "version": "0.0.1"
+        "label": "GitHub",
+        "version": "0.1.4"
       },
-      "recorded": "2026-12-04",
-      "uses": "可选小队：中文阶段沟通、探索与设计分工、单切片执行、审查与长任务交接；每批获准后派遣",
-      "digest": "sha256:d584ab7e7b3063bc8fb797c0f6b79fdeb3b30f10c4ca6cbf27c7cc69a767d790",
+      "recorded": "2026-12-12",
+      "uses": "默认支持层：复杂设计的独立探索、切片制作、截图评审与交接；简单任务不扩队",
+      "digest": "sha256:0eda418b77ba35f40c86711ad13e8d50c797cd0c35b710c7714514a2ebd24836",
       "files": {
-        "agents/Designer.toml": "sha256:42ac664f1dcc5bcb73b4e59c2a4ada8384750085046407927dba8a1aa1717385",
-        "agents/Executor.toml": "sha256:905632dbfaf3a4849ca937edd7b8f9d497bad397b321aa2575ed6805082cc489",
-        "agents/ExpertAdvisor.toml": "sha256:49a0594b533bd5f457d56f9f84aac3f842d483c3df47c145afbd2411020811dd",
+        "agents/Designer.toml": "sha256:e74d93a6c03d6591ce0d641e5c45d1d2e4045615f33a94c8e93043bbec31a115",
+        "agents/Executor.toml": "sha256:98155129c1c318681fa2d66f7eaf70ddc4ed24e0eae6ccbbd1e0f8e0f51c8c06",
+        "agents/ExpertAdvisor.toml": "sha256:7ae1b14ae57e84fc52899f8c67ae399421bec0c82e301505e7b962bad41fc6df",
         "agents/Explorer.toml": "sha256:c922a99183b7b95a298b4caf82106689cf53b70d9b805701bee20d6e1fd345af",
         "agents/Reviewer.toml": "sha256:56936ec99f36873925f12247c9b159076b620e0707493c6b5ad8f1b543306e31",
-        "assets/agent-dashboard.html": "sha256:147dac7c1a3471e0554b9712507137aa8f9d743546f8d478a31a630bc83a6d9a",
-        "assets/readme/hero.svg": "sha256:3d295c9554315ac0831afa2ee312f7d3d56ee1ed077dd1221f890756b2d4446a",
-        "references/backends.md": "sha256:30256a538a23cdd5dc969c43b87412ea8b6ee41f6d849ef8b02659083f690a48",
-        "references/communication.md": "sha256:4b9f3f7717736959527b2b64f32fcdeb3f3312097dc4d7b9d584be5716707e6e",
-        "references/constraints.md": "sha256:228cf0cb1ea9895eb05a45f74eccb8ac1f2e5ff60aa628ad9e9d9f741f9313f2",
+        "assets/readme/hero.svg": "sha256:c76cb35a1f9f745f4635f575bcb1c137bbbd6a172781b204cd7a2fee89924a06",
         "references/default-sentinel.toml.example": "sha256:efb17dab35669dfda8cdae704f790e655c93ac9bc7706a974022a87d5fab2067",
-        "references/environment.md": "sha256:d5d5f6509531652c4fe87b6726dce51225cd8f0ade3c255cac80b932a4c0ef25",
-        "references/habits/README.md": "sha256:2bd7e45e46fdeb70140cbd3cb4a4a2a17e631f20d1e375c29b53d4dd0b117810",
-        "references/habits/teams.local.json": "sha256:1120fd81b3d1cfc4ce7137a931b1531e19fcb58a1904266762658baed67b70ff",
-        "references/habits.md": "sha256:254d884dd0411d29f0d92e5d5ee2130c71cb07c2359b4e67ea02d5c30600c6f1",
-        "references/kimi-mcp.md": "sha256:bb06d24a08ffca3f086e0a0dccf243f23e5f06eebd23a5104c734069ba0a6aa2",
-        "references/model-evidence.md": "sha256:04a4bdc3e29b8bd1a8b125840bb0c59d34732a15fe1105ebe8687f0eb587abc2",
-        "references/playbook.md": "sha256:619161e4a40d7450fcad3d9a6aef7599f0f4d2b1c59770672b1ab9568bb579e3",
-        "references/project-management.md": "sha256:1f83a65762a5acacba0782dd9b29ac4855a1cb7299f5d3fdab48487622d2d133",
-        "references/roles.md": "sha256:0d199a2b3fefe1f29a484dc3b3bfb5f9791cb7918a2408559cadb741f6220425",
-        "references/setup.md": "sha256:c2cf8fd8fad8a24780aadce8b8602c7332b533fd27a02b9792402c1b193d8f10",
-        "references/sops/_template.md": "sha256:997128dd00aab016fa449cf7c34abc1d94bbcbaab787af19224554b4fd3d295b",
-        "references/sops/handoff.md": "sha256:81abb0260be06cca2dc6fd2fda01b0cf0b72408ee27d7e7cb4ad6379d9547053",
-        "references/sops/index.md": "sha256:350ebf5b932f61a15d566151488ed9c43d13b3c06d1359ea0274deb6eacfa005",
-        "references/sops/vibecode.md": "sha256:cf7264082f8fbacb16cb3a4fd57b9cba3072cf9b1f9b01dca50b1538395a0d44",
-        "references/teams.example.json": "sha256:50e7cf86e783ffa8b9fe07cf6b8a141194665fb514016bd51ceb5452ad25f559",
-        "scripts/agent_dashboard.py": "sha256:8128263157e65f26d858f221f73a6e0643e5551a2b7e0403c773b5a2d24e6a07",
-        "scripts/check_handoff.py": "sha256:78706b19a2f6769ae02f92de74f334ef05f7f4759e24ef91065ba4d5a9337af8",
-        "scripts/ensure_agent_effort.py": "sha256:d23fb3df7a45a6163262e45f82da2a1151ca74622caa67455874e6cc85f10a6b",
-        "scripts/ensure_kimi_mcp.py": "sha256:9738f92a59e91cb26827f2e40f5beeca73295a965d07c57e219f43a019f5409f",
-        "scripts/preflight.py": "sha256:6444dcd7c31ac063e9c1f69fd47022e5d74f97ea975132ddbb2076adbc946b43",
-        "scripts/team_tools.py": "sha256:2bc1fda3cf676ecb6865e873fddec42abacddda14c5e16fb70e2c508ca6e0f10",
-        "SKILL.md": "sha256:4e43b1fb36cfb90370f1d2e93d6bc4abec19d92c9484eb2b0f0d10b04d91a1dd",
-        "tests/test_ensure_kimi_mcp.py": "sha256:36d26349dd83024d322d50fd4674f36a44dfd74a56559cfa2de7195f0e47e183",
-        "tests/test_team_tools.py": "sha256:82a722e887b4a86346d571a2ada5ce0e1dc7b0c138d4d95a8a47e2d3e71a3e55"
+        "references/environment.md": "sha256:ba93f7018d81419518ee0cef88fd6676315d85d996e97abe4a76c2a75db49ae2",
+        "references/habits.md": "sha256:14f96b38f9cd63a2b8b8fdd718e22e6c6db63186fbce3f920dd14bf15926e151",
+        "references/playbook.md": "sha256:9d75e162771514cbbdea27dccb48840aaeb58350b5d7e6e2b677a23ee8a7456e",
+        "references/setup.md": "sha256:50f21fc6999bf0c65587c228fd05f764eb43e340328f63df2fb486847ba1c7d7",
+        "SKILL.md": "sha256:f9dcd414570796a92859362b7ec56501c82c38842a313928263392bb0be7734a"
       }
     }
   ],
-  "env_digest": "efcac9a53400ae8681d9efc3643210b8d319f93c599e32ae460bf36faafd2624",
+  "env_digest": "7edf9d28d2ece42467266ce94940bfc6a8c49963554f8630ebb71e79a0844897",
   "scripts": [
     {
       "name": "design_check",
@@ -719,9 +519,19 @@
       "date": "2026-12-08",
       "version": "0.1.1",
       "reason": "接入 handraw-style 图片支线：默认出图、子技能分派、图片验收与边界，细节进 references/image-design.md"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.1.2",
+      "reason": "自 0.1.1 起重构为基础六步 + 分支 SOP，技能分生产核心 / 默认支持 / 按需增强三层；补设计契约模板、已有产品体检、状态矩阵、性能/隐私验收、方向样板与 Oil Book 规则；补 DESIGN.md 沉淀、独立截图复审和组件/图标底座。此次把本地未发布的 0.2.x/0.3.x 草案号统一收口为 0.1.2"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.1.2",
+      "reason": "审阅盖章：2026-12-12 审阅：0.1.2 基础六步 + 分支 SOP；补 DESIGN.md 沉淀、方向差异三维度、无上下文截图复审、组件/图标底座；validate 0 错 0 警告；deps --portable 17 项齐全；真实设计任务试用待做"
     }
   ],
   "schema": 2,
-  "maker": "0.0.1",
-  "reviewed": "2026-12-04"
+  "maker": "0.0.6",
+  "reviewed": "2026-12-12"
 }
