@@ -3,7 +3,7 @@ name: wf-design
 description: "当用户要做网页、App、后台、落地页、图片、图表、演示、图标、交互动效，或要评审/改进视觉产物时使用；先定任务与分档，核验事实与参考，写设计契约，用 2～3 个差异明显的方向样板确认，再按产物进入 SOP 制作和真实验收。不用于普通办公文档、知识笔记、学习材料、只改文案或一个间距，也不替代完整开发、部署与发布。"
 license: MIT
 metadata:
-  version: "0.1.3"
+  version: "0.1.5"
 ---
 
 # 设计工作流
@@ -15,6 +15,8 @@ metadata:
 ## 什么时候用
 
 做网页、App、后台、界面模块、成图设计稿、图片、图表、演示、图标、交互动效或视觉型展示物料。
+
+界面操作流程还没定（新功能、流程简化、误操作排查）时，先用 `oil-ux` 定流程，再把方案交给界面实现。
 
 不走：普通办公文档（`wf-office`）、知识笔记与正式文件排版、学习材料（`learning-material-design`）、只改文案或一个间距、完整开发/部署/发布。
 
@@ -35,6 +37,8 @@ metadata:
 | 5 | 分支制作 | 读命中的 SOP，按已确认契约做真实切片 | 当前切片能运行/能看/能验收 | 改契约或跨片时先确认 |
 | 6 | 验收交付 | 底线、方向、细节、真实画面、独立复审和实现分项验收 | 每条结论有证据；L2/L3 或视觉大改有独立截图复审记录；未验证项写清 | 没真看过不算通过 |
 
+界面任务的操作流程还没定时，步骤 1–3 先由 `oil-ux` 给流程方案：什么算办成、最少的决定、确认放在后果之前、中断后接着办；视觉与界面仍归 `oil-ui-pro`。
+
 方向样板不要修补一个明显平庸的首稿；首稿只是模板感，换方向，不在旧地基上反复加装饰。这个判断来自 Oil Book 的 AI 界面设计经验。
 
 方向差异必须落在字体、版式、色彩三个维度，不能只换颜色；需要时明确要求「大胆排版，打破居中对称和常规卡片堆叠」。方向选定后，把配色、字体、字号、间距、圆角、组件和图片策略沉淀到项目 `DESIGN.md`，后续页面只引用，不在每个页面重新发明。
@@ -49,7 +53,7 @@ metadata:
 
 | 界面与内容 | 默认主路径 | SOP |
 | --- | --- | --- |
-| 网页、App、后台、落地页、界面模块 | `oil-ui-pro` → `oil-frontend`；艺术落地页可选 `oil-art-landing` | [ui-product](references/sops/ui-product.md) |
+| 网页、App、后台、落地页、界面模块 | `oil-ux`（流程未定时）→ `oil-ui-pro` → `oil-frontend`；艺术落地页可选 `oil-art-landing` | [ui-product](references/sops/ui-product.md) |
 | 成图设计稿、按截图还原、小程序高保真 | `draw-ui` | [ui-product](references/sops/ui-product.md) |
 | 封面、插画、海报、社媒卡、信息图、IP、电商图、摄影 | `image-gen` + [六段 Brief](references/image-prompt.md)；漫画墨线/透明素材用 `oil-visual` | [image](references/sops/image.md) |
 | 图表、架构图、流程图、时序、ER、桑基、数据图 | `diagram-design`；纯数据图可选 `data-visualization` | [diagram](references/sops/diagram.md) |
@@ -67,11 +71,11 @@ metadata:
 | 用户点名的 HTML 分享文档 | `oil-html` | [html-share](references/sops/html-share.md) |
 | 有授权的参考站复刻、逆向 | `clone-website`（按需安装） | [clone-website](references/sops/clone-website.md) |
 
-分支只负责“这个产物怎么做深”；所有分支仍要过基础六步和下面的质量门。外部技能未安装时按 SOP 的降级路径走，不假装可用。
+分支只负责“这个产物怎么做深”；所有分支仍要过基础六步和下面的质量门。界面体验由三件核心技能分担：`oil-ui-pro` 管界面，`oil-ux` 管交互与流程，`oil-motion-effect` 管动效反馈。外部技能未安装时按 SOP 的降级路径走，不假装可用。
 
 技能按三层使用，不把“会用一点设计”的都塞进生产核心：
 
-- **生产核心**：每个分支真正需要的主技能，共 12 个：`oil-ui-pro`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。
+- **生产核心**：每个分支真正需要的主技能，共 13 个：`oil-ui-pro`、`oil-ux`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。
 - **默认支持层**：在基础六步的固定节点挂载，不单独承担一个分支：`oil-tone` 在步骤 3 和 6 统一标题、按钮与交付表达；`vibehub` 在步骤 1 把模糊描述转成准确术语；`oil-art-landing` 在步骤 4–5 做艺术品牌官网/多屏落地页视觉稿；`wf-agent-team` 在步骤 4–5 组织独立探索、切片制作与评审。
 - **按需增强**：只在对应产物出现时加载：`oil-showcase`、`handraw-style`、`oil-cover`、`bulkgen`、`clone-website`、`ux-review`。
 
@@ -81,6 +85,7 @@ metadata:
 
 - **底线**：逐条过 [quality.md](references/quality.md) 的 Floor；任何一条失败即阻断。
 - **方向**：一个记忆点、镜像测试、真实材料三栏；例外写理由。
+- **流程**：有流程方案的界面任务，确认放在后果之前、中断后能接着办，界面说出口的结果逐条核实，模拟的标明模拟。
 - **细节**：字体、图标、动效按 [quality.md](references/quality.md) 的细节补遗。
 - **独立复审**：L2/L3 或视觉大改，用无上下文子 Agent 只看截图和 2–4 张 Moodboard 参考图，按 10 分制指出位置与改法；低于 9 分在当前切片修，最多 2 轮，不无限循环。
 - **分产物验收**：按 [acceptance.md](references/acceptance.md) 只读对应小节。

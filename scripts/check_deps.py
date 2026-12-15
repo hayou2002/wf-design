@@ -153,6 +153,8 @@ def install_command(entry):
 
 
 def source_gap(entry):
+    if entry.get("mode") == "bundle" or entry.get("vendor"):
+        return ""
     source = entry.get("source", {}) or {}
     if source.get("private"):
         return ""
@@ -227,7 +229,7 @@ def rows(data, no_run=False):
             "status": status,
             "installed": installed,
             "version": skill_version(path) if installed and path.is_dir() else "",
-            "source": gap or (entry.get("source") or {}).get("repo", "") or (entry.get("source") or {}).get("url", ""),
+            "source": source_label(entry),
             "install": install_command(entry),
             "auto": looks_like_command(install_command(entry)),
         })

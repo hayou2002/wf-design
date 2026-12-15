@@ -4,7 +4,7 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "sources": [
     {
       "name": "design-reference-library",
@@ -380,6 +380,25 @@
       "file_count": 153
     },
     {
+      "name": "oil-ux",
+      "mode": "reference",
+      "source": {
+        "kind": "url",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "oil-ux",
+        "url": "https://ui.oiloil.org",
+        "install": "npx github:oil-oil/oil-cli install oil-ux",
+        "version": "0.36.0"
+      },
+      "recorded": "2026-12-15",
+      "uses": "生产核心（界面体验三核心之一）：界面任务的交互与流程——什么算办成、最少的决定、确认放在后果之前、中断后接着办；流程方案是设计契约的输入，界面交 oil-ui-pro / oil-frontend 实现",
+      "digest": "sha256:5a903a857bf0ab753680f1763506ca2ad61a8d2f7d7c53d99df46f98ec9fc981",
+      "files": {
+        "SKILL.md": "sha256:c8ddf4b25c31a96bd284811a8b89b0f6f9093cd451752b0edec88fd2541f1c78"
+      }
+    },
+    {
       "name": "oil-visual",
       "mode": "reference",
       "source": {
@@ -466,7 +485,7 @@
       }
     }
   ],
-  "env_digest": "7edf9d28d2ece42467266ce94940bfc6a8c49963554f8630ebb71e79a0844897",
+  "env_digest": "d320d2528cadb6c2a2f4d6a2fc30939625c94cf7095add6728c60a9dd462a217",
   "scripts": [
     {
       "name": "design_check",
@@ -486,7 +505,7 @@
       "entry": "scripts/check_deps.py",
       "test": "",
       "target": "",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-15"
     }
   ],
   "history": [
@@ -534,6 +553,16 @@
       "date": "2026-12-12",
       "version": "0.1.3",
       "reason": "补齐模型原生审美与 DesignArena 参考、采访与 Moodboard、Selector 精准点选、评审基准与轮数、做减法清单、绿幕序列帧动效"
+    },
+    {
+      "date": "2026-12-15",
+      "version": "0.1.4",
+      "reason": "接入 oil-ux 为默认支持层：界面任务操作流程未定（新功能、流程简化、误操作排查）时，在步骤 1–3 先产出流程方案（什么算办成、最少的决定、确认放在后果之前、中断后接着办）并写进设计契约；同步 ui-product SOP、验收卡、SOP 索引、README 与 habits；与 oil-ui-pro 分工为流程归 oil-ux、视觉与界面归 oil-ui-pro，不新增分支"
+    },
+    {
+      "date": "2026-12-15",
+      "version": "0.1.5",
+      "reason": "按用户意见调整分层：oil-ux 从默认支持层提进生产核心，与 oil-ui-pro、oil-motion-effect 并列为界面体验三核心（UI 管界面、UX 管交互、动效管反馈）；SKILL.md、README、SOP 索引、habits 同步；不新增产物分支和 SOP，主路径与挂载点不变"
     }
   ],
   "schema": 2,
