@@ -354,7 +354,7 @@
         "commit": "ff2edfd4c5858bea83041bb3b23d68bec374ef31"
       },
       "recorded": "2026-12-12",
-      "uses": "默认支持层：设计契约、界面文案和最终交付前统一表达；只改文字，不改版式与视觉判断",
+      "uses": "生产核心（界面体验四核心之一）：跨产物参与构思、实际文案与图文验收，保持事实和语气一致",
       "digest": "sha256:ca2e32887a555776a9f6a950385a75d9bb8ccef9e4d5bc265c831a9d2e5dcb9b",
       "files": {
         "agents/openai.yaml": "sha256:bfa517852281b0de7d999938a99137fbd07d4517f558395919cdb8dc5d9e372b",
@@ -392,7 +392,7 @@
         "version": "0.36.0"
       },
       "recorded": "2026-12-15",
-      "uses": "生产核心（界面体验三核心之一）：界面任务的交互与流程——什么算办成、最少的决定、确认放在后果之前、中断后接着办；流程方案是设计契约的输入，界面交 oil-ui-pro / oil-frontend 实现",
+      "uses": "生产核心（界面体验四核心之一）：界面任务的交互与流程——什么算办成、最少的决定、确认放在后果之前、中断后接着办；流程方案是设计契约的输入，界面交 oil-ui-pro / oil-frontend 实现",
       "digest": "sha256:5a903a857bf0ab753680f1763506ca2ad61a8d2f7d7c53d99df46f98ec9fc981",
       "files": {
         "SKILL.md": "sha256:c8ddf4b25c31a96bd284811a8b89b0f6f9093cd451752b0edec88fd2541f1c78"
@@ -411,7 +411,7 @@
         "rel": "oil-visual"
       },
       "recorded": "2026-12-04",
-      "uses": "图片 SOP：统一漫画墨线解释图与透明角色/物件素材；不是通用生图器；与 image-gen 的六段 Brief 分工",
+      "uses": "图片 SOP：统一漫画墨线解释图与透明角色/物件素材；不是通用生图器；与 image-gen 的生图策略 分工",
       "digest": "sha256:c094b877f4612e718f47d9b271917cd1cb179991e1db05a35502225efe5c6689",
       "files": {
         "agents/openai.yaml": "sha256:782d810bd90413819279042c3d0657ab32c3ab35043d2aa4f3fec7703ca30c60",
@@ -563,6 +563,11 @@
       "date": "2026-12-15",
       "version": "0.1.5",
       "reason": "按用户意见调整分层：oil-ux 从默认支持层提进生产核心，与 oil-ui-pro、oil-motion-effect 并列为界面体验三核心（UI 管界面、UX 管交互、动效管反馈）；SKILL.md、README、SOP 索引、habits 同步；不新增产物分支和 SOP，主路径与挂载点不变"
+    },
+    {
+      "date": "2026-12-16",
+      "version": "0.2.0",
+      "reason": "美术与功能双线、界面体验四核心、生图三档和分项验收，按任务精简确认"
     }
   ],
   "schema": 2,

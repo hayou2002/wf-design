@@ -40,7 +40,8 @@
 | oil-ui-pro | oil-oil/oil-ui（Pro 通过 oil-cli），v0.35.3 | UI/UX 方向、设计契约、真实浏览器截图评审 | 只做设计判断，不写业务代码 |
 | oil-frontend | oil-oil/oil-frontend，MIT | 组件、Token、数据状态、弹层、动效性能与前端验证 | 不做视觉方向；视觉判断回 oil-ui-pro |
 | draw-ui | oil-oil/draw-ui | 成图设计稿、按截图/设计稿还原、小程序高保真 | 不用于普通插画、海报、图表 |
-| image-gen | 本工作流内置副本 | 本机文生图/改图执行通道 | 只负责执行；提示词按 [六段 Brief](image-prompt.md) |
+| oil-tone | oil-oil/oil-tone，MIT | 用户可见文案 | 贯穿方向探索、样板和成品走读，核对事实和语气 |
+| image-gen | 本工作流内置副本 | 本机文生图/改图执行通道 | 只负责执行；提示词按 [生图策略](image-prompt.md) |
 | oil-visual | oil-oil/oil-visual，MIT | 漫画墨线解释图、透明角色/物件素材 | 不是通用生图器；不套写实摄影/电商/UI |
 | diagram-design | cathrynlavery/diagram-design，MIT，v2.6 | 54 类架构/流程/数据图 HTML/SVG | 首次使用过 style guide gate；Windows 用 `py -3` 跑 `self_check.py` |
 | oil-ppt | oil-oil/oil-ppt，v1.0.0 | 轻量 16:9 HTML 演示、已有 oil-ppt 项目、按需 PPTX | 不做旧 PPT 翻新/多画幅组图；那类走 oil-slide |
@@ -58,7 +59,6 @@
 
 | 技能 | 来源与许可 | 挂在哪一步 | 边界 |
 | --- | --- | --- | --- |
-| oil-tone | oil-oil/oil-tone，MIT | 步骤 3 设计契约、步骤 6 交付前 | 只改表达，不改版式、事实和设计判断 |
 | vibehub | oil-oil/vibe-hub-skill，MIT | 步骤 1 任务与分档 | 把模糊描述转成准确术语；表达已经准确时不硬加教学 |
 | oil-art-landing | Oil UI Pro 配套，Proprietary，v0.35.3 | 步骤 4–5 艺术品牌官网/多屏落地页 | 只做视觉稿；代码落地交 oil-ui-pro / oil-frontend |
 | wf-agent-team | hayou2002/wf-agent-team，MIT，v0.1.4 | 步骤 4–5 复杂设计的探索、切片与评审 | 简单任务、同文件强耦合、方向未定不扩队 |
@@ -70,8 +70,8 @@
 | 技能 | 来源与许可 | 什么时候装 | 未安装时 |
 | --- | --- | --- | --- |
 | oil-showcase | oil-oil/oil-showcase，MIT，v0.3.0 | 产品截图展示卡、功能拆解图、Bento 总览 | 用 oil-slide 单页输出或固定视口截图 + 手写卡片 |
-| handraw-style | yang0/handraw-style，MIT + 署名，v1.9.15 | 需要 373 画风/188 图型/36 色的图片选择库 | 用 image-gen + 六段 Brief；需要统一漫画语言时用 oil-visual |
-| oil-cover | oil-oil/oil-cover，MIT | B站/小红书 AI 工具视频封面、三画幅缩略图 | 用 image-gen + 六段 Brief 做普通封面 |
+| handraw-style | yang0/handraw-style，MIT + 署名，v1.9.15 | 需要 373 画风/188 图型/36 色的图片选择库 | 用 image-gen + 生图策略；需要统一漫画语言时用 oil-visual |
+| oil-cover | oil-oil/oil-cover，MIT | B站/小红书 AI 工具视频封面、三画幅缩略图 | 用 image-gen + 生图策略 做普通封面 |
 | bulkgen | oil-oil/bulkgen-skill，MIT | 单主题批量图、宫格变体、参考图编辑、HTML 预览 | 用 image-gen 逐张生成 + 本地拼总览 |
 | clone-website | JCodesMore/ai-website-cloner-template，MIT | 有授权的参考站结构/视觉复刻 | 截图 + 计算样式分析 + 手写实现；无授权只做结构分析 |
 | ux-review | Trystan-SA/product-engineer-skills，MIT | 实现后的 loading/empty/error、可访问性、设计系统漂移审查 | 用 quality.md + acceptance.md 的 UI 检查；该技能插件级安装未验证 |
@@ -90,7 +90,7 @@
 | Oil Book · AI 界面设计 | [quality.md](quality.md)、[habits.md](habits.md) | 2～3 个差异方向、不要修补平庸首稿、AI slop 信号 | 文章原文与作者模板 |
 | Oil Book · 透明背景素材 | [quality.md](quality.md)、[image-design.md](image-design.md) | 真 Alpha、cutout 备用路径、不要棋盘格伪造 | 具体模型参数与示例文件 |
 | Oil Book · AI 生图指南 | [habits.md](habits.md)、[image-design.md](image-design.md) | 生图适合探索/透明素材/批量图标；不能冒充最终 UI | 具体提示词模板 |
-| Oil Slide · 提示词编译与生图纪律（MIT） | [image-prompt.md](image-prompt.md) | 六段 Brief、风格 DNA、母图派生、逐字文字、设计基线 | 具体脚本、积分与品牌模板 |
+| Oil Slide · 提示词编译与生图纪律（MIT） | [image-prompt.md](image-prompt.md) | 生图策略、风格 DNA、母图派生、逐字文字、设计基线 | 具体脚本、积分与品牌模板 |
 
 ## Oil Book 参考
 
@@ -131,7 +131,7 @@
 | 界面方向与组件 | oil-ui-pro 的 `references/` 按任务选，先看 design-direction、existing-project、visual-polish |
 | 英文演示风格 | frontend-slides 的 `STYLE_PRESETS.md` 与 `bold-template-pack/`，只取样一个预设 |
 | 插画与解释图 | oil-visual 的 `examples/` 对照风格，不在工作流里复制图片 |
-| 画风、图型、配色 | 已安装 handraw-style 时，用它的 `gallery/index.html`、`gallery/layouts.html`、`gallery/colors.html` 先选编号，再读 `references/styles.json`、`layouts.json`、`colors.json` 的单条；未安装时用 `image-gen` + 六段 Brief，需要统一漫画语言时用 `oil-visual` |
+| 画风、图型、配色 | 已安装 handraw-style 时，用它的 `gallery/index.html`、`gallery/layouts.html`、`gallery/colors.html` 先选编号，再读 `references/styles.json`、`layouts.json`、`colors.json` 的单条；未安装时用 `image-gen` + 生图策略，需要统一漫画语言时用 `oil-visual` |
 
 ## 冲突对与配额
 

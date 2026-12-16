@@ -8,7 +8,7 @@ SOP 是工作流内置的做法，不是独立技能。`SKILL.md` 与 `playbook.
 | --- | --- | --- | --- | --- | --- |
 | 网页、App、后台、落地页、界面模块 | 需求、参考图、存量页面 | 能打开的页面或界面 | `oil-ux`（流程未定时）→ `oil-ui-pro` → `oil-frontend`；艺术落地页可选 `oil-art-landing` | [ui-product](ui-product.md) | 已编写，待任务验证 |
 | 成图设计稿、按截图/设计稿还原、小程序高保真 | 需求、参考图、截图 | 设计稿与还原基线 | `draw-ui` | [ui-product](ui-product.md) | 已编写，待任务验证 |
-| 封面、插画、海报、社媒卡、信息图、IP、电商图、摄影 | 主题、文案、画幅、品牌资产 | 成品图或提示词 | `image-gen` + [六段 Brief](../image-prompt.md)；统一漫画墨线/透明素材用 `oil-visual` | [image](image.md) | 已编写，待任务验证 |
+| 封面、插画、海报、社媒卡、信息图、IP、电商图、摄影 | 主题、文案、画幅、品牌资产 | 成品图或提示词 | `image-gen` + [生图策略](../image-prompt.md)；统一漫画墨线/透明素材用 `oil-visual` | [image](image.md) | 已编写，待任务验证 |
 | 图表、架构图、流程图、时序、ER、桑基、数据图 | 数据、系统关系、读者问题 | 单文件 HTML/SVG/PNG | `diagram-design` | [diagram](diagram.md) | 已编写，待任务验证 |
 | 视觉型演示、发布会、旧 PPT 翻新、3:4/9:16/1:1 图文卡片 | 内容、数据、场合、时长 | 可播放演示或组图 | `oil-slide` | [presentation](presentation.md) | 已编写，待任务验证 |
 | 轻量 16:9 HTML 演示、已有 oil-ppt 项目 | 内容、页数、交付格式 | 可播放 HTML/PPTX | `oil-ppt` | [presentation](presentation.md) | 已编写，待任务验证 |
@@ -18,9 +18,9 @@ SOP 是工作流内置的做法，不是独立技能。`SKILL.md` 与 `playbook.
 | 用户点名的 HTML 分享文档 | 内容、素材、发布方式 | 单页滚动 HTML | `oil-html` | [html-share](html-share.md) | 已编写，待任务验证 |
 | 有授权的参考站复刻、逆向 | URL、授权、范围 | 重建页面 + 结构分析 | `clone-website`（按需安装） | [clone-website](clone-website.md) | 已编写，待任务验证 |
 
-技能分三层。**生产核心**是每个分支的主技能：`oil-ui-pro`、`oil-ux`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。其中 `oil-ui-pro`、`oil-ux`、`oil-motion-effect` 是界面体验三核心，分别管界面、交互与流程、动效反馈。
+技能分三层。**生产核心**是每个分支的主技能：`oil-tone`、`oil-ui-pro`、`oil-ux`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。界面体验四核心按需使用。`oil-ui-pro` 管视觉，`oil-ux` 管交互，`oil-motion-effect` 管反馈，`oil-tone` 管文案。
 
-**默认支持层**不单独占分支，只在对应步骤挂载：`oil-tone` 管表达，`vibehub` 管术语澄清，`oil-art-landing` 管艺术落地页视觉稿，`wf-agent-team` 管复杂协作。
+**默认支持层**不单独占分支，只在对应步骤挂载：`vibehub` 管术语澄清，`oil-art-landing` 管艺术落地页视觉稿，`wf-agent-team` 管复杂协作。
 
 **按需增强**只在对应产物出现时加载：`oil-showcase`、`handraw-style`、`oil-cover`、`bulkgen`、`clone-website`、`ux-review`。
 
@@ -36,7 +36,7 @@ SOP 是工作流内置的做法，不是独立技能。`SKILL.md` 与 `playbook.
 ## 通用停点
 
 - 目标不唯一：列出候选，等用户选。
-- 视觉方向或关键样板未确认：不铺开整套。
+- 方向未定且无代选授权时，在批量制作前确认。
 - 要覆盖、删除、移动已有内容：先问。
 - 要动真实数据、权限、线上配置、费用或发布：按原业务工作流停点确认。
 - 参考站没有授权：只做结构与文字分析，不做像素级复刻。

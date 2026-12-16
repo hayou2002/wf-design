@@ -1,20 +1,34 @@
 # wf-design
 
-> 当前版本：`0.1.5`（2026-12-15）
+> 当前版本 `0.2.0`（2026-12-16）
 
-![wf-design 工作流示意:选择参考,确认样板,再完整制作](assets/readme/hero.svg)
+![wf-design 功能设计与美术创作工作流，以订阅续费页为例](assets/readme/hero.svg)
 
-不懂设计也能参与设计：先明确任务与设计契约，用少量方向样板确认，再按产物进入分支 SOP 制作和真实验收。工作流只负责组织判断、交接和确认点，具体方法留在各技能本体。
+**wf-design 是给 AI 助手用的设计工作流。** 可以只讨论一个功能、创作一幅画，也可以把产品从操作流程做到可用界面。
+
+## 试着这样提需求
+
+| 你可以这样说 | 工作流会关注什么 |
+| --- | --- |
+| 用户续费前总问还剩几天，帮我看看现有页面。 | [功能设计](references/function-design.md)先核对续费规则，检查确认页能否直接展示新到期日。 |
+| 画一只雨后捞月亮的猫，爪尖碰到水时，月光变成小鱼。 | [艺术指导](references/art-direction.md)抓住爪尖触水的瞬间，给构图和画风留出空间。 |
+| 做一个洗衣进度页，关掉再打开也知道还要等多久。 | [界面设计](references/sops/ui-product.md)同时考虑进度恢复、剩余时间的视觉层级、更新反馈和断网提示。 |
+
+## 安装
+
+```bash
+npx skills add hayou2002/wf-design
+```
 
 ## 怎么走
 
-基础六步：任务与分档 → 事实与参考 → 设计契约 → 方向样板 → 分支制作 → 验收交付。
+基础六步可合并。定目标、查事实、定成功条件、按需比较、制作、验证。
 
 - 小改只检查受影响区域，不重做整套。
-- 简单设计做 2～3 个差异明显的方向样板，确认后再制作。
+- 方向明确或已授权自主决定时直接推进。需要比较时用真实内容做 2～3 个有实质差异的方向。界面对比布局、字体、色彩和阅读顺序，图片对比叙事、视角或媒介。只改颜色不够。
 - 复杂设计增加页面地图、真实垂直切片、分批制作和逐片审查。
 - 界面操作流程还没定时，先用 `oil-ux` 定流程方案（什么算办成、最少决定、确认时机、中断恢复），写进设计契约，再交给界面实现。
-- 方向选定后沉淀项目 `DESIGN.md`，后续页面只引用这份规范。
+- 多页面项目可将已定的设计规范写入 `DESIGN.md`，供后续页面复用。
 - 已有产品先沿用现有设计体系；只有用户要比较或明确要更有辨识度时才增加候选。
 
 ## 分支 SOP
@@ -23,27 +37,27 @@
 
 分支覆盖：网页/App/后台/落地页、成图与按图还原、图片与摄影、图表与架构图、视觉型演示与轻量 HTML 演示、产品展示卡、交互动效与视频素材、成套图标、HTML 分享文档、有授权的参考站复刻。
 
-主路径按产物走：界面是 `oil-ux`（流程未定时）→ `oil-ui-pro` → `oil-frontend`；成图/按图还原是 `draw-ui`；图片是 `image-gen` + 六段 Brief，统一漫画墨线/透明素材再加 `oil-visual`；图表是 `diagram-design`；视觉型演示/多画幅卡片是 `oil-slide`，轻量 HTML 演示是 `oil-ppt`，产品展示卡是 `oil-showcase`；动效是 `oil-motion-effect` / `oil-motion`；图标是 `oil-icon`；HTML 分享是 `oil-html`。
+主路径按产物走：界面是 `oil-ux`（流程未定时）→ `oil-ui-pro` → `oil-frontend`；成图/按图还原是 `draw-ui`；图片是 `image-gen` + 生图策略，统一漫画墨线/透明素材再加 `oil-visual`；图表是 `diagram-design`；视觉型演示/多画幅卡片是 `oil-slide`，轻量 HTML 演示是 `oil-ppt`，产品展示卡是 `oil-showcase`；动效是 `oil-motion-effect` / `oil-motion`；图标是 `oil-icon`；HTML 分享是 `oil-html`。
 
 具体路由、降级方式与验收见 [SOP 索引](references/sops/index.md)；主文件不再重复整张表。
 
 ## 三层技能
 
-- **生产核心（13 个）**：`oil-ui-pro`、`oil-ux`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。每个分支只选一条主路径。
-- **界面体验三核心**：`oil-ui-pro` 管界面（视觉、版式、组件），`oil-ux` 管交互与流程（完成条件、最少决定、确认时机、中断恢复），`oil-motion-effect` 管动效反馈（状态切换、弹层转场、手感）；三者按任务叠加，不互相替代。
-- **默认支持层（4 个）**：`oil-tone` 统一面向读者的表达；`vibehub` 把模糊描述转成专业术语并解释；`oil-art-landing` 做艺术品牌官网/多屏落地页视觉稿；`wf-agent-team` 负责复杂设计的探索、切片与评审交接。它们挂在基础六步的固定节点，不各自新增一条生产线。
+- **生产核心（14 个）**：`oil-tone`、`oil-ui-pro`、`oil-ux`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。每个分支只选一条主路径。
+- 界面体验四核心按需使用。`oil-ui-pro` 管视觉，`oil-ux` 管交互，`oil-motion-effect` 管反馈，`oil-tone` 管文案。
+- **默认支持层（3 个）**：`vibehub` 把模糊描述转成专业术语并解释；`oil-art-landing` 做艺术品牌官网/多屏落地页视觉稿；`wf-agent-team` 负责复杂设计的探索、切片与评审交接。它们挂在基础六步的固定节点，不各自新增一条生产线。
 - **按需增强**：`oil-showcase`、`handraw-style`、`oil-cover`、`bulkgen`、`clone-website`、`ux-review`。只在对应产物出现时加载；未安装时按 SOP 降级，不假装可用。
 
 ## 质量门
 
 - 底线按 [quality.md](references/quality.md) 逐条过，任何一条失败即阻断。
-- 方向看一个记忆点、镜像测试和真实材料三栏；例外写理由。
+- 体验看任务结果和恢复，艺术看是否实现创作意图。
 - 细节问题在切片内修完，不留给“后续优化”。
 - 网页用真实浏览器打开，图片真打开，演示真播放，动效真实操作；没看就写“视觉未验证”。
 - 有流程方案的界面任务，确认放在后果之前，中断后能接着办，界面说出口的结果逐条核实。
-- L2/L3 或视觉大改做一次无上下文截图复审；低于 9 分先修，最多 2 轮。
+- 复杂或视觉大改时，独立评审只看目标、成品截图和必要参考，不给实现历史。按位置、影响和改法反馈，区分缺陷与审美偏好。最多两轮，未解决的风险单列。
 - 生成图不能冒充真实产品截图、客户案例或数据；透明素材必须是真 Alpha。
-- 图片提示词按 [六段 Brief](references/image-prompt.md) 写；不要把所有形容词堆在一起。
+- [生图策略](references/image-prompt.md)按约束分自由创作、艺术指导、精确控制。
 
 ## 交付前自检
 
@@ -53,17 +67,11 @@ py -3 scripts/design_check.py check <路径>
 
 检查标题、占位文字、图片路径、本机路径、SVG 和透明 PNG。退出码 1 表示有阻断项，先改再交。
 
-## 安装
-
-```bash
-npx skills add hayou2002/wf-design
-```
-
 ## 依赖
 
 技能按需安装，一个不装也能走底座（只是产出靠通用能力）。主路径缺失时按 SOP 的降级路径走，不假装可用：
 
-- 图片：`image-gen` + 六段 Brief；统一插画/透明素材再用 `oil-visual`；`handraw-style` 未安装不影响默认路径。
+- 图片：`image-gen` + 按需选生图策略；统一插画/透明素材再用 `oil-visual`；`handraw-style` 未安装不影响默认路径。
 - 图表：`diagram-design` 未安装时手写 SVG/HTML，仍按图表 SOP 自检。
 - 动效：`oil-motion-effect` 未安装时按原生 CSS/JS 和动效细则执行。
 - 演示：`oil-slide` 缺失时用 `oil-ppt` 或 HTML/CSS；`oil-ppt` 缺失时用 HTML/CSS。

@@ -29,10 +29,10 @@
 | oil-motion-effect | 0.35.3 | 引用 | GitHub oil-oil/oil-ui | npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect | 动效 SOP：界面微交互、弹层/页面转场、状态切换、滚动编排与逐帧手感检查；与 oil-motion 的连续镜头/视频素材分工 |
 | oil-ppt | — | 引用 | GitHub oil-oil/oil-ppt › oil-ppt | npx --yes skills add oil-oil/oil-ppt --skill oil-ppt | 演示 SOP：轻量 16:9 HTML 演示、已有 oil-ppt 项目与按需 PPTX；与 oil-slide 的视觉型/多画幅路径分工 |
 | oil-slide | 0.10.0 | 引用 | GitHub oil-oil/oil-slide | npx --yes skills add oil-oil/oil-slide | 演示 SOP：视觉型演示、发布会、旧 PPT 翻新、3:4/9:16/1:1 图文卡片与按需原生 PPTX；与 oil-ppt 的轻量 HTML 路径分工 |
-| oil-tone | — | 引用 | GitHub oil-oil/oil-tone › skills/oil-tone | npx --yes skills add oil-oil/oil-tone --skill oil-tone | 默认支持层：设计契约、界面文案和最终交付前统一表达；只改文字，不改版式与视觉判断 |
+| oil-tone | — | 引用 | GitHub oil-oil/oil-tone › skills/oil-tone | npx --yes skills add oil-oil/oil-tone --skill oil-tone | 生产核心（界面体验四核心之一）：跨产物参与构思、实际文案与图文验收，保持事实和语气一致 |
 | oil-ui-pro | 0.36.0 | 引用 | https://ui.oiloil.org | npx github:oil-oil/oil-cli install oil-ui-pro | 界面产品 SOP：设计契约、视觉方向与关键样板的主责技能 |
-| oil-ux | 0.36.0 | 引用 | https://ui.oiloil.org | npx github:oil-oil/oil-cli install oil-ux | 生产核心（界面体验三核心之一）：界面任务的交互与流程——什么算办成、最少的决定、确认放在后果之前、中断后接着办；流程方案是设计契约的输入，界面交 oil-ui-pro / oil-frontend 实现 |
-| oil-visual | — | 引用 | GitHub oil-oil/oil-visual | npx --yes skills add oil-oil/oil-visual | 图片 SOP：统一漫画墨线解释图与透明角色/物件素材；不是通用生图器；与 image-gen 的六段 Brief 分工 |
+| oil-ux | 0.36.0 | 引用 | https://ui.oiloil.org | npx github:oil-oil/oil-cli install oil-ux | 生产核心（界面体验四核心之一）：界面任务的交互与流程——什么算办成、最少的决定、确认放在后果之前、中断后接着办；流程方案是设计契约的输入，界面交 oil-ui-pro / oil-frontend 实现 |
+| oil-visual | — | 引用 | GitHub oil-oil/oil-visual | npx --yes skills add oil-oil/oil-visual | 图片 SOP：统一漫画墨线解释图与透明角色/物件素材；不是通用生图器；与 image-gen 的生图策略 分工 |
 | vibehub | — | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx --yes skills add oil-oil/vibe-hub-skill --skill vibehub | 默认支持层：把用户模糊描述转成 Vibe Coding 准确术语，并附一句通俗解释；设计采访与需求澄清 |
 | wf-agent-team | 0.0.3 | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | 默认支持层：复杂设计的独立探索、切片制作、截图评审与交接；简单任务不扩队 |
 
