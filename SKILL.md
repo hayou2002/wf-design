@@ -3,7 +3,7 @@ name: wf-design
 description: "当用户要求设计或评审产品功能、交互流程、网站、App、图片、图表、演示、图标或动效时使用。根据任务选择功能设计、美术创作或两者结合，按需协调 UI、UX、动效和文案，验证真实结果。不用于纯文案润色、普通办公、纯后端实现或部署发布。"
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # 综合设计工作流
@@ -36,7 +36,8 @@ metadata:
 
 | 界面与内容 | 默认主路径 | SOP |
 | --- | --- | --- |
-| 网页、App、后台、落地页、界面模块 | `oil-ux`（流程未定时）→ `oil-ui-pro` → `oil-frontend`；艺术落地页可选 `oil-art-landing` | [ui-product](references/sops/ui-product.md) |
+| 官网、落地页、作品集与展示网站 | 按访客决策顺序组织内容，艺术主视觉可选 `oil-art-landing` | [web-design](references/sops/web-design.md) |
+| 任务型 Web、App、后台与局部组件 | `oil-ux`（流程未定时）→ `oil-ui-pro` → `oil-frontend` | [ui-product](references/sops/ui-product.md) |
 | 成图设计稿、按截图还原、小程序高保真 | `draw-ui` | [ui-product](references/sops/ui-product.md) |
 | 封面、插画、海报、社媒卡、信息图、IP、电商图、摄影 | `image-gen` + [生图策略](references/image-prompt.md)；漫画墨线/透明素材用 `oil-visual` | [image](references/sops/image.md) |
 | 图表、架构图、流程图、时序、ER、桑基、数据图 | `diagram-design`；纯数据图可选 `data-visualization` | [diagram](references/sops/diagram.md) |
@@ -115,7 +116,7 @@ metadata:
 
 - 执行：[playbook](references/playbook.md)、[SOP 索引](references/sops/index.md)。
 - 模板：[设计契约](references/templates/design-contract.md)。
-- 分支：[网页与界面](references/sops/ui-product.md)、[图片](references/sops/image.md)、[图表](references/sops/diagram.md)、[演示](references/sops/presentation.md)、[动效](references/sops/motion.md)、[图标](references/sops/icon.md)、[HTML 分享](references/sops/html-share.md)、[参考站复刻](references/sops/clone-website.md)。
+- 分支：[展示网站](references/sops/web-design.md)、[界面产品](references/sops/ui-product.md)、[图片](references/sops/image.md)、[图表](references/sops/diagram.md)、[演示](references/sops/presentation.md)、[动效](references/sops/motion.md)、[图标](references/sops/icon.md)、[HTML 分享](references/sops/html-share.md)、[参考站复刻](references/sops/clone-website.md)。
 - 质量：[底线、方向与细节](references/quality.md)、[验收卡](references/acceptance.md)。
 - 经验：[habits](references/habits.md)。
 - 参考：[参考资源索引](references/references-library.md)。

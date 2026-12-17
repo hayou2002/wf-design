@@ -6,7 +6,8 @@ SOP 是工作流内置的做法，不是独立技能。`SKILL.md` 与 `playbook.
 
 | 类型 | 典型输入 | 默认产出 | 主路径 | SOP | 状态 |
 | --- | --- | --- | --- | --- | --- |
-| 网页、App、后台、落地页、界面模块 | 需求、参考图、存量页面 | 能打开的页面或界面 | `oil-ux`（流程未定时）→ `oil-ui-pro` → `oil-frontend`；艺术落地页可选 `oil-art-landing` | [ui-product](ui-product.md) | 已编写，待任务验证 |
+| 官网、落地页、作品集与展示网站 | 访客问题、品牌材料 | 原型或展示站 | 信息架构 → 阅读样板 → 视觉与实现 | [web-design](web-design.md) | 待真实项目验证 |
+| 任务型 Web、App、后台与局部组件 | 任务、数据、存量页面 | 能操作的界面 | `oil-ux` → `oil-ui-pro` → `oil-frontend` | [ui-product](ui-product.md) | 已编写，待任务验证 |
 | 成图设计稿、按截图/设计稿还原、小程序高保真 | 需求、参考图、截图 | 设计稿与还原基线 | `draw-ui` | [ui-product](ui-product.md) | 已编写，待任务验证 |
 | 封面、插画、海报、社媒卡、信息图、IP、电商图、摄影 | 主题、文案、画幅、品牌资产 | 成品图或提示词 | `image-gen` + [生图策略](../image-prompt.md)；统一漫画墨线/透明素材用 `oil-visual` | [image](image.md) | 已编写，待任务验证 |
 | 图表、架构图、流程图、时序、ER、桑基、数据图 | 数据、系统关系、读者问题 | 单文件 HTML/SVG/PNG | `diagram-design` | [diagram](diagram.md) | 已编写，待任务验证 |
