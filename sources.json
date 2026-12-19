@@ -4,7 +4,7 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "sources": [
     {
       "name": "design-reference-library",
@@ -73,7 +73,18 @@
       "recorded": "2026-12-04",
       "uses": "图表 SOP：架构图、流程图、时序、ER、桑基等 54 类 HTML/SVG 图表",
       "digest": "sha256:02b1f79c8aece845133a510dad097825b0c5e87eed1c11aa7fa41f279106b2aa",
-      "file_count": 212
+      "file_count": 212,
+      "observed": {
+        "installed": "2.6",
+        "installed_at": "2026-12-19",
+        "upstream": "0c6581776291e2af7b88ccb4b4ceca09a800e266",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "cathrynlavery/diagram-design",
+          "skills/diagram-design"
+        ]
+      }
     },
     {
       "name": "draw-ui",
@@ -90,7 +101,16 @@
       "recorded": "2026-12-07",
       "uses": "界面 SOP：成图设计稿（App、后台、游戏界面、完整落地页）与按设计稿/截图还原 HTML·CSS·小程序",
       "digest": "sha256:3f617b5327e843d743e584ea0e4fa00e51c2c9c04324d6bfb83e13e0311c445d",
-      "file_count": 71
+      "file_count": 71,
+      "observed": {
+        "upstream": "0bfd1fd195e7ee1ed5f46eeee642c58fd5e634e5",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/draw-ui",
+          ""
+        ]
+      }
     },
     {
       "name": "image-gen",
@@ -135,7 +155,18 @@
       "recorded": "2026-12-12",
       "uses": "默认支持层：艺术感品牌官网与多屏落地页视觉稿；选定方向后交 oil-ui-pro / oil-frontend 实现",
       "digest": "sha256:2f6775642537cebb5eb49f464ed52547dacc6f23a0453fa0a12c10067f2f61a9",
-      "file_count": 61
+      "file_count": 61,
+      "observed": {
+        "installed": "0.35.3",
+        "installed_at": "2026-12-19",
+        "upstream": "0.37.0",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "oil",
+          "",
+          ""
+        ]
+      }
     },
     {
       "name": "oil-frontend",
@@ -144,31 +175,41 @@
         "kind": "github",
         "repo": "oil-oil/oil-frontend",
         "subpath": "",
-        "commit": "13ca80ddf1c10f80d1bf1b17c118a8f38c791bf2",
+        "commit": "5dfe51eacc47b1f890e2b2c81f4d3c258c431d61",
         "label": "magpie 库",
         "root": "library",
         "rel": "oil-frontend"
       },
-      "recorded": "2026-12-07",
+      "recorded": "2026-12-19",
       "uses": "界面 SOP：把已确认方向落成前端代码——组件与归属、Token/样式工程、数据流与异步竞态、弹层定位、动效性能、最小测试门禁",
-      "digest": "sha256:c06f3f53ac2fc532875a7e644bcba6d202cd01824a7f3c77088137b3799c518c",
+      "digest": "sha256:35ff51c402b2c2364bd69ef6f758287d90edbfc6ab405173877b0bb8eec0b6ea",
       "files": {
         "agents/openai.yaml": "sha256:445f72090d9209a6d471dff60c6ff57aec5a7014d3332b6dbfb5849259f22de8",
         "assets/readme/source/hero-prompt.txt": "sha256:5be87563b50b4e45f0417b123e80e76933ee4feeedc9d1f0e1a617f5f2f5acc6",
         "assets/readme/source/hero-subject.png": "sha256:60d6dfe716fa92a8f5f4be277127e761500a9f0c70b1cff70725b78d00a79076",
         "evals/evals.json": "sha256:315923b5a4d28a48fb6ac08096b883d6113ac78837b1fe9d80e7d4c68e39723e",
-        "evals/triggers.json": "sha256:717eb923fff4dccd679152b2bb51f45814cbc4578e9383e8fd3265ee69855f72",
+        "evals/triggers.json": "sha256:691227847ca8736799cee4cc309015a243628a077cf5e4454f0a362080faa42b",
         "references/automation-contract.md": "sha256:8c738af132f0a9078763f18a1e7d72a9ce84198ee89d5235abc2403143aefa15",
         "references/component-contract.md": "sha256:8045255df6d70b73872ef3e9b7cf722e0774f71d63c6e868234f261c5584e9b8",
+        "references/loading-performance-contract.md": "sha256:8b0bbc4036e7dda5558c5e0db20470f9703112cc464df774ca8ef3918449490e",
         "references/motion-performance-contract.md": "sha256:ff57beafd1ba1efe3420a28f28d5ad4cff515312dfa02e86e109219af7cb7256",
         "references/overlay-contract.md": "sha256:a36d6b5c09049633e3e167cfcad88c536ff09327b2810bf7cfb19d62fcbb40e0",
         "references/scope-and-state-integrity-contract.md": "sha256:79d9b3c3f71fea58594e4fe37528ceedf7bb29a89de5321a27c050f74c1967ae",
-        "references/state-and-loading-contract.md": "sha256:85650d017185cb30c6dc803fa4478dfab0e10a40f596cdc4d653a5a91f9930c1",
+        "references/state-and-loading-contract.md": "sha256:5a9cd1e6372094590e3094e738c0db81a0f7c15cac67bef09693c925da9e2082",
         "references/style-implementation-contract.md": "sha256:89fe5b9e2812b9c5506739eaba21ebaf5f95b28943277fa7acc68adc4be7b0d5",
         "scripts/audit_layout.js": "sha256:b8f6c92c61aa50337e9a269054c79b90a1c4a1813873fa209870061695e4a110",
         "scripts/check_layout.mjs": "sha256:b54bb32870b164274d46bea44b4526447849195bc93ed9fe6671bfd04a73acae",
         "scripts/recommend_once.py": "sha256:c0f2b51064f2395288c307c694ec633e92138d90d1ed20e1ed75ec7bf88f6089",
-        "SKILL.md": "sha256:dc9970b222a2a1f1c82bc92f5a86b4121f74951a3bfd27c953cc7b54eb74274f"
+        "SKILL.md": "sha256:4e2bece6536d9be492a919ca6fa690c094fe032cb878d6e3f29b5af77b49db26"
+      },
+      "observed": {
+        "upstream": "5dfe51eacc47b1f890e2b2c81f4d3c258c431d61",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-frontend",
+          ""
+        ]
       }
     },
     {
@@ -191,6 +232,15 @@
         "assets/readme/hero.svg": "sha256:b149eab5618f5930d5743198265ae76dc93f370acb5d740455a35b82b915a3c7",
         "oil-html.css": "sha256:0d92621f5b3352f8fd51b36586fb062857da3e58cfca5e2902c5a4080ac63a15",
         "SKILL.md": "sha256:7555501492c914e9ac80fcddf2257c7df7f21abeeacff58fb27338140b01e67e"
+      },
+      "observed": {
+        "upstream": "fc48517cc3f0e21055f7f116538b4aa09de626fa",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-html",
+          ""
+        ]
       }
     },
     {
@@ -208,7 +258,16 @@
       "recorded": "2026-12-04",
       "uses": "图标 SOP：成套图标的样板、完整制作与一致性检查",
       "digest": "sha256:3e6dc55837aacc003bd9ecb0e400ee895316b7906d0775c8852edf94cbeea057",
-      "file_count": 88
+      "file_count": 88,
+      "observed": {
+        "upstream": "2ff69465613e85da7c017873c4c52ae92e5a7bce",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-icon",
+          ""
+        ]
+      }
     },
     {
       "name": "oil-motion",
@@ -226,7 +285,16 @@
       "recorded": "2026-12-04",
       "uses": "动效 SOP：连续镜头与视频素材，以及素材的网页交互接入；不用于独立成片剪辑",
       "digest": "sha256:62d83e3767ababc97327beb15139c0febdd624774cc77d39f93cd68267815335",
-      "file_count": 83
+      "file_count": 83,
+      "observed": {
+        "upstream": "e89f2344c6f532d3da2c71e66ddf84c801cc1662",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-motion",
+          ""
+        ]
+      }
     },
     {
       "name": "oil-motion-effect",
@@ -276,6 +344,17 @@
         "scripts/motion_check.mjs": "sha256:ed607f24c2b579d2b1e23b90e4e8e336e1e06ec0ea3eb8272e0204ac6714c4f4",
         "scripts/spring.mjs": "sha256:e718453db07912bed411260bb45f238ae78e79f4d18870d4472316b362edfc62",
         "SKILL.md": "sha256:a08b8d0d43c7616de019929ddb08c62aa4bd6995225d444eae2f9476565660f7"
+      },
+      "observed": {
+        "installed": "0.35.3",
+        "installed_at": "2026-12-19",
+        "upstream": "456e6cf29db8a19c5d709aaedd8f11e5b03448c0",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-ui",
+          ""
+        ]
       }
     },
     {
@@ -284,6 +363,7 @@
       "source": {
         "kind": "github",
         "repo": "oil-oil/oil-ppt",
+        "install": "原仓库于 2026-12-19 返回 404。优先复用已装副本，缺失时用 oil-slide 处理兼容任务",
         "subpath": "oil-ppt",
         "commit": "ef12eaf69a8b0a17d910a4b1d1226d3c3682a517",
         "label": "magpie 库",
@@ -293,7 +373,15 @@
       "recorded": "2026-12-04",
       "uses": "演示 SOP：轻量 16:9 HTML 演示、已有 oil-ppt 项目与按需 PPTX；与 oil-slide 的视觉型/多画幅路径分工",
       "digest": "sha256:44c3c43bcea009d4731cf98376a2f473a38c6f10a972ea73cdd1918708117198",
-      "file_count": 70
+      "file_count": 70,
+      "observed": {
+        "failed_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-ppt",
+          "oil-ppt"
+        ]
+      }
     },
     {
       "name": "oil-slide",
@@ -338,6 +426,17 @@
         "scripts/render_gradient.py": "sha256:a9a8c708f67c5179875fd24d53e703b282401775a107f596a7d61afc5312ccb4",
         "scripts/verify_deck.py": "sha256:c7e866893be0d30b3f0878bb3e1b12ff6e0d4fbe7ee33b9178266042c443340c",
         "SKILL.md": "sha256:380413e043b1c6109f65876ab09e5a49a492e901f9b7b53f36956aeaf70b352e"
+      },
+      "observed": {
+        "installed": "0.10.0",
+        "installed_at": "2026-12-19",
+        "upstream": "c0ad276ab6d8a65471474ee7b23186beaa9d791a",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-slide",
+          ""
+        ]
       }
     },
     {
@@ -348,18 +447,27 @@
         "repo": "oil-oil/oil-tone",
         "subpath": "skills/oil-tone",
         "url": "https://github.com/oil-oil/oil-tone",
-        "root": "shared",
+        "root": "library",
         "rel": "oil-tone",
         "label": "GitHub",
-        "commit": "ff2edfd4c5858bea83041bb3b23d68bec374ef31"
+        "commit": "d40d7eaffcf64672a0c740e7b70449a54bc5d34b"
       },
-      "recorded": "2026-12-12",
+      "recorded": "2026-12-19",
       "uses": "生产核心（界面体验四核心之一）：跨产物参与构思、实际文案与图文验收，保持事实和语气一致",
-      "digest": "sha256:ca2e32887a555776a9f6a950385a75d9bb8ccef9e4d5bc265c831a9d2e5dcb9b",
+      "digest": "sha256:a7f9480e4405e084023aa262a6bd083d76977eb33ff723b35e962721a0c9bda1",
       "files": {
         "agents/openai.yaml": "sha256:bfa517852281b0de7d999938a99137fbd07d4517f558395919cdb8dc5d9e372b",
-        "scripts/tone_lint.py": "sha256:0d9fcd279888bf2d9e1956b10e29bee9d0e1363cd6b7cbe681612b9291592dde",
-        "SKILL.md": "sha256:731851f2c1d5fe01c8cc183b549ba8ab649bf77e019128691a67f3b9051ce0a9"
+        "scripts/tone_lint.py": "sha256:bc2f3d7981ecbd8a0420169d07464ef4bd30f6020bda05ea1cede82ac09ae5df",
+        "SKILL.md": "sha256:71acde3cc4f5b80cecf9e35a779c458df213787cea3e1c64629936d706a5e8bf"
+      },
+      "observed": {
+        "upstream": "d40d7eaffcf64672a0c740e7b70449a54bc5d34b",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-tone",
+          "skills/oil-tone"
+        ]
       }
     },
     {
@@ -368,16 +476,27 @@
       "source": {
         "kind": "url",
         "label": "本机目录",
-        "root": "shared",
+        "root": "library",
         "rel": "oil-ui-pro",
         "url": "https://ui.oiloil.org",
         "install": "npx github:oil-oil/oil-cli install oil-ui-pro",
-        "version": "0.35.3"
+        "version": "0.36.0"
       },
-      "recorded": "2026-12-04",
+      "recorded": "2026-12-19",
       "uses": "界面产品 SOP：设计契约、视觉方向与关键样板的主责技能",
-      "digest": "sha256:2cd3a9a0af1a079e6264e294a01ca58951f8c174890ab8889a8fe99c0109c3ee",
-      "file_count": 153
+      "digest": "sha256:0dab55b331b6ead3550562f28759a198a5cef5f43760e354724a7d83a59fe4e8",
+      "file_count": 151,
+      "observed": {
+        "installed": "0.36.0",
+        "installed_at": "2026-12-19",
+        "upstream": "0.37.0",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "oil",
+          "",
+          ""
+        ]
+      }
     },
     {
       "name": "oil-ux",
@@ -396,6 +515,17 @@
       "digest": "sha256:5a903a857bf0ab753680f1763506ca2ad61a8d2f7d7c53d99df46f98ec9fc981",
       "files": {
         "SKILL.md": "sha256:c8ddf4b25c31a96bd284811a8b89b0f6f9093cd451752b0edec88fd2541f1c78"
+      },
+      "observed": {
+        "installed": "0.36.0",
+        "installed_at": "2026-12-19",
+        "upstream": "0.37.0",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "oil",
+          "",
+          ""
+        ]
       }
     },
     {
@@ -428,6 +558,135 @@
         "examples/transparent-illustration.png": "sha256:b5a4cda78a10f988ecba3bcb7aabac60ed72d49a8d17589486c13cc14b37406c",
         "scripts/cutout.py": "sha256:ba721fb14b9dc978243949a41100a01c7ec52cbc8a46ece8a8a94a9a2d73c938",
         "SKILL.md": "sha256:19853cfb7ab602fa6f25194df9fb45fca99814b99aa514c1167f75aae6190f99"
+      },
+      "observed": {
+        "upstream": "2ddf6aa5b902b65a46ae9f9c5173c23b7a6461b6",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-visual",
+          ""
+        ]
+      }
+    },
+    {
+      "name": "oil-write",
+      "mode": "reference",
+      "uses": "仅在作者故事缺少具体材料时采访",
+      "source": {
+        "kind": "github",
+        "repo": "oil-oil/oil-write",
+        "subpath": "skills/oil-write",
+        "url": "https://github.com/oil-oil/oil-write",
+        "root": "library",
+        "rel": "oil-write",
+        "label": "GitHub",
+        "commit": "f1c7b12567d384656d2a771d9092f152948bc0eb",
+        "version": "0.1.0"
+      },
+      "recorded": "2026-12-19",
+      "digest": "sha256:7c2a83512c789b65d3adf6603bab9054be8500093f016cef023fd986ec7d56c8",
+      "files": {
+        "references/interview.md": "sha256:9a4b35b88c02a87d0c1ef91bd51598b0be1cde3c7d91c9d681f9cdca099d599f",
+        "references/outline.md": "sha256:1023f9652c385e7720c022e568c1ef55888bce1a5a8e732b358d639b16b502a8",
+        "SKILL.md": "sha256:4f68f58aaae3463b797f9819bd7fd032bbc1ce26f0354f7c0255ca2617745b1d"
+      },
+      "observed": {
+        "installed": "0.1.0",
+        "installed_at": "2026-12-19",
+        "upstream": "dab563eff367294800421e356e543c5f9418aad3",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/oil-write",
+          "skills/oil-write"
+        ]
+      }
+    },
+    {
+      "name": "tastemaker",
+      "mode": "reference",
+      "uses": "界面审美分歧时按需查本地条目",
+      "source": {
+        "kind": "github",
+        "repo": "Thecsiz/tastemaker",
+        "subpath": "skills/tastemaker",
+        "url": "https://github.com/Thecsiz/tastemaker",
+        "root": "library",
+        "rel": "tastemaker",
+        "label": "GitHub",
+        "commit": "e39f724b0596e73931ab2884c812d945f4bb0cbc"
+      },
+      "recorded": "2026-12-19",
+      "digest": "sha256:31598ef543a48a3cf16fccb57ffbb14928d123ac697c251bfe4bdb81b50f78ba",
+      "files": {
+        "agents/openai.yaml": "sha256:2572c3844e5e839f4ff1c3674c2a32ae40bbe0f675f19e8e57e31286200a4efb",
+        "evals/evals.json": "sha256:a2b7129fc99860b8a1fd1cb3020dce03df7e49635048f157d6de3a25f977ede5",
+        "evals/report-fixture.json": "sha256:f07f4f5eba3ec163c49ac649e7a23db049eb198d19faaefcc6701a603d1c25b1",
+        "kb/_index.md": "sha256:f8d4991f04cbfb4b80e1b54134ed71667452d9d93223c1a8a8cb2ee2498c19fa",
+        "kb/_manifesto.md": "sha256:531a29274635ec52d2d1e2dac46e1701674af3c96eae55098919b21421f4239c",
+        "kb/contextual-fit/TS-011-convention-as-the-tasteful-choice.md": "sha256:d632d1d4a6ea67d08bc913bf8f99fb3c0e1e91c4c494ecba149ef1d35e160f4d",
+        "kb/craft/_index.md": "sha256:23789c189c4a0f887d190a0d3a52973618a56921e830f379a598e38b2a98fb43",
+        "kb/craft/alignment-grid/CR-401-optical-over-mathematical.md": "sha256:10d2bc3fdc34ee167a87ef839573d274a3dcdf3e6c2a7cb4d8eaca59ed851f51",
+        "kb/craft/alignment-grid/CR-402-one-strong-edge.md": "sha256:f72fa94f481ac5de31c5c5d442710aeb9657f1d36632944ab80a1c7eb17b7407",
+        "kb/craft/alignment-grid/CR-403-radius-system-consistency.md": "sha256:5fef7977d87443ab0096821d699104b432c4ab854e8311450323c5b85b918b43",
+        "kb/craft/color-contrast/CR-201-contrast-thresholds.md": "sha256:62832fe7c455c20d8c54355809288c2002cb6b78c5380345bf3521006eb88df8",
+        "kb/craft/color-contrast/CR-202-shades-and-no-pure-black.md": "sha256:aad65145704cf2f57723419375b298d54d5e4c16c5d838f601cc8559bed3f177",
+        "kb/craft/color-contrast/CR-203-one-accent-reserved.md": "sha256:1b6179cac0b6a67a2955f34e38f2776f2fbb93c8d5a64514138ab4a993f45b2b",
+        "kb/craft/color-contrast/CR-204-semantic-consistency-and-oklch.md": "sha256:412c338f9eaa75387f09c9c00d9e637b530a61f2c05a3ad25b115e76294117a9",
+        "kb/craft/cr-ids.json": "sha256:59039ddf68f8ae9a22f5c60da3ec223f5b9a89ce9aaecf033419c676dd1ff93e",
+        "kb/craft/density-balance/CR-501-consistent-appropriate-density.md": "sha256:df6e691460b77f3f630ed4bff1b6e94d4eb007d873d57749273a7ebd5418a132",
+        "kb/craft/density-balance/CR-502-tension-and-release.md": "sha256:d57f5cb3104aaaebe3652aa7fcb461bd4647a9d8ef99d02a4cd3dc751043edd0",
+        "kb/craft/shadow-elevation/CR-301-single-light-source.md": "sha256:bc223b17efe55cd3445dd5f1708052cb7456dd65e0472cb6e9ce2191addc949a",
+        "kb/craft/shadow-elevation/CR-302-elevation-ramp.md": "sha256:5e1c0f63a315dd5c70086cb4ef1964b3ab2f2ab075f9517c4fe3b30b8b5e9260",
+        "kb/craft/shadow-elevation/CR-303-layered-tinted-shadows.md": "sha256:6361aa5dee4619c821e0290692c2187053a7321ff09d854c8562a5fa94e5b297",
+        "kb/craft/spacing-rhythm/CR-001-spacing-on-a-scale.md": "sha256:9ad8f408b2d741715a52241823dcbd7d7853ac4624076150b58fe66710021c99",
+        "kb/craft/spacing-rhythm/CR-002-proximity-grouping.md": "sha256:d583c909f2a5c82f3348ff705dc2077fa717218258e88ef1e0399b578ce93a11",
+        "kb/craft/spacing-rhythm/CR-003-whitespace-before-borders.md": "sha256:bcab4b1616df4511d4baf5a3e65750a6e1d5a03da5822aa0a96a0c28bb7cd4c2",
+        "kb/craft/spacing-rhythm/CR-004-vertical-rhythm.md": "sha256:d1bea85ee88ecc9bd24a16bf6c4989738d6e3ae5b19cb4669ae827bd9e1b2026",
+        "kb/craft/type-hierarchy/CR-101-hierarchy-via-weight-color.md": "sha256:2e6446a9c4e018da98486595300a8bbc062b3c4a2b97b04fe84bc01b09a9a768",
+        "kb/craft/type-hierarchy/CR-102-cap-the-sizes.md": "sha256:d61ea278afe20b0e505e5edf9faf24066a0011463cdf046596b952746314d45b",
+        "kb/craft/type-hierarchy/CR-103-body-size-and-line-length.md": "sha256:ce1f227cf1effc51c401d25dff635d0d73d3b3e0f687d714a4f54becfdf4d678",
+        "kb/craft/type-hierarchy/CR-104-tracking-and-case.md": "sha256:4e021ad9408bcee2fb7ded281c24cb517a5a3a8e38dd9cf614b138c1874f26ea",
+        "kb/detail-conviction/TS-005-edge-cases-as-opportunities.md": "sha256:29cffc2f51e445874643d05f6aa2aece0dbee2108fff49dddd56fea0ce79df6e",
+        "kb/emotional-register/TS-009-register-stakes-match.md": "sha256:41fa041116240888e54574c2031a52cc83d78d5599065c460e63fcaa30c1c121",
+        "kb/hierarchy-intent/TS-003-the-one-thing-rule.md": "sha256:69a9271d8599f79d9669e796346e5d594aca435f64e1103874b9d6f747882170",
+        "kb/material-honesty/TS-004-motion-as-meaning.md": "sha256:a9f793cbffdfc7853fe0cf1f4927c1212d5e2222f12c2c9c7133d6b162aff302",
+        "kb/material-honesty/TS-012-direct-manipulation-as-material.md": "sha256:4d6de42b0ef4c9ee10f3566df91d222d74920829d4dc53d622c3d4deb0dfd800",
+        "kb/point-of-view/TS-001-the-inevitability-test.md": "sha256:b1bc890f06e427493659db3329402e4daf1df056ee2dfff3e32a7a80e645831f",
+        "kb/restraint-discipline/TS-002-unused-tools-as-strength.md": "sha256:e5b7e28c17cab0416adf875b7d39b302a988539ed73b417b18da4c6bf3f64cbf",
+        "kb/rhythm-pacing/TS-007-earned-density.md": "sha256:20e1109e305c99188f964b83e006bfb81daf1bb4d442c9a51e7cd4bcd2fdb4cc",
+        "kb/simplicity-reduction/TS-010-editing-vs-listing.md": "sha256:a7572b4e8459b5b6dd4939bf2f8c74fa3ae1940f544fe074618ca2d7a99d5565",
+        "kb/system-thinking/TS-006-single-voice.md": "sha256:e6b5224b51e43c9c51f5caef45bd749bf81714bb1ddcdcc988736c899c0b2020",
+        "kb/tradeoffs/_index.md": "sha256:2f52a39ab3290998783ee74aec20dc71e3cae2f419099ab602c51eaf5827a8b5",
+        "kb/tradeoffs/TR-001-system-consistency-over-in-context-discoverability.md": "sha256:cc9b70d5edddf2c6ef30a54da721606d9e82ff0e45fd93ebf581b7245d8fd491",
+        "kb/tradeoffs/TR-002-editing-over-completeness.md": "sha256:ef4fa90a93e9fcd68d2c6929a8cd4a66b23eaef580d79be586418f87c045e861",
+        "kb/tradeoffs/TR-003-one-primary-action-over-parity-of-options.md": "sha256:10713d2f774f97a8724fda99b711db8f84ff9f7ff87f8209b1b9a403e99dc082",
+        "kb/tradeoffs/TR-004-convention-over-expression-on-high-stakes-tasks.md": "sha256:a7ee70a42ce2422633ad2641c0a5b18e990b2fc23c34d432787f606b6ec35ee3",
+        "kb/tradeoffs/TR-005-depth-on-the-core-over-breadth-of-features.md": "sha256:67aa7367775aa39a2caa4a22263c899b8d8700d3a916c1ca3da19e3671abd966",
+        "kb/tradeoffs/tr-ids.json": "sha256:14f2c9a68c9b23422734ad354ffcd15ebbd0af340588dcfd4f9a8c529b147bc4",
+        "kb/ts-ids.json": "sha256:f2250b9a2de744cfd8033a4a193d94b78f9832a409a28cae30e479505fa06cad",
+        "kb/typography-voice/TS-008-type-as-first-material.md": "sha256:1524c737552db413e8575513917b23ad2b5079e717b513c68d55d4d6db11f23b",
+        "LICENSE-CC-BY-4.0": "sha256:d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973",
+        "LICENSE-MIT": "sha256:a7eec56db3d45714ffd2fe844e959b1955260861a95f2d3dea6fba3264aa3607",
+        "references/artifact-output-mode.md": "sha256:21a1b3f5c3d0611be292622735b6dfc28937ed883c64ea3ea6e41a979ecc4ef6",
+        "references/conflicts-and-defended-breaks.md": "sha256:fde76f218fadbadabf46bf1f561e25d3d6e1e1ec1220a2156f6ebabf646cf565",
+        "references/figma-output-mode.md": "sha256:4128e54302df85525269d34e954acdf5dbc32e57843f510eacf6346122d8cac2",
+        "references/house-profiles.md": "sha256:9e56faac5e87dd73462833a83af6465a854f438aef4d2f662218da94e03db3f6",
+        "references/scope-mode.md": "sha256:5a53e44a5cb5da9952d71efc0c8404c1d4f4227166a710657b3be721345fe282",
+        "references/system-mode.md": "sha256:54b1ca1e96b82d2ca69efab960117112a98ba1a94bd7d31cb8b573a3cd3661ef",
+        "scripts/build-report.js": "sha256:28eeb1bffb208ccfcc0f11113f2068e0d46a72382c55fdc4bf01e080b95a69d0",
+        "scripts/taste-cards.js": "sha256:8011434d70c0fed0db5466b3154a60f5585e20c01c5e15edac8934c51b886252",
+        "SKILL.md": "sha256:4d233c5d0e531dbd12320c6777bf771553393d75434e80e4cabfa6ced84349b8"
+      },
+      "observed": {
+        "upstream": "06ae016a99d49449b237355525d565e5a427153f",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "Thecsiz/tastemaker",
+          "skills/tastemaker"
+        ]
       }
     },
     {
@@ -451,6 +710,15 @@
         "scripts/vibehub.mjs": "sha256:eaffe5b44b401bbb186e452a4df69fa8781db42dc9cfb40515db976f45fa1203",
         "SKILL.md": "sha256:51587bb757227f9653106d6db10e77bd12740f4d22de604759a957f1bc024e86",
         "vibehub.config.json": "sha256:d1ec9be8d2037ba1400757fdd732fd9e793757cc51ddc59cfd5c1f2de3e50457"
+      },
+      "observed": {
+        "upstream": "260e74549ab2d0415d727a2668de61bf730530ae",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "oil-oil/vibe-hub-skill",
+          "skills/vibehub"
+        ]
       }
     },
     {
@@ -461,14 +729,14 @@
         "repo": "hayou2002/wf-agent-team",
         "subpath": "",
         "url": "https://github.com/hayou2002/wf-agent-team",
-        "root": "shared",
+        "root": "library",
         "rel": "wf-agent-team",
         "label": "GitHub",
-        "version": "0.1.4"
+        "version": "0.0.3"
       },
-      "recorded": "2026-12-12",
-      "uses": "默认支持层：复杂设计的独立探索、切片制作、截图评审与交接；简单任务不扩队",
-      "digest": "sha256:0eda418b77ba35f40c86711ad13e8d50c797cd0c35b710c7714514a2ebd24836",
+      "recorded": "2026-12-19",
+      "uses": "仅复杂分工。按本机 0.0.3 核对，登记、清单和 playbook 与上游有差异",
+      "digest": "sha256:d4bbeda2e53a01e78f87c651a64104cba7e5bf67a0c322c36dbac6075f4b1171",
       "files": {
         "agents/Designer.toml": "sha256:e74d93a6c03d6591ce0d641e5c45d1d2e4045615f33a94c8e93043bbec31a115",
         "agents/Executor.toml": "sha256:98155129c1c318681fa2d66f7eaf70ddc4ed24e0eae6ccbbd1e0f8e0f51c8c06",
@@ -479,13 +747,24 @@
         "references/default-sentinel.toml.example": "sha256:efb17dab35669dfda8cdae704f790e655c93ac9bc7706a974022a87d5fab2067",
         "references/environment.md": "sha256:ba93f7018d81419518ee0cef88fd6676315d85d996e97abe4a76c2a75db49ae2",
         "references/habits.md": "sha256:14f96b38f9cd63a2b8b8fdd718e22e6c6db63186fbce3f920dd14bf15926e151",
-        "references/playbook.md": "sha256:9d75e162771514cbbdea27dccb48840aaeb58350b5d7e6e2b677a23ee8a7456e",
+        "references/playbook.md": "sha256:841bd762a5a82a795f06c1c137baa7079a3d79f5a6c80c9ffa13ffd2b245580b",
         "references/setup.md": "sha256:50f21fc6999bf0c65587c228fd05f764eb43e340328f63df2fb486847ba1c7d7",
-        "SKILL.md": "sha256:f9dcd414570796a92859362b7ec56501c82c38842a313928263392bb0be7734a"
+        "SKILL.md": "sha256:e8b99dbf12b4dcf5dce6d795a6b42a57ae29d1db041054cfc71f9dd4148aa499"
+      },
+      "observed": {
+        "installed": "0.0.3",
+        "installed_at": "2026-12-19",
+        "upstream": "bdab479718b93bd94e1b88972b0b27b6e70de25e",
+        "checked_at": "2026-12-19",
+        "origin": [
+          "commit",
+          "hayou2002/wf-agent-team",
+          ""
+        ]
       }
     }
   ],
-  "env_digest": "d320d2528cadb6c2a2f4d6a2fc30939625c94cf7095add6728c60a9dd462a217",
+  "env_digest": "f41cd02e40cd063929901ee484697bf57f7ce9e4815352750c266abd5ac818b3",
   "scripts": [
     {
       "name": "design_check",
@@ -573,6 +852,11 @@
       "date": "2026-12-17",
       "version": "0.2.1",
       "reason": "新增展示站网页设计 SOP，按访客任务分流，补充信息优先级、视觉样板、中文排版与动效验收"
+    },
+    {
+      "date": "2026-12-19",
+      "version": "0.2.2",
+      "reason": "小改直通，按需选用审美评审和采访，补还原基线、角色模板及依赖来源"
     }
   ],
   "schema": 2,

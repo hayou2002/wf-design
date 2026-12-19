@@ -55,7 +55,7 @@
 
 ## 默认支持层
 
-这些技能不单独承担一个分支，挂在基础六步的固定节点；安装后默认可用，缺失时按下表降级。
+这些技能按实际问题选用，已有结论直接沿用。缺失时按下表降级。
 
 | 技能 | 来源与许可 | 挂在哪一步 | 边界 |
 | --- | --- | --- | --- |
@@ -64,6 +64,8 @@
 | wf-agent-team | hayou2002/wf-agent-team，MIT，v0.1.4 | 步骤 4–5 复杂设计的探索、切片与评审 | 简单任务、同文件强耦合、方向未定不扩队 |
 
 ## 按需增强
+
+作者故事缺材料时查 `oil-write`。界面审美有争议时查 `tastemaker` 的对应条目，复用同一组截图。探索艺术方向时可选读 `design-taste-frontend` 的参考素材，不启用额外钩子。
 
 没有安装时按对应 SOP 的降级路径走，不假装可用。
 
@@ -94,9 +96,15 @@
 
 ## Oil Book 参考
 
+仅查当前难点，不要求有本地会员库。个人素材和会员正文不打包。参考图只借指定特征，用户本次明确的取舍优先于历史偏好。
+
 | 文章 | 用在哪 | 关键结论 |
 | --- | --- | --- |
-| [AI 界面设计](https://book.oiloil.org/articles/ai-ui-design) | 方向样板、质量门 | 先给 2～3 个差异明显的方向；不要修补明显平庸的首稿；识别紫蓝渐变、卡中卡、emoji 图标、无意义 pill 标签 |
+| [AI 界面设计](https://book.oiloil.org/articles/ai-ui-design) | 设计稿还原 | 分开可交互组件与独立图像，按实际尺寸复核 |
+| [艺术落地页](https://book.oiloil.org/blog/oil-art-landing) | 画面主导的品牌页 | 先验证构图，再拆前景、文字与背景，复查窄屏遮挡 |
+| [Oil Slide](https://book.oiloil.org/blog/oil-slide-design) | 视觉演示 | 先确定代表页，再验证编辑能力 |
+| [采访式写作](https://book.oiloil.org/blog/oil-write-guide) | 作者经验 | 先找原话和实例，再定叙事线 |
+| [Recraft 实战](https://book.oiloil.org/articles/recraft-prompt-engineering-guide) | 精确生图 | 只明确影响成品的构图、字形和材质约束 |
 | [透明背景素材](https://book.oiloil.org/articles/transparent-image-assets-cookbook) | 图片、图标、透明素材验收 | 透明底必须是真 Alpha；模型不支持原生透明时走 cutout；棋盘格/纯色/阴影不算透明 |
 | [AI 生图指南](https://book.oiloil.org/articles/ai-image-generation-guide) | 图片方向与批量 | 生图适合视觉探索、透明装饰素材、批量图标；不能拿生成图冒充最终 UI 验收 |
 | [子 Agent 工作流](https://book.oiloil.org/articles/subagent-workflow) | 复杂设计协作 | 子 Agent 适合独立调研、截图评审和一条切片；任务包要有目标、范围、验收和返回格式 |

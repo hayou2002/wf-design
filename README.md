@@ -1,6 +1,6 @@
 # wf-design
 
-> 当前版本 `0.2.1`（2026-12-17） · 常规维护每批递增 `0.0.1`
+> 当前版本 `0.2.2`（2026-12-19） · 常规维护每批递增 `0.0.1`
 
 ![wf-design 功能设计与美术创作工作流，以订阅续费页为例](assets/readme/hero.svg)
 
@@ -45,7 +45,7 @@ npx skills add hayou2002/wf-design
 
 - **生产核心（14 个）**：`oil-tone`、`oil-ui-pro`、`oil-ux`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。每个分支只选一条主路径。
 - 界面体验四核心按需使用。`oil-ui-pro` 管视觉，`oil-ux` 管交互，`oil-motion-effect` 管反馈，`oil-tone` 管文案。
-- **默认支持层（3 个）**：`vibehub` 把模糊描述转成专业术语并解释；`oil-art-landing` 做艺术品牌官网/多屏落地页视觉稿；`wf-agent-team` 负责复杂设计的探索、切片与评审交接。它们挂在基础六步的固定节点，不各自新增一条生产线。
+- **按问题选用**。术语不清时查 `vibehub`，艺术官网视觉稿用 `oil-art-landing`，复杂分工用 `wf-agent-team`。作者材料不足时用 `oil-write`，界面审美有争议时查 `tastemaker`。小改直接做，已有证据直接复用。
 - **按需增强**：`oil-showcase`、`handraw-style`、`oil-cover`、`bulkgen`、`clone-website`、`ux-review`。只在对应产物出现时加载；未安装时按 SOP 降级，不假装可用。
 
 ## 质量门
