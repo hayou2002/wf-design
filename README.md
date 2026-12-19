@@ -1,12 +1,12 @@
 # wf-design
 
-> 当前版本 `0.2.3`（2026-12-19） · 常规维护每批递增 `0.0.1`
+> 当前版本 `0.2.10`（2026-12-20） · 常规维护每批递增 `0.0.1`
 
-内置 [Taste Skill 参考库](references/art-direction.md#找到画面)。方向未定时按问题找样例，普通小改跳过。无需另装技能。
+内置 [Taste Skill 参考库](references/art-direction.md#找到画面)。方向未定时按问题找样例，普通小改跳过。专业功能、业务术语和用户语言按需路由原版技能。
 
 ![wf-design 功能设计与美术创作工作流，以订阅续费页为例](assets/readme/hero.svg)
 
-**wf-design 是给 AI 助手用的设计工作流。** 可以只讨论一个功能、创作一幅画，也可以把产品从操作流程做到可用界面。
+**wf-design 是给 AI 助手用的产品设计工作流。** 功能设计是核心，不需要界面也能独立完成；界面、体验和美术是另一条同等重要的设计主线。可以只讨论一个功能、创作一幅画，也可以把产品从行为规则设计到可用界面。
 
 ## 试着这样提需求
 
@@ -46,7 +46,9 @@ npx skills add hayou2002/wf-design
 ## 三层技能
 
 - **生产核心（14 个）**：`oil-tone`、`oil-ui-pro`、`oil-ux`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。每个分支只选一条主路径。
-- 界面体验四核心按需使用。`oil-ui-pro` 管视觉，`oil-ux` 管交互，`oil-motion-effect` 管反馈，`oil-tone` 管文案。
+- 界面体验四核心按需使用。`oil-ui-pro` 管视觉，`oil-ux` 管交互，`oil-motion-effect` 管反馈，`oil-tone` 管文案。这些界面技能不替代功能设计和领域建模。
+- **功能规则未定时，与开发在选型前共定角色、默认值、状态、冲突和失败恢复。** 纯后台功能不要求制作页面；开发实现后用共同的正常路径和反例复核。
+- 用户使用日常语言时，按需加载 `pathfinder`、`reframe`、`domain-modeling` 与 `vibehub`，保留有价值的专业术语并说明实际影响。
 - **按问题选用**。术语不清时查 `vibehub`，艺术官网视觉稿用 `oil-art-landing`，复杂分工用 `wf-agent-team`。作者材料不足时用 `oil-write`，界面审美有争议时查 `tastemaker`。小改直接做，已有证据直接复用。
 - **按需增强**：`oil-showcase`、`handraw-style`、`oil-cover`、`bulkgen`、`clone-website`、`ux-review`。只在对应产物出现时加载；未安装时按 SOP 降级，不假装可用。
 

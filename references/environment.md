@@ -20,6 +20,7 @@
 | design-reference-library | — | 内置 | 内置副本 | 随工作流内置（vendor/design-reference-library） | 事实与参考：优先现成官方接口；四个本地适配器已验收，在线库按需读取选中条目，未核实来源只留链接 |
 | design-taste-frontend | bada7b70eb0c / 上游 8c8be5a24a8a (2026-12-20) | 内置 | 内置副本 | 随工作流内置（assets/design-taste-frontend） | 仅在艺术方向、版式或质感未定时检索。保留许可与署名，入口改名 ENTRY.md，不运行钩子。 |
 | diagram-design | 2.6 / 上游 0c6581776291 (2026-12-19) | 引用 | GitHub cathrynlavery/diagram-design › skills/diagram-design | npx --yes skills add cathrynlavery/diagram-design --skill diagram-design | 图表 SOP：架构图、流程图、时序、ER、桑基等 54 类 HTML/SVG 图表 |
+| domain-modeling | 6634aff3416b6cd9cc6ac825ab68349096ff35eb / 上游 6634aff3416b (2026-12-20) | 引用 | GitHub mattpocock/skills › skills/engineering/domain-modeling | npx --yes skills add mattpocock/skills --skill domain-modeling | 业务概念与项目规则 |
 | draw-ui | 0bfd1fd195e7 / 上游 0bfd1fd195e7 (2026-12-19) | 引用 | GitHub oil-oil/draw-ui | npx --yes skills add oil-oil/draw-ui | 界面 SOP：成图设计稿（App、后台、游戏界面、完整落地页）与按设计稿/截图还原 HTML·CSS·小程序 |
 | image-gen | — | 内置 | 内置副本 | 随工作流内置（vendor/image-gen） | 图片 SOP：图片与视觉素材的本机生图/改图通道 |
 | oil-art-landing | 0.35.3 / 上游 0.37.0 (2026-12-19) | 引用 | https://ui.oiloil.org | npx github:oil-oil/oil-cli install oil-ui-pro | 默认支持层：艺术感品牌官网与多屏落地页视觉稿；选定方向后交 oil-ui-pro / oil-frontend 实现 |
@@ -35,8 +36,10 @@
 | oil-ux | 0.36.0 / 上游 0.37.0 (2026-12-19) | 引用 | https://ui.oiloil.org | npx github:oil-oil/oil-cli install oil-ux | 生产核心（界面体验四核心之一）：界面任务的交互与流程——什么算办成、最少的决定、确认放在后果之前、中断后接着办；流程方案是设计契约的输入，界面交 oil-ui-pro / oil-frontend 实现 |
 | oil-visual | 2ddf6aa5b902 / 上游 2ddf6aa5b902 (2026-12-19) | 引用 | GitHub oil-oil/oil-visual | npx --yes skills add oil-oil/oil-visual | 图片 SOP：统一漫画墨线解释图与透明角色/物件素材；不是通用生图器；与 image-gen 的生图策略 分工 |
 | oil-write | 0.1.0 / 上游 dab563eff367 (2026-12-19) | 引用 | GitHub oil-oil/oil-write › skills/oil-write | npx --yes skills add oil-oil/oil-write --skill oil-write | 仅在作者故事缺少具体材料时采访 |
+| pathfinder | 14da9de11aa55bf9411c5a56f6df053f7a9622a9 / 上游 14da9de11aa5 (2026-12-20) | 引用 | GitHub liliMozi/pathfinder | npx --yes skills add liliMozi/pathfinder | 陌生专业领域的判断与反例 |
+| reframe | 37a77f767cd0a409a746e00bff005f6a9166d218 / 上游 37a77f767cd0 (2026-12-20) | 引用 | GitHub cursor/plugins › pstack/skills/reframe | npx --yes skills add cursor/plugins --skill reframe | 重新审视做法与目标 |
 | tastemaker | e39f724b0596 / 上游 06ae016a99d4 (2026-12-19) | 引用 | GitHub Thecsiz/tastemaker › skills/tastemaker | npx --yes skills add Thecsiz/tastemaker --skill tastemaker | 界面审美分歧时按需查本地条目 |
-| vibehub | 260e74549ab2 / 上游 260e74549ab2 (2026-12-19) | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx --yes skills add oil-oil/vibe-hub-skill --skill vibehub | 默认支持层：把用户模糊描述转成 Vibe Coding 准确术语，并附一句通俗解释；设计采访与需求澄清 |
+| vibehub | 260e74549ab2d0415d727a2668de61bf730530ae / 上游 260e74549ab2 (2026-12-20) | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx --yes skills add oil-oil/vibe-hub-skill --skill vibehub | 专业术语及 UX 用户表达 |
 | wf-agent-team | 0.0.3 / 上游 bdab479718b9 (2026-12-19) | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | 仅复杂分工。按本机 0.0.3 核对，登记、清单和 playbook 与上游有差异 |
 
 ## 自定义配置

@@ -116,6 +116,38 @@
       }
     },
     {
+      "name": "domain-modeling",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "mattpocock/skills",
+        "subpath": "skills/engineering/domain-modeling",
+        "url": "https://github.com/mattpocock/skills",
+        "root": "library",
+        "rel": "domain-modeling",
+        "label": "Magpie Library",
+        "version": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      },
+      "recorded": "2026-12-20",
+      "uses": "业务概念与项目规则",
+      "digest": "sha256:bc76814245d70034ab06024affc52ff3069e44b5e49ceca334deba8b63313307",
+      "files": {
+        "ADR-FORMAT.md": "sha256:76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4",
+        "agents/openai.yaml": "sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
+        "GLOSSARY-FORMAT.md": "sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
+        "SKILL.md": "sha256:d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092"
+      },
+      "observed": {
+        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "mattpocock/skills",
+          "skills/engineering/domain-modeling"
+        ]
+      }
+    },
+    {
       "name": "draw-ui",
       "mode": "reference",
       "source": {
@@ -633,6 +665,62 @@
       }
     },
     {
+      "name": "pathfinder",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "liliMozi/pathfinder",
+        "subpath": "",
+        "url": "https://github.com/liliMozi/pathfinder",
+        "root": "library",
+        "rel": "pathfinder",
+        "label": "Magpie Library",
+        "version": "14da9de11aa55bf9411c5a56f6df053f7a9622a9"
+      },
+      "recorded": "2026-12-20",
+      "uses": "陌生专业领域的判断与反例",
+      "digest": "sha256:a95ac695134c9ab6d8847281e97a24ee704a295eb0b6216804d32c0608a0d690",
+      "file_count": 73,
+      "observed": {
+        "upstream": "14da9de11aa55bf9411c5a56f6df053f7a9622a9",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "liliMozi/pathfinder",
+          ""
+        ]
+      }
+    },
+    {
+      "name": "reframe",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "cursor/plugins",
+        "subpath": "pstack/skills/reframe",
+        "url": "https://github.com/cursor/plugins",
+        "root": "library",
+        "rel": "reframe",
+        "label": "Magpie Library",
+        "version": "37a77f767cd0a409a746e00bff005f6a9166d218"
+      },
+      "recorded": "2026-12-20",
+      "uses": "重新审视做法与目标",
+      "digest": "sha256:719e52d70ca84870a498d225c74b59b78fe3c68c6e141643d3034972843b469c",
+      "files": {
+        "SKILL.md": "sha256:9720bfca62cb09c1b27b718ac823d970c39f1f65d3019bb0acb26c6ed9648329"
+      },
+      "observed": {
+        "upstream": "37a77f767cd0a409a746e00bff005f6a9166d218",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "cursor/plugins",
+          "pstack/skills/reframe"
+        ]
+      }
+    },
+    {
       "name": "tastemaker",
       "mode": "reference",
       "uses": "界面审美分歧时按需查本地条目",
@@ -725,14 +813,14 @@
         "kind": "github",
         "repo": "oil-oil/vibe-hub-skill",
         "subpath": "skills/vibehub",
-        "url": "https://vibe-hub.org",
-        "root": "shared",
+        "url": "https://github.com/oil-oil/vibe-hub-skill",
+        "root": "library",
         "rel": "vibehub",
-        "label": "GitHub",
-        "commit": "260e74549ab2d0415d727a2668de61bf730530ae"
+        "label": "Magpie Library",
+        "version": "260e74549ab2d0415d727a2668de61bf730530ae"
       },
-      "recorded": "2026-12-12",
-      "uses": "默认支持层：把用户模糊描述转成 Vibe Coding 准确术语，并附一句通俗解释；设计采访与需求澄清",
+      "recorded": "2026-12-20",
+      "uses": "专业术语及 UX 用户表达",
       "digest": "sha256:6828b47e3ecd9a9e201f4605e489850840a723ce68215b22bc0b61c70ce711c5",
       "files": {
         "agents/openai.yaml": "sha256:18d92bcac85cc90093638a6835d79836e18dc398c605df17b8a3bd18d24350ad",
@@ -742,7 +830,7 @@
       },
       "observed": {
         "upstream": "260e74549ab2d0415d727a2668de61bf730530ae",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-20",
         "origin": [
           "commit",
           "oil-oil/vibe-hub-skill",
@@ -793,7 +881,7 @@
       }
     }
   ],
-  "env_digest": "afea05471813c28bf8988fede3f7dd750280fc9c85dc8fabc2543076b74bfdc8",
+  "env_digest": "5d7ac9b86d92deaafeaf0594269f2032032e18ecd9f5c7ef0e1ba24201112899",
   "scripts": [
     {
       "name": "design_check",
@@ -891,9 +979,34 @@
       "date": "2026-12-20",
       "version": "0.2.3",
       "reason": "内置 Taste 2.6 设计参考库，按问题读取原版案例与素材，保留许可，不注册嵌套技能"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.2.6",
+      "reason": "功能设计独立成为核心；与工程共定功能规则；引入领域建模、专业术语与问题重构路由"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.2.7",
+      "reason": "原版技能路由登记及设计与开发共享功能规则"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.2.8",
+      "reason": "功能设计、领域建模与开发工程共同决策；专业术语与日常需求同等严谨；登记原版专业路由"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.2.9",
+      "reason": "专业功能设计成为产品设计主线，与界面体验并列；新增跨领域路由、协作和功能测试"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.2.10",
+      "reason": "统一助手直接使用和协作使用的职责、定点授权与验收"
     }
   ],
   "schema": 2,
-  "maker": "0.0.6",
-  "reviewed": "2026-12-12"
+  "maker": "0.0.9",
+  "reviewed": "2026-12-20"
 }
