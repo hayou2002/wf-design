@@ -4,7 +4,7 @@
   "route": "网页、界面、落地页、视觉演示、配图、图标、交互动画、视频",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sources": [
     {
       "name": "design-reference-library",
@@ -55,6 +55,35 @@
           "SKILL.md": "ENTRY.md"
         },
         "rewrites": 0
+      }
+    },
+    {
+      "name": "design-taste-frontend",
+      "mode": "bundle",
+      "snapshot": true,
+      "source": {
+        "kind": "github",
+        "repo": "Leonxlnx/taste-skill",
+        "subpath": "skills/taste-skill",
+        "url": "https://github.com/Leonxlnx/taste-skill",
+        "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+      },
+      "recorded": "2026-12-20",
+      "uses": "仅在艺术方向、版式或质感未定时检索。保留许可与署名，入口改名 ENTRY.md，不运行钩子。",
+      "bundle": {
+        "dir": "assets/design-taste-frontend",
+        "entry": "ENTRY.md",
+        "digest": "sha256:f092e33e44e986fcd83ac1181a363326ef37d5f6a955920dcfff4f02c3785d85",
+        "file_count": 3531
+      },
+      "observed": {
+        "upstream": "8c8be5a24a8a75e803079bdc9424bafc6dd89e0b",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "Leonxlnx/taste-skill",
+          "skills/taste-skill"
+        ]
       }
     },
     {
@@ -375,7 +404,7 @@
       "digest": "sha256:44c3c43bcea009d4731cf98376a2f473a38c6f10a972ea73cdd1918708117198",
       "file_count": 70,
       "observed": {
-        "failed_at": "2026-12-19",
+        "failed_at": "2026-12-20",
         "origin": [
           "commit",
           "oil-oil/oil-ppt",
@@ -764,7 +793,7 @@
       }
     }
   ],
-  "env_digest": "f41cd02e40cd063929901ee484697bf57f7ce9e4815352750c266abd5ac818b3",
+  "env_digest": "afea05471813c28bf8988fede3f7dd750280fc9c85dc8fabc2543076b74bfdc8",
   "scripts": [
     {
       "name": "design_check",
@@ -857,6 +886,11 @@
       "date": "2026-12-19",
       "version": "0.2.2",
       "reason": "小改直通，按需选用审美评审和采访，补还原基线、角色模板及依赖来源"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.2.3",
+      "reason": "内置 Taste 2.6 设计参考库，按问题读取原版案例与素材，保留许可，不注册嵌套技能"
     }
   ],
   "schema": 2,

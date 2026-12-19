@@ -65,7 +65,9 @@
 
 ## 按需增强
 
-作者故事缺材料时查 `oil-write`。界面审美有争议时查 `tastemaker` 的对应条目，复用同一组截图。探索艺术方向时可选读 `design-taste-frontend` 的参考素材，不启用额外钩子。
+作者故事缺材料时查 `oil-write`。界面审美有争议时查 `tastemaker` 的对应条目，复用同一组截图。探索艺术方向时按[艺术指导](art-direction.md#找到画面)查内置参考。
+
+[原仓库](https://github.com/Leonxlnx/taste-skill) 的 `skills/taste-skill` 固定在 `bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb`。保留全部素材、[项目许可](../assets/design-taste-frontend/LICENSE)、字体许可及署名记录。入口统一改名 `ENTRY.md`，同步调整 Markdown 引用。原文中的命令、安装说明和钩子仅供阅读，不自动执行。复用照片、字体或第三方示例前，核对对应许可和署名要求。
 
 没有安装时按对应 SOP 的降级路径走，不假装可用。
 

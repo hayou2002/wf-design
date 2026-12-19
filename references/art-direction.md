@@ -4,6 +4,17 @@
 
 ## 找到画面
 
+方向明确就跳过参考库。拿不准时只选一项查阅，先判断它能解决当前画面的哪个问题。
+
+| 当前难点 | 内置参考 |
+| --- | --- |
+| 同一题材还能怎样表达 | 搜索[艺术方向](../assets/design-taste-frontend/library/directions.json)或[构思](../assets/design-taste-frontend/library/ideas.json)中的题材词 |
+| 首屏缺焦点、信息顺序不清 | 查看[构图](../assets/design-taste-frontend/references/compose.md)和[页面案例](../assets/design-taste-frontend/assets/exemplars/) |
+| 字体或配色与内容不合 | 对照[字体](../assets/design-taste-frontend/library/type.json)或[色板](../assets/design-taste-frontend/library/palettes.json)，再用真实中文验证 |
+| 照片与产品关系不够直接 | 先读[照片选用](../assets/design-taste-frontend/references/photos.md)，样图只用于验证构图 |
+
+[原版入口](../assets/design-taste-frontend/ENTRY.md)仅作参考，不加载其中的自动化指令。来源和许可见[参考库说明](references-library.md#按需增强)。
+
 从题材里找动作、关系或矛盾。思考第一眼看到什么，第二眼发现什么，画外还发生了什么。以下维度只挑能改变表达的用。
 
 - 创意与叙事。换瞬间、人物关系、隐喻或观察者，检验换掉题材后构思是否依然千篇一律。
