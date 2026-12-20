@@ -1,6 +1,6 @@
 # wf-design
 
-> 当前版本 `0.2.10`（2026-12-20） · 常规维护每批递增 `0.0.1`
+> 当前版本 `0.2.14`（2026-12-20） · 常规维护每批递增 `0.0.1`
 
 内置 [Taste Skill 参考库](references/art-direction.md#找到画面)。方向未定时按问题找样例，普通小改跳过。专业功能、业务术语和用户语言按需路由原版技能。
 
@@ -28,9 +28,9 @@ npx skills add hayou2002/wf-design
 
 - 小改只检查受影响区域，不重做整套。
 - 方向明确或已授权自主决定时直接推进。需要比较时用真实内容做 2～3 个有实质差异的方向。界面对比布局、字体、色彩和阅读顺序，图片对比叙事、视角或媒介。只改颜色不够。
-- 复杂设计增加页面地图、真实垂直切片、分批制作和逐片审查。
+- 复杂设计增加页面地图、真实垂直切片、分批制作和逐片审查。多页面、持续迭代或需要开发交接时，再启用[设计项目治理](references/design-governance.md)，记录当前规范、决策、资产状态和验收证据。
 - 界面操作流程还没定时，先用 `oil-ux` 定流程方案（什么算办成、最少决定、确认时机、中断恢复），写进设计契约，再交给界面实现。
-- 多页面项目可将已定的设计规范写入 `DESIGN.md`，供后续页面复用。
+- 多页面项目可将已定的设计规范写入 `DESIGN.md`，供后续页面复用。项目记录模板只在确有持续维护或交接需要时创建。
 - 已有产品先沿用现有设计体系；只有用户要比较或明确要更有辨识度时才增加候选。
 
 ## 分支 SOP
@@ -92,6 +92,8 @@ py -3 scripts/design_check.py check <路径>
 - [wf-vibecode](https://github.com/hayou2002/wf-vibecode):日常 Vibe Coding
 - [wf-hana-app](https://github.com/hayou2002/wf-hana-app):Hana 扩展应用开发
 - [wf-office](https://github.com/hayou2002/wf-office):办公文档排版与验收
+
+项目治理模板：[设计项目治理](references/design-governance.md) · [项目记录](references/templates/design-project.md)
 
 ## 许可
 

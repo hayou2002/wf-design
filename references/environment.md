@@ -6,9 +6,9 @@
 
 ## 开工前自检
 
-第一次用，先跑一次全量探测；以后不用每次扫，真正用到时再按需补：
+日常只查当前缺项。以下命令适用于带检查脚本的工作流，否则使用下方 Maker 命令。
 
-- 首次使用：`py -3 scripts/check_deps.py --bootstrap`；缺的会提醒，确认后安装（要直接自动装加 `--yes`）。
+- 安装自检（可选）：`py -3 scripts/check_deps.py --bootstrap`，按授权安装。
 - 后续使用：不主动全量检查；某个步骤真正用到某依赖却发现没有时，跑 `py -3 scripts/check_deps.py --need 依赖名`。
 - 只有 wf-maker 时，把上面的 `check_deps.py` 换成 `wf.py deps <工作流>`。
 - 分享给其他人前跑一次 `deps --portable`，确保没有「来源缺失」。
