@@ -22,7 +22,7 @@
     "object"
    ],
    "h1": {
-    "token": "--hb-h1-statement",
+    "cssToken": "--hb-h1-statement",
     "size": [
      100,
      48
@@ -109,7 +109,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-halves",
+    "cssToken": "--hb-h1-halves",
     "size": [
      84,
      56
@@ -190,7 +190,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-object",
+    "cssToken": "--hb-h1-object",
     "size": [
      72,
      40
@@ -279,7 +279,7 @@
     "photo"
    ],
    "h1": {
-    "token": "--hb-h1-prompt",
+    "cssToken": "--hb-h1-prompt",
     "size": [
      68,
      38
@@ -366,7 +366,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-stage",
+    "cssToken": "--hb-h1-stage",
     "size": [
      60,
      36
@@ -439,7 +439,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-flank",
+    "cssToken": "--hb-h1-flank",
     "size": [
      52,
      36
@@ -514,7 +514,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-diptych",
+    "cssToken": "--hb-h1-diptych",
     "size": [
      54,
      32
@@ -590,7 +590,7 @@
     "film"
    ],
    "h1": {
-    "token": "--hb-h1-form",
+    "cssToken": "--hb-h1-form",
     "size": [
      72,
      40
@@ -668,7 +668,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-arc",
+    "cssToken": "--hb-h1-arc",
     "size": [
      56,
      34
@@ -742,7 +742,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-scatter",
+    "cssToken": "--hb-h1-scatter",
     "size": [
      96,
      42
@@ -822,7 +822,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-giant",
+    "cssToken": "--hb-h1-giant",
     "size": [
      520,
      140
@@ -900,7 +900,7 @@
    "needs": [],
    "avoid": [],
    "h1": {
-    "token": "--hb-h1-doors",
+    "cssToken": "--hb-h1-doors",
     "size": [
      68,
      40

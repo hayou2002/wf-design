@@ -73,7 +73,7 @@
       "bundle": {
         "dir": "assets/design-taste-frontend",
         "entry": "ENTRY.md",
-        "digest": "sha256:f092e33e44e986fcd83ac1181a363326ef37d5f6a955920dcfff4f02c3785d85",
+        "digest": "sha256:64d209a1a9c15b26fb64b0d1d0cdb31e6a3b3b56aaac22612f301db9ea51cceb",
         "file_count": 3531
       },
       "observed": {
@@ -1021,12 +1021,17 @@
       "reason": "新增按需设计项目治理、资产状态、决策归档与开发交接模板"
     },
     {
+      "date": "2026-12-23",
+      "version": "0.2.15",
+      "reason": "把技能路由的核心职责与宿主适配分开，允许 Agent 按当前环境复用、调整或跳过扩展能力；补范围闭环、问题复现与跨产物行为抽测"
+    },
+    {
       "date": "2026-12-20",
       "version": "0.2.14",
       "reason": "收窄宿主路由摘要，纯视觉和纯设计评审由 Design 主责"
     }
   ],
   "schema": 2,
-  "maker": "0.0.9",
-  "reviewed": "2026-12-20"
+  "maker": "0.0.15",
+  "reviewed": "2026-12-23"
 }
