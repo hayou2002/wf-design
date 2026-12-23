@@ -73,7 +73,7 @@
       "bundle": {
         "dir": "assets/design-taste-frontend",
         "entry": "ENTRY.md",
-        "digest": "sha256:64d209a1a9c15b26fb64b0d1d0cdb31e6a3b3b56aaac22612f301db9ea51cceb",
+        "digest": "sha256:c699d7b60d4473e64123c68870fbd288c4683163676df2b7b6f242c50134db81",
         "file_count": 3531
       },
       "observed": {
