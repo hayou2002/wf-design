@@ -3,7 +3,8 @@ name: wf-design
 description: "当用户要求设计或评审产品功能、无界面业务规则、交互流程、网站、App、图片、图表、演示、图标或动效时使用。根据任务选择功能设计、美术创作或两者结合，按需协调 UI、UX、动效和文案，验证真实结果。不用于纯文案润色、普通办公、纯后端实现或部署发布。"
 license: MIT
 metadata:
-  version: "0.2.16"
+<<<<<<< HEAD
+  version: "0.2.17"
 ---
 
 # 综合设计工作流
@@ -30,7 +31,7 @@ metadata:
 - 方向开放时先提出首选与取舍。确有比较价值再用 2～3 个不同构思或最小样板，已有方向直接沿用。文字构思不自动授权多次生图。
 - 完整产品、系列或跨页面改造先做代表样和高风险路径。沿用项目规范，必要时用[设计契约](references/templates/design-contract.md)记录共享决定，定版后再沉淀到 `DESIGN.md`。多页面、持续迭代、开发交接或资产关系复杂时，再读[设计项目治理](references/design-governance.md)和[项目记录模板](references/templates/design-project.md)。
 
-六步可合并，按[执行手册](references/playbook.md)取需要的部分。① 定用途、受众和交付范围。② 查真实材料、约束与必要参考。③ 定成功条件、不可变项和可探索项。④ 有分歧才比较方向。⑤ 按分支制作或交接。⑥ 按目标验收。用户已选定或说“你定”就自主推进，只有查不到且会改变结果的关键问题才集中询问。业务、费用、权限和破坏性操作遵守各自授权。
+六步可合并，按[执行手册](references/playbook.md)取需要的部分。① 定用途、受众和交付范围。② 查真实材料、约束与必要参考。③ 定成功条件、不可变项和可探索项。④ 有分歧才比较方向。⑤ 按分支制作或交接。⑥ 按目标验收。需要参考时，先区分需求启发、方案比较、专业理解和结果验证，再用少量有差异的案例帮助用户表达偏好。用户已选定或说“你定”就自主推进，只有查不到且会改变结果的关键问题才集中询问。业务、费用、权限和破坏性操作遵守各自授权。
 
 执行中出现新的业务取舍、共享规范变更、权限/支付/真实数据/接口影响、契约与实际结果冲突，或当前范围已经无法覆盖关键状态时，暂停当前切片，重新核对契约并升档。连续两轮局部修正仍不能解决同一问题时，固定真实内容、状态、视口和操作路径，先判断问题来源再继续修改。升档只增加必要的判断和验证，不把所有任务自动扩成完整项目。
 
@@ -91,7 +92,7 @@ metadata:
 
 ## 协作与上下文
 
-- 默认直接完成。只加载命中问题的原版入口及必要前提、例外与验收。素材按索引选原件。
+- 默认直接完成。只加载命中问题的原版入口及必要前提、例外与验收。素材按索引选原件。参考用于当前决策时，说明观察重点、设计含义和采用代价，不把单个案例当成唯一答案。参考资料不可用时按现有设计流程继续，并标记未核实部分。
 - 大量参考检索或独立盲审可单次委派。多路工作按 `wf-agent-team` 判断时序和状态，方向未定可并行取证，定稿后才做终审。
 - 需要修改已有网页的具体元素时，优先用 Selector 在页面上点选并粘贴 DOM 路径，不让用户用“右上角第二个卡片”这类自然语言猜定位。
 - 主助手保留方向和验收，只交接目标、已定规则、范围与证据位置。已有证据有效就复用，真实画面仍需核对。
@@ -129,7 +130,7 @@ metadata:
 - 分支：[展示网站](references/sops/web-design.md)、[界面产品](references/sops/ui-product.md)、[图片](references/sops/image.md)、[图表](references/sops/diagram.md)、[演示](references/sops/presentation.md)、[动效](references/sops/motion.md)、[图标](references/sops/icon.md)、[HTML 分享](references/sops/html-share.md)、[参考站复刻](references/sops/clone-website.md)。
 - 质量：[底线、方向与细节](references/quality.md)、[验收卡](references/acceptance.md)。
 - 经验：[habits](references/habits.md)。
-- 参考：[参考资源索引](references/references-library.md)。
+- 参考：[参考资源索引](references/references-library.md)。参考库只登记来源和使用边界，不替代工作流自身的设计判断与验收。
 - 图片：[图片支线](references/image-design.md)。
 - 依赖：[environment](references/environment.md)。
 - 内置副本：[design-reference-library](vendor/design-reference-library/ENTRY.md)、[image-gen](vendor/image-gen/ENTRY.md)；正文提到同名技能时直接读这里。
