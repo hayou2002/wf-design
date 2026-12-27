@@ -4,7 +4,7 @@
   "route": "纯视觉设计、落地页、视觉演示、配图、图标、交互动画、视频，以及纯设计评审",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "sources": [
     {
       "name": "design-reference-library",
@@ -105,9 +105,9 @@
       "file_count": 212,
       "observed": {
         "installed": "2.6",
-        "installed_at": "2026-12-19",
-        "upstream": "0c6581776291e2af7b88ccb4b4ceca09a800e266",
-        "checked_at": "2026-12-19",
+        "installed_at": "2026-12-26",
+        "upstream": "4c75ac50e77090c6b849a9df0938df92f63fb3ff",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "cathrynlavery/diagram-design",
@@ -165,7 +165,7 @@
       "file_count": 71,
       "observed": {
         "upstream": "0bfd1fd195e7ee1ed5f46eeee642c58fd5e634e5",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/draw-ui",
@@ -219,9 +219,9 @@
       "file_count": 61,
       "observed": {
         "installed": "0.35.3",
-        "installed_at": "2026-12-19",
-        "upstream": "0.37.0",
-        "checked_at": "2026-12-19",
+        "installed_at": "2026-12-26",
+        "upstream": "0.38.0",
+        "checked_at": "2026-12-26",
         "origin": [
           "oil",
           "",
@@ -265,7 +265,7 @@
       },
       "observed": {
         "upstream": "5dfe51eacc47b1f890e2b2c81f4d3c258c431d61",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-frontend",
@@ -296,7 +296,7 @@
       },
       "observed": {
         "upstream": "fc48517cc3f0e21055f7f116538b4aa09de626fa",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-html",
@@ -322,7 +322,7 @@
       "file_count": 88,
       "observed": {
         "upstream": "2ff69465613e85da7c017873c4c52ae92e5a7bce",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-icon",
@@ -349,7 +349,7 @@
       "file_count": 83,
       "observed": {
         "upstream": "e89f2344c6f532d3da2c71e66ddf84c801cc1662",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-motion",
@@ -408,9 +408,9 @@
       },
       "observed": {
         "installed": "0.35.3",
-        "installed_at": "2026-12-19",
-        "upstream": "456e6cf29db8a19c5d709aaedd8f11e5b03448c0",
-        "checked_at": "2026-12-19",
+        "installed_at": "2026-12-26",
+        "upstream": "5c8578209764900df93fba6762cd74ba88e23cab",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-ui",
@@ -436,7 +436,7 @@
       "digest": "sha256:44c3c43bcea009d4731cf98376a2f473a38c6f10a972ea73cdd1918708117198",
       "file_count": 70,
       "observed": {
-        "failed_at": "2026-12-20",
+        "failed_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-ppt",
@@ -490,9 +490,9 @@
       },
       "observed": {
         "installed": "0.10.0",
-        "installed_at": "2026-12-19",
+        "installed_at": "2026-12-26",
         "upstream": "c0ad276ab6d8a65471474ee7b23186beaa9d791a",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-slide",
@@ -523,7 +523,7 @@
       },
       "observed": {
         "upstream": "d40d7eaffcf64672a0c740e7b70449a54bc5d34b",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-tone",
@@ -549,9 +549,9 @@
       "file_count": 151,
       "observed": {
         "installed": "0.36.0",
-        "installed_at": "2026-12-19",
-        "upstream": "0.37.0",
-        "checked_at": "2026-12-19",
+        "installed_at": "2026-12-26",
+        "upstream": "0.38.0",
+        "checked_at": "2026-12-26",
         "origin": [
           "oil",
           "",
@@ -579,9 +579,9 @@
       },
       "observed": {
         "installed": "0.36.0",
-        "installed_at": "2026-12-19",
-        "upstream": "0.37.0",
-        "checked_at": "2026-12-19",
+        "installed_at": "2026-12-26",
+        "upstream": "0.38.0",
+        "checked_at": "2026-12-26",
         "origin": [
           "oil",
           "",
@@ -622,7 +622,7 @@
       },
       "observed": {
         "upstream": "2ddf6aa5b902b65a46ae9f9c5173c23b7a6461b6",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-visual",
@@ -654,9 +654,9 @@
       },
       "observed": {
         "installed": "0.1.0",
-        "installed_at": "2026-12-19",
+        "installed_at": "2026-12-26",
         "upstream": "dab563eff367294800421e356e543c5f9418aad3",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "oil-oil/oil-write",
@@ -798,7 +798,7 @@
       },
       "observed": {
         "upstream": "06ae016a99d49449b237355525d565e5a427153f",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "Thecsiz/tastemaker",
@@ -869,10 +869,10 @@
         "SKILL.md": "sha256:e8b99dbf12b4dcf5dce6d795a6b42a57ae29d1db041054cfc71f9dd4148aa499"
       },
       "observed": {
-        "installed": "0.0.3",
-        "installed_at": "2026-12-19",
-        "upstream": "bdab479718b93bd94e1b88972b0b27b6e70de25e",
-        "checked_at": "2026-12-19",
+        "installed": "0.0.10",
+        "installed_at": "2026-12-26",
+        "upstream": "1bd989389095d98ad8bcbb4b63847f8020453d8f",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "hayou2002/wf-agent-team",
@@ -881,7 +881,7 @@
       }
     }
   ],
-  "env_digest": "c6119cef6538d3aa7b45a712f09fee2cac57214a657a07eecfb427accbeecedc",
+  "env_digest": "3c80f160262b588b76019450d40b07ddff1341255e1af34cec0a57c4b533dad5",
   "scripts": [
     {
       "name": "design_check",
@@ -1024,6 +1024,16 @@
       "date": "2026-12-20",
       "version": "0.2.14",
       "reason": "收窄宿主路由摘要，纯视觉和纯设计评审由 Design 主责"
+    },
+    {
+      "date": "2026-12-26",
+      "version": "0.2.17",
+      "reason": "加入创建期与运行期参考设计，补充参考驱动协作与领域化降级规则"
+    },
+    {
+      "date": "2026-12-27",
+      "version": "0.2.18",
+      "reason": "整合共享主路由与专业边界，补充回归证据"
     }
   ],
   "schema": 2,
