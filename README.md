@@ -2,85 +2,76 @@
 
 # wf-design
 
-给 AI 助手用的设计工作流。你可以让它推敲一条没有界面的业务规则，画一张海报，或把一个产品从功能设计做到可操作的页面。
+**给 AI 助手用的设计工作流，从梳理功能到交付作品。**
 
-**工作流负责选路，原技能保留完整方法。** 它先看真实内容、要解决的问题和交付范围，再读相应技能的原文、示例与验收要求。只问建议就停在建议，不把每次小修改都做成完整项目。
+你可以带着一个想法、一张草图或一个已有产品开始。`wf-design` 帮你明确谁会用它、要解决什么问题，再把设计方向落实为功能规则、交互方案、视觉作品或可操作的页面。
 
-[安装](#安装) · [场景能力索引](references/capabilities.md) · [设计助手模板](references/templates/AGENTS.md) · [分支手册](references/sops/index.md) · v0.2.23
+[快速安装](#快速安装) · [使用示例](#使用示例) · [方法索引](references/capabilities.md) · [下载最新版](https://github.com/hayou2002/wf-design/releases/latest)
 
-[六步工作流](references/playbook.md)：明确任务与范围 → 查真实材料 → 约定成功条件 → 用样板选方向 → 制作或交接 → 验收交付。小改合并步骤，业务规则用状态和反例验收，不要求画页面。
+## 核心特性
 
-## 同一句「点开看详情」，怎么设计？
+- **功能与美术都能独立设计。** 可以只推敲一条退款规则，也可以专注于一张插画的构图、色彩与气氛。
+- **按场景选择方法。** 改造已有产品时沿用品牌规范和组件；探索新方向时，用同一份真实内容比较不同方案。需要专项能力时，直接参考原作者的完整方法。
+- **从样板到交付。** 多页面项目先做一个有代表性的页面，确认方向再扩展。交给开发时，保留关键状态、设计决定和验收条件。
+- **按实际用途验收。** 网页检查关键操作，图片核对文字和透明边缘，业务规则检查异常与恢复路径。未实测的部分单独说明。
 
-| 使用情境 | 首选做法 | 验收时看什么 |
-| --- | --- | --- |
-| 比较三档套餐 | 让多张卡片原位展开，价格留在原处 | 展开第二张后，第一张的额度和选择还在吗？ |
-| 仔细阅读单项条款 | 从当前卡片进入详情，关闭后回到入口 | 用键盘退出，焦点和滚动位置能回来吗？ |
-| 讲述产品如何工作 | 随阅读进度逐层揭示证据 | 倒着看或关闭动效，关键信息还完整吗？ |
-| 后台隐藏高级参数 | 复用已有折叠控件 | 折起后再打开，输入还在、错误找得到吗？ |
+## 设计能力
 
-这四种都叫渐进式披露。决定用哪一种，先看人需要比较、专注，还是跟着故事往下读。
+| 领域 | 可以交付什么 |
+| --- | --- |
+| [功能设计](references/function-design.md) | 业务规则、角色权限、状态变化与异常处理方案 |
+| [产品界面](references/sops/ui-product.md)与[网站](references/sops/web-design.md) | App、后台、品牌官网、作品集的设计稿或可运行页面 |
+| [交互与动效](references/sops/motion.md) | 操作反馈、页面转场、滚动叙事与连续镜头编排 |
+| [视觉创作](references/sops/image.md)与[图标](references/sops/icon.md) | 插画、海报、品牌标志、成套图标与可编辑素材 |
+| [信息图表](references/sops/diagram.md)与[演示](references/sops/presentation.md) | 架构图、流程图、产品展示卡与演示文稿 |
 
-## 安装
+## 工作流程
+
+**明确目标 → 调研取证 → 约定设计要求 → 探索方向 → 制作或交接 → 验收交付**
+
+小改可以合并步骤。复杂项目则用一份[设计契约](references/templates/design-contract.md)记录必须保留的内容、可探索的方向和完成标准，方便设计与开发协作。
+
+[六步执行手册](references/playbook.md) · [专项设计手册](references/sops/index.md) · [交付验收清单](references/acceptance.md)
+
+## 快速安装
+
+使用 Skills CLI：
 
 ```bash
 npx skills add hayou2002/wf-design --skill wf-design
 ```
 
-可选技能需要另装。使用 Magpie 的团队可以先把原技能装进公共库，再链接到各助手。安装工作流不会自动修改已有助手。需要独立设计角色时，参考 [AGENTS.md 模板](references/templates/AGENTS.md)。
+也可以在 [Releases](https://github.com/hayou2002/wf-design/releases/latest) 下载 `wf-design-版本号.zip`，解压后将包含 `SKILL.md` 的 `wf-design/` 文件夹导入助手的技能目录。
 
-## 试着这样提需求
+工作流可单独安装。生图、视频处理等专项能力需要相应工具或服务，按需查看[可选技能与安装来源](references/environment.md)。使用 Magpie 时，可以将原技能放进公共库，再链接给多个助手。
 
-| 你可以这样说 | 工作流会关注什么 |
+## 使用示例
+
+安装后，直接把目标和手头的材料告诉助手：
+
+> 用 wf-design 帮我梳理会员续费规则。提前续费和到期后续费分别怎么算？先给规则和例外，不画页面。
+
+> 这是现有后台的截图。保留导航和品牌色，重新设计订单页，让客服能更快找到退款失败的原因。
+
+> 给独立书店做一张春季夜读海报。先用文字给我两个构图方向，选定后再出图。
+
+## 方法索引与能力来源
+
+[完整方法索引](references/capabilities.md)按设计问题组织，列出不同方法适合的材料、场景与交付形式。
+
+| 来源 | 代表方法 |
 | --- | --- |
-| 用户续费前总问还剩几天，帮我看看现有页面。 | [功能设计](references/function-design.md)先核对续费规则，检查确认页能否直接展示新到期日。 |
-| 画一只雨后捞月亮的猫，爪尖碰到水时，月光变成小鱼。 | [艺术指导](references/art-direction.md)抓住爪尖触水的瞬间，给构图和画风留出空间。 |
-| 做一个洗衣进度页，关掉再打开也知道还要等多久。 | [界面设计](references/sops/ui-product.md)同时考虑进度恢复、剩余时间的视觉层级、更新反馈和断网提示。 |
+| [Oil UI](https://ui.oiloil.org) · [Oil 系列](https://github.com/oil-oil) | `oil-ux` 梳理操作流程，`oil-ui-pro` 设计界面，`oil-motion-effect` 打磨反馈，[oil-motion](https://github.com/oil-oil/oil-motion) 编排连续镜头，[oil-showcase](https://github.com/oil-oil/oil-showcase) 制作产品展示卡。 |
+| [雷师傅](https://github.com/leishifu666) · [LeiBox](https://leibox.pantoria.cn) | [网站设计与参考分析](https://github.com/leishifu666/lsf-website-design)、创意交互组件、[标志几何规整](https://github.com/leishifu666/lsf-logo-geometry-system)、字体搭配与粗笔露白插画。 |
+| [Taste 参考库与艺术指导](references/art-direction.md) | 从版式、视觉语言和细节案例中寻找方向，结合项目内容判断风格是否合适。 |
+| [其他专业技能](references/environment.md) | `draw-ui` 处理设计稿与截图还原，`diagram-design` 绘制关系图，`tastemaker` 提供独立设计评审。 |
 
-## 按任务选方法
+## 配置设计助手
 
-| 你想做什么 | 从哪里开始 |
-| --- | --- |
-| 设计一条业务规则 | [功能设计](references/function-design.md)：对照现有能力，确认默认值、权限、状态与失败恢复。 |
-| 做网站或产品界面 | [展示网站](references/sops/web-design.md) · [产品界面](references/sops/ui-product.md) · [交互动效](references/sops/motion.md) |
-| 探索画面、品牌与排版 | [艺术指导与 Taste 参考库](references/art-direction.md) · [图片](references/sops/image.md) · [图标](references/sops/icon.md) |
-| 把设计交给开发 | [设计契约](references/templates/design-contract.md) · [项目治理](references/design-governance.md) · [验收卡](references/acceptance.md) |
+想让一个助手长期负责设计，可以从 [AGENTS.md 模板](references/templates/AGENTS.md) 开始，把需要的职责与协作方式合并到现有角色说明中。安装工作流不会自动改写你的助手配置。
 
-### 同领域也值得保留不同做法
+## 相关项目与致谢
 
-`wf-design` 保留自己的六步工作流和统一验收。Oil、雷师傅、LeiBox、Taste 以及其他专业技能都是可按场景调度的能力来源。工作流先判断当前缺口，再读取命中的原技能，完成后回到当前阶段，不按作者、排列顺序或安装时间偏置。查看[场景能力索引](references/capabilities.md)和[来源与依赖](references/environment.md)。第三方技能、素材和字体的授权以各自来源为准。
+[wf-maker](https://github.com/hayou2002/wf-maker) · [wf-vibecode](https://github.com/hayou2002/wf-vibecode) · [wf-office](https://github.com/hayou2002/wf-office) · [wf-github-ops](https://github.com/hayou2002/wf-github-ops) · [wf-hana-app](https://github.com/hayou2002/wf-hana-app)
 
-### 方法与来源
-
-| 当前难点 | 可选原件与边界 |
-| --- | --- |
-| 流程还是画面？ | [Oil UI](https://ui.oiloil.org) 的 `oil-ux` 处理操作与恢复，`oil-ui-pro` 处理视觉层级；已有设计稿需还原则看 `draw-ui`。 |
-| 同样是动效 | 找组件看 [LeiBox](https://leibox.pantoria.cn)，研究参考时序看[雷师傅的网站设计](https://github.com/leishifu666/lsf-website-design)，反馈打磨看 `oil-motion-effect`，连续素材看 [oil-motion](https://github.com/oil-oil/oil-motion)。 |
-| 画面缺少方向 | [Taste 参考与艺术指导](references/art-direction.md) 用于寻找视觉语言；[Oil](https://github.com/oil-oil) 的 `oil-visual` 和[雷师傅](https://github.com/leishifu666)的 `lsf-rough-flat-illustration` 分别适合漫画墨线和粗笔露白。 |
-| 已有真实截图 | [oil-showcase](https://github.com/oil-oil/oil-showcase) 制作展示卡，不改产品本身。 |
-
-## 怎样判断做完了
-
-小改只核对受影响的部分。大改先用真实内容验证一个代表样，再推广到其他页面。网页要在浏览器里走一遍，动效要能打断，图片要看原尺寸和缩略图，后台规则要测正常路径和关键反例。不能实测就说明缺口。
-
-## 交付前自检
-
-```bash
-py -3 scripts/design_check.py check <路径>
-```
-
-检查标题、占位文字、图片路径、本机路径、SVG 和透明 PNG。退出码 1 表示有阻断项，先改再交。
-
-## 同系列
-
-- [wf-maker](https://github.com/hayou2002/wf-maker):把流程做成工作流 Skill
-- [wf-github-ops](https://github.com/hayou2002/wf-github-ops):本地 Git 整理与 GitHub 上传
-- [wf-vibecode](https://github.com/hayou2002/wf-vibecode):日常 Vibe Coding
-- [wf-hana-app](https://github.com/hayou2002/wf-hana-app):Hana 扩展应用开发
-- [wf-office](https://github.com/hayou2002/wf-office):办公文档排版与验收
-
-项目治理模板：[设计项目治理](references/design-governance.md) · [项目记录](references/templates/design-project.md)
-
-## 许可
-
-MIT
+感谢 Oil、雷师傅、Taste 及其他创作者分享设计方法和工具。项目采用 [MIT 许可](LICENSE)，第三方技能、素材与字体遵循各自的授权条款。
