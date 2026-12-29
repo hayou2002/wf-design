@@ -4,26 +4,22 @@ SOP 是工作流内置的做法，不是独立技能。`SKILL.md` 与 `playbook.
 
 ## 先分流
 
-| 类型 | 典型输入 | 默认产出 | 主路径 | SOP | 状态 |
+| 类型 | 典型输入 | 默认产出 | 当前判断 | SOP | 状态 |
 | --- | --- | --- | --- | --- | --- |
 | 官网、落地页、作品集与展示网站 | 访客问题、品牌材料 | 原型或展示站 | 信息架构 → 阅读样板 → 视觉与实现 | [web-design](web-design.md) | 待真实项目验证 |
-| 任务型 Web、App、后台与局部组件 | 任务、数据、存量页面 | 能操作的界面 | `oil-ux` → `oil-ui-pro` → `oil-frontend` | [ui-product](ui-product.md) | 已编写，待任务验证 |
+| 任务型 Web、App、后台与局部组件 | 任务、数据、存量页面 | 能操作的界面 | 操作路径、状态和实现边界 | [ui-product](ui-product.md) | 已编写，待任务验证 |
 | 成图设计稿、按截图/设计稿还原、小程序高保真 | 需求、参考图、截图 | 设计稿与还原基线 | `draw-ui` | [ui-product](ui-product.md) | 已编写，待任务验证 |
-| 封面、插画、海报、社媒卡、信息图、IP、电商图、摄影 | 主题、文案、画幅、品牌资产 | 成品图或提示词 | `image-gen` + [生图策略](../image-prompt.md)；统一漫画墨线/透明素材用 `oil-visual` | [image](image.md) | 已编写，待任务验证 |
+| 封面、插画、海报、社媒卡、信息图、IP、电商图、摄影 | 主题、文案、画幅、品牌资产 | 成品图或提示词 | 媒介、风格、生成或可编辑交付 | [image](image.md) | 已编写，待任务验证 |
 | 图表、架构图、流程图、时序、ER、桑基、数据图 | 数据、系统关系、读者问题 | 单文件 HTML/SVG/PNG | `diagram-design` | [diagram](diagram.md) | 已编写，待任务验证 |
 | 视觉型演示、发布会、旧 PPT 翻新、3:4/9:16/1:1 图文卡片 | 内容、数据、场合、时长 | 可播放演示或组图 | `oil-slide` | [presentation](presentation.md) | 已编写，待任务验证 |
 | 轻量 16:9 HTML 演示、已有 oil-ppt 项目 | 内容、页数、交付格式 | 可播放 HTML/PPTX | `oil-ppt` | [presentation](presentation.md) | 已编写，待任务验证 |
 | 产品截图展示卡、功能拆解图、Bento 总览 | 真实截图、产品信息、画幅 | 展示卡或离线总览 | `oil-showcase`（按需） | [presentation](presentation.md) | 已编写，待任务验证 |
-| 交互动效、连续镜头、AI 视频素材 | 动效目的、分镜、素材、性能预算 | 可运行动效或视频素材 | `oil-motion-effect`（界面）/ `oil-motion`（视频） | [motion](motion.md) | 已编写，待任务验证 |
-| 成套功能图标、栏目图标、品牌图标 | 图标清单、尺寸、品牌规范 | SVG + 透明 PNG | `oil-icon` | [icon](icon.md) | 已编写，待任务验证 |
+| 交互动效、连续镜头、AI 视频素材 | 动效目的、分镜、素材、性能预算 | 可运行动效或视频素材 | 触发、控制权、素材和回程 | [motion](motion.md) | 已编写，待任务验证 |
+| 成套功能图标、栏目图标、品牌图标 | 图标清单、尺寸、品牌规范 | SVG + 透明 PNG | 区分成套图标与标志规整 | [icon](icon.md) | 已编写，待任务验证 |
 | 用户点名的 HTML 分享文档 | 内容、素材、发布方式 | 单页滚动 HTML | `oil-html` | [html-share](html-share.md) | 已编写，待任务验证 |
-| 有授权的参考站复刻、逆向 | URL、授权、范围 | 重建页面 + 结构分析 | `clone-website`（按需安装） | [clone-website](clone-website.md) | 已编写，待任务验证 |
+| 有授权的参考站复刻、逆向 | URL、授权、范围 | 重建页面 + 结构分析 | 整站、局部或只学方法 | [clone-website](clone-website.md) | 已编写，待任务验证 |
 
-技能分三层。**生产核心**是每个分支的主技能：`oil-tone`、`oil-ui-pro`、`oil-ux`、`oil-frontend`、`draw-ui`、`image-gen`、`oil-visual`、`diagram-design`、`oil-ppt`、`oil-slide`、`oil-icon`、`oil-motion-effect`、`oil-motion`、`oil-html`。界面体验四核心按需使用。`oil-ui-pro` 管视觉，`oil-ux` 管交互，`oil-motion-effect` 管反馈，`oil-tone` 管文案。
-
-**默认支持层**不单独占分支，只在对应步骤挂载：`vibehub` 管术语澄清，`oil-art-landing` 管艺术落地页视觉稿，`wf-agent-team` 管复杂协作。
-
-**按需增强**只在对应产物出现时加载：`oil-showcase`、`handraw-style`、`oil-cover`、`bulkgen`、`clone-website`、`ux-review`。
+表中技能是适用示例，不是调用清单。分支决定交付与验收；出现选法问题查[场景能力索引](../capabilities.md)，完成后返回当前阶段。无界面规则直接走[功能设计](../function-design.md)。
 
 ## 不在本工作流
 

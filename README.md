@@ -6,7 +6,9 @@
 
 **工作流负责选路，原技能保留完整方法。** 它先看真实内容、要解决的问题和交付范围，再读相应技能的原文、示例与验收要求。只问建议就停在建议，不把每次小修改都做成完整项目。
 
-[安装](#安装) · [方法索引](references/lei-design.md) · [设计助手模板](references/templates/AGENTS.md) · [分支手册](references/sops/index.md) · v0.2.22
+[安装](#安装) · [场景能力索引](references/capabilities.md) · [设计助手模板](references/templates/AGENTS.md) · [分支手册](references/sops/index.md) · v0.2.23
+
+[六步工作流](references/playbook.md)：明确任务与范围 → 查真实材料 → 约定成功条件 → 用样板选方向 → 制作或交接 → 验收交付。小改合并步骤，业务规则用状态和反例验收，不要求画页面。
 
 ## 同一句「点开看详情」，怎么设计？
 
@@ -15,8 +17,9 @@
 | 比较三档套餐 | 让多张卡片原位展开，价格留在原处 | 展开第二张后，第一张的额度和选择还在吗？ |
 | 仔细阅读单项条款 | 从当前卡片进入详情，关闭后回到入口 | 用键盘退出，焦点和滚动位置能回来吗？ |
 | 讲述产品如何工作 | 随阅读进度逐层揭示证据 | 倒着看或关闭动效，关键信息还完整吗？ |
+| 后台隐藏高级参数 | 复用已有折叠控件 | 折起后再打开，输入还在、错误找得到吗？ |
 
-这三种都叫渐进式披露。决定用哪一种，先看人需要比较、专注，还是跟着故事往下读。
+这四种都叫渐进式披露。决定用哪一种，先看人需要比较、专注，还是跟着故事往下读。
 
 ## 安装
 
@@ -45,7 +48,16 @@ npx skills add hayou2002/wf-design --skill wf-design
 
 ### 同领域也值得保留不同做法
 
-新增 **13 个可选技能入口**，包括 [LeiBox](https://leibox.pantoria.cn)、[雷师傅的网站设计](https://github.com/leishifu666/lsf-website-design)、[重打光](https://github.com/leishifu666/lsf-relight)、[标志几何规整](https://github.com/leishifu666/lsf-logo-geometry-system)及字体、插画、海报和分层 PSD 等方法。查看[适用条件和选择示例](references/lei-design.md)或[来源与依赖](references/environment.md)。第三方技能、素材和字体的授权以各自来源为准。
+`wf-design` 保留自己的六步工作流和统一验收。Oil、雷师傅、LeiBox、Taste 以及其他专业技能都是可按场景调度的能力来源。工作流先判断当前缺口，再读取命中的原技能，完成后回到当前阶段，不按作者、排列顺序或安装时间偏置。查看[场景能力索引](references/capabilities.md)和[来源与依赖](references/environment.md)。第三方技能、素材和字体的授权以各自来源为准。
+
+### 方法与来源
+
+| 当前难点 | 可选原件与边界 |
+| --- | --- |
+| 流程还是画面？ | [Oil UI](https://ui.oiloil.org) 的 `oil-ux` 处理操作与恢复，`oil-ui-pro` 处理视觉层级；已有设计稿需还原则看 `draw-ui`。 |
+| 同样是动效 | 找组件看 [LeiBox](https://leibox.pantoria.cn)，研究参考时序看[雷师傅的网站设计](https://github.com/leishifu666/lsf-website-design)，反馈打磨看 `oil-motion-effect`，连续素材看 [oil-motion](https://github.com/oil-oil/oil-motion)。 |
+| 画面缺少方向 | [Taste 参考与艺术指导](references/art-direction.md) 用于寻找视觉语言；[Oil](https://github.com/oil-oil) 的 `oil-visual` 和[雷师傅](https://github.com/leishifu666)的 `lsf-rough-flat-illustration` 分别适合漫画墨线和粗笔露白。 |
+| 已有真实截图 | [oil-showcase](https://github.com/oil-oil/oil-showcase) 制作展示卡，不改产品本身。 |
 
 ## 怎样判断做完了
 

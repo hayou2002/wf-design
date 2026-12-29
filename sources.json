@@ -582,7 +582,7 @@
         "version": "0.35.3"
       },
       "recorded": "2026-12-12",
-      "uses": "默认支持层：艺术感品牌官网与多屏落地页视觉稿；选定方向后交 oil-ui-pro / oil-frontend 实现",
+      "uses": "艺术感品牌官网与多屏落地页视觉稿，定稿后按需交接实现",
       "digest": "sha256:2f6775642537cebb5eb49f464ed52547dacc6f23a0453fa0a12c10067f2f61a9",
       "file_count": 61,
       "observed": {
@@ -830,6 +830,38 @@
       }
     },
     {
+      "name": "oil-showcase",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "oil-showcase",
+        "repo": "oil-oil/oil-showcase",
+        "url": "https://github.com/oil-oil/oil-showcase"
+      },
+      "recorded": "2026-12-29",
+      "uses": "真实产品截图的展示卡、拆解图与多屏对照，不接管产品界面设计",
+      "digest": "sha256:1d99ed43e3e7a5b7284f3fe46c531d2264629f452f6da35367696418bef123b4",
+      "files": {
+        "assets/fonts/fonts.css": "sha256:00756a45aea62d7b7010bfce79093f918193a62d11f8315d0acbb03cdfef8bb0",
+        "assets/fonts/inter-400.woff2": "sha256:c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+        "assets/fonts/inter-500.woff2": "sha256:c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+        "assets/fonts/inter-600.woff2": "sha256:c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+        "assets/fonts/jetbrains-mono-400.woff2": "sha256:2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4",
+        "assets/fonts/jetbrains-mono-500.woff2": "sha256:2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4",
+        "assets/fonts/OFL.txt": "sha256:369001c7bc6a7ad602d8302e75881fe19c02e09d94a1910bce63ddd86da0d688",
+        "assets/fonts/playfair-display-400.woff2": "sha256:5d91eb5d522a03081946c44c8ca17c902230dfed5f0f9b5014262135d47b15b2",
+        "assets/fonts/playfair-display-500.woff2": "sha256:5d91eb5d522a03081946c44c8ca17c902230dfed5f0f9b5014262135d47b15b2",
+        "assets/fonts/THIRD-PARTY-NOTICES.txt": "sha256:d0fe4fa0f078e258cdda18c1a58112a3c5fe9d77af354e897b5d4273b4165207",
+        "references/design-system.md": "sha256:dc166d191573842514cc5bcc6081da7c5b92494027db6f5450b7b0c782badbff",
+        "scripts/render_cards.py": "sha256:c55aa870bb5c80b82112ca63d1ee747b4bb5e1196bae2f38ebfe0388903c98d8",
+        "SKILL.md": "sha256:b2218e2ed0341f9277ac110a112aa588e59925727f898350843446247f406ffc",
+        "tests/test_render_cards.py": "sha256:fb3eb7b297ad45e4a846649fd200959a847efb880b743f9dd1e7e192336398ba"
+      },
+      "dependency": "optional"
+    },
+    {
       "name": "oil-slide",
       "mode": "reference",
       "source": {
@@ -899,7 +931,7 @@
         "commit": "d40d7eaffcf64672a0c740e7b70449a54bc5d34b"
       },
       "recorded": "2026-12-19",
-      "uses": "生产核心（界面体验四核心之一）：跨产物参与构思、实际文案与图文验收，保持事实和语气一致",
+      "uses": "需要文案创作或改写时参与构思与图文验收，保持事实和语气一致",
       "digest": "sha256:a7f9480e4405e084023aa262a6bd083d76977eb33ff723b35e962721a0c9bda1",
       "files": {
         "agents/openai.yaml": "sha256:bfa517852281b0de7d999938a99137fbd07d4517f558395919cdb8dc5d9e372b",
@@ -957,7 +989,7 @@
         "version": "0.36.0"
       },
       "recorded": "2026-12-15",
-      "uses": "生产核心（界面体验四核心之一）：界面任务的交互与流程——什么算办成、最少的决定、确认放在后果之前、中断后接着办；流程方案是设计契约的输入，界面交 oil-ui-pro / oil-frontend 实现",
+      "uses": "操作路径未定、误触或恢复困难时梳理交互与流程——什么算办成、最少的决定、确认放在后果之前、中断后接着办；流程方案是设计契约的输入，界面按需交接",
       "digest": "sha256:5a903a857bf0ab753680f1763506ca2ad61a8d2f7d7c53d99df46f98ec9fc981",
       "files": {
         "SKILL.md": "sha256:c8ddf4b25c31a96bd284811a8b89b0f6f9093cd451752b0edec88fd2541f1c78"
@@ -1266,7 +1298,7 @@
       }
     }
   ],
-  "env_digest": "f6e0bff509c126cde080e8825d21cd678814607705fad0fa09b17ebe9b938e7f",
+  "env_digest": "ab09e5eb77b6c80329d1d75c735c0c33b07905084552886dc3b6f6af150d0c81",
   "scripts": [
     {
       "name": "design_check",
@@ -1439,6 +1471,11 @@
       "date": "2026-12-29",
       "version": "0.2.22",
       "reason": "以小猫设计工作室插画和透明圆角更新首页"
+    },
+    {
+      "date": "2026-12-29",
+      "version": "0.2.23",
+      "reason": "保留基础六步；以场景和交付缺口选择专业方法，补登记 oil-showcase，统一索引与设计角色模板"
     }
   ],
   "schema": 2,
