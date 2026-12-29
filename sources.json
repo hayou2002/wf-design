@@ -4,7 +4,7 @@
   "route": "纯视觉设计、落地页、视觉演示、配图、图标、交互动画、视频，以及纯设计评审",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "sources": [
     {
       "name": "design-reference-library",
@@ -78,7 +78,7 @@
       },
       "observed": {
         "upstream": "8c8be5a24a8a75e803079bdc9424bafc6dd89e0b",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-29",
         "origin": [
           "commit",
           "Leonxlnx/taste-skill",
@@ -138,8 +138,8 @@
         "SKILL.md": "sha256:d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092"
       },
       "observed": {
-        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-        "checked_at": "2026-12-20",
+        "upstream": "9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
+        "checked_at": "2026-12-29",
         "origin": [
           "commit",
           "mattpocock/skills",
@@ -202,6 +202,374 @@
       }
     },
     {
+      "name": "leibox",
+      "mode": "reference",
+      "source": {
+        "kind": "url",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "leibox",
+        "url": "https://leibox.pantoria.cn"
+      },
+      "recorded": "2026-12-29",
+      "uses": "组件交互候选与框架源码",
+      "digest": "sha256:60b0fc8c77207054322ec69ce88fc0843f757c68bf508a087236c58b00e29950",
+      "files": {
+        "agents/openai.yaml": "sha256:c778b9cfb4141d0f06deda85a1c6a0d1460eed18518a72534c76df9b9af07f77",
+        "scripts/leibox.mjs": "sha256:eba9427849179744a3c0e876bb3eb5705aa8f102a82c25593fe2a14e76d1d460",
+        "SKILL.md": "sha256:b6f587f39974ef535ba41608cce8a55213bdf6075d6a8b23f4c6ab8f7045f130"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-chinese-english-font-pairing",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-chinese-english-font-pairing",
+        "repo": "leishifu666/lsf-chinese-english-font-pairing",
+        "subpath": "lsf-chinese-english-font-pairing",
+        "url": "https://github.com/leishifu666/lsf-chinese-english-font-pairing"
+      },
+      "recorded": "2026-12-29",
+      "uses": "查找并直接复用原作记录的中英文字体组合，用于海报、品牌、包装和双语设计选字",
+      "digest": "sha256:b03557c674493264e12645bd5eab55d2db3e9719792a1350563f992ac6baeeb5",
+      "files": {
+        "agents/openai.yaml": "sha256:a486b109c6a0cd99fac607c8d691cbee2476827b0597824937aa277fccb22b3f",
+        "references/douyin-cases.md": "sha256:7376eb13c6dad8f8110e10bba6f31b775a3a8bd7f61f5ffbe5f74d97ced14764",
+        "SKILL.md": "sha256:04a0580c9ef786f50861cbce289cc18c7a7731dcfad5bb63ec88cf2a408c07bc"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-clock-editorial-poster",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-clock-editorial-poster",
+        "repo": "leishifu666/lsf-clock-editorial-poster",
+        "url": "https://github.com/leishifu666/lsf-clock-editorial-poster"
+      },
+      "recorded": "2026-12-29",
+      "uses": "分析用户上传的照片，精选真实照片与物件，并生成以绝对正圆无指针时钟为版式坐标系的高级生活方式 Editorial 海报",
+      "digest": "sha256:fc76d46be2d905f9c45a182110db69a06377a4042ed283858e2b19a5096f5a8c",
+      "files": {
+        "assets/examples/clock-editorial-01.png": "size:2206000",
+        "assets/examples/clock-editorial-02.png": "size:2134175",
+        "assets/examples/clock-editorial-03.png": "size:2247756",
+        "assets/examples/clock-editorial-04.png": "size:2385672",
+        "assets/examples/clock-editorial-05.png": "size:2175145",
+        "assets/examples/clock-editorial-06.png": "size:2263111",
+        "assets/examples/clock-editorial-07.png": "size:2149113",
+        "SKILL.md": "sha256:4678a3ba3dab7d18dbc24f0ec66eb335a4ea670cf9e3771bb748dde59001b42a"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-image-to-layered-psd",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-image-to-layered-psd",
+        "repo": "leishifu666/lsf-image-to-layered-psd",
+        "url": "https://github.com/leishifu666/lsf-image-to-layered-psd"
+      },
+      "recorded": "2026-12-29",
+      "uses": "将图片重建为可编辑的 Photoshop 分层 PSD，交付独立透明 PNG、完整背景和预览",
+      "digest": "sha256:f6d0e5562e77f662ba75d57746cf386ce69e0897c572763154ee6689a08cbc79",
+      "files": {
+        ".github/workflows/checks.yml": "sha256:a65640004d2b6c71cd1d9a325c29b5d5f7f697927319214fc9caa8b02fdbfc79",
+        "agents/openai.yaml": "sha256:c4b338414c572181a5c698852768ebbe9b00d02c21fb83fc6b03bd6b04aa8923",
+        "assets/lsf-image-to-layered-psd-cover.png": "size:4605403",
+        "examples/cover/01-subject.png": "sha256:b5c5debceba257213e6061541b246abdd3b0514b2bc8844cd37c3e94e5403093",
+        "examples/cover/02-background.png": "size:2502970",
+        "examples/cover/03-ada.png": "sha256:a060db8e89e1a7a9888b137f350925b43ed1b91c6453baeb6fad939a757ac920",
+        "examples/cover/04-quote.png": "sha256:57a2f6732bb51fe09c04c2138ba210a0a0d42da4652dcdff05d9513d30f31e4b",
+        "examples/cover/05-afterimage.png": "sha256:d6e654516019594945d749836c5ce4b2e15bd1954c4db987d4d78e7d8668f04d",
+        "examples/cover/06-night-trace.png": "sha256:9259f37edce94c4c28d11089645ee598d6c68976f93e6824b41ea2b77ad5960a",
+        "examples/cover/07-portrait-study.png": "sha256:6ac7dc977223e24eb45dbbf8d6cef3571d2f2613c90b21ddbd9c1ede4d6a42c1",
+        "examples/cover/08-footer.png": "sha256:554291d4de258a6d03dc65ef7a83b7a6eb29f3f91558c72214ed418a71a8237c",
+        "examples/cover/09-signature.png": "sha256:e8b7aa4bde1fe489d82cd88084bf2b5e51a347a8758b447d327a8be6124dd56d",
+        "examples/cover/10-sidebar.png": "sha256:f8b83885f46c8d09ea4bec8e93df6b73cbde7bc4cf62a958f539d9c640c43eb6",
+        "examples/cover/11-divider.png": "sha256:43af196c3228f0ba7a70153d59de81e7e3d30f5e58c9680b3276106d3ddfd04a",
+        "examples/cover/brand/lei-symbol.svg": "sha256:55e4e3ebf5d86bdaa1060c37404967abb9400634d458ee94ac8ae6fe2e861fc5",
+        "examples/cover/brand/lei-wordmark.svg": "sha256:9e6b1ebbef8be5015a6656153d0b5f877092c0edfe4df03088b51be60d199d9e",
+        "examples/cover/build.mjs": "sha256:d8e70afb35b9f1b0c4edfb2211cac67ab3a8c67c7f0b6a4c92426bc6531cccf5",
+        "examples/cover/component.js": "sha256:aacc344d668922c4a85fefa56d09261da7a890385f7c26861360e0a22baa6046",
+        "examples/cover/composition.html": "sha256:5193007cedac9ab913adcf8b7067b412839d4ee52d782243de460c8b28b534d8",
+        "examples/cover/element-template.js": "sha256:f37799aced1dc46b15e7f997c553ce45602504ae418059b9bbf246301a54d6e5",
+        "examples/cover/index.html": "sha256:8f5f87790fdfc0735c0228c299b600c1bf68c8435503ceb69c5cadb1eec24be0",
+        "examples/cover/README.md": "sha256:1d4210a7dbf80441f2ab3c9dc8e1dff895a692a989c12095eea1062702c9cef5",
+        "examples/elements.example.json": "sha256:70a7276c2796164ae50f34b04a8a7d4e68460221a93539e45f5104481704457f",
+        "examples/image-api.example.json": "sha256:2dc72f635e46113877cc57f9e353125b81eb899fd117d422f86b5a55d380abcf",
+        "package-lock.json": "sha256:f5f2960c58bcd8c35e4944c41b7218071e8e6da7cb1769d491359db598b624f4",
+        "package.json": "sha256:9abaf7c13a44bb9156eeee4c7f60ae247dab0fe2bce6dbe7dd4c0983a793bc7b",
+        "references/concurrent-workflow.md": "sha256:f749101958ce0a77477e3a86e6f49ca10c1016b11aa317a627381197f07fffcc",
+        "references/core-prompt.md": "sha256:1f713d8b55416deae904a71b7f4bfb93f07e44e7b5f4d8124616646d50703d40",
+        "references/custom-image-api.md": "sha256:a117a775ac2ef9f040b7d335076fdad66bdfad0bfb608c5c5c99e38b37e0a4bf",
+        "references/font-verification.md": "sha256:53345d02f9f1ffb65092c88aad853f3659373bb8b1174d8da3b07945c8b03f98",
+        "references/output-resolution.md": "sha256:bd69b24a061070f75c2dd7051e4fd33c23d71abb5554b22c68fb3fe5a741a9e2",
+        "references/ps-compatibility.md": "sha256:e4396aa5a83451ff8ae8a39bcc7529daec63f8c22e3c8e35b34ab8680c60d5e8",
+        "references/ps-editable-text.md": "sha256:a1552aabea2a021400e9b2987b02777cc15d751e44255c2def1681dc1a5f78a7",
+        "references/ps-mode.md": "sha256:94eb8a95510d1a60dc65febd88a2173d7a85f5a383618bc7921ded9f41bfe2d4",
+        "references/psd-assembly.md": "sha256:5f1c91fcf89af50f0bd016dc5069a3b045fb84e26f7847c63e4c49cc56d69085",
+        "requirements.txt": "sha256:dce978a554b00caca70d59f539d25c61fcc89681e02d7fec42948cd5c3c0a127",
+        "scripts/build-editable-psd.cjs": "sha256:adcbe0a6dd6e0123ac2373e70c7a067e03af7f544d864b840fc475255cf8b1a3",
+        "scripts/element-pool.js": "sha256:3371398339b297ac7c24953b43c433fb2dc941735280bf4f9955553124b1b9fb",
+        "scripts/image_api.py": "sha256:2040ccf5be1c19b8ca765621bedd7a31441bdcc2878f23fa7eff70232a66934e",
+        "scripts/test-editable-psd.cjs": "sha256:d5bad25b490d8557893d0a3fabe2956343e170e0431cfb8128c3ad7cc6c5d232",
+        "SKILL.md": "sha256:554fa83727ff3c28e6db09a1983055cd8f1bf382f3860ace3d635c47c4f76824",
+        "tests/element-pool.test.cjs": "sha256:d2b161605a310f82d1a398fa88cbc9880c6aae730d99458907f43a0ef8aae409",
+        "tests/test_image_api.py": "sha256:f2e7e00bb1cec74b3f996950df8dcf22c53f2fa0141d6690c913af11532d5369",
+        "tests/validate-package.cjs": "sha256:f57de0bbb1a2c0990867c6b93d6ba75b499171f288cc13f594c5ce8a4572c7c7"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-logo-geometry-system",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-logo-geometry-system",
+        "repo": "leishifu666/lsf-logo-geometry-system",
+        "subpath": "skills/lsf-logo-geometry-system",
+        "url": "https://github.com/leishifu666/lsf-logo-geometry-system"
+      },
+      "recorded": "2026-12-29",
+      "uses": "LSF｜生成 Logo 探索板供选择，按描述设计，或将上传 Logo/草图规整为可编辑 SVG 与同源构造图；每次改稿检查识别结构、原图差异、相切与实际渲染",
+      "digest": "sha256:24748d07fcaecf60b388dcd10a08feb6e0b4c7e1dc59db96afdc63ebd8b9412d",
+      "files": {
+        "agents/openai.yaml": "sha256:f480ceed490954c149f6e5a303c44e28d4f8119666d1b551e8d8cd53ab0f4182",
+        "examples/proportion-guides.json": "sha256:d19ec87389ab6fad8109f6e828bbf8ccf0d4143c9a044e86bac41a2e16c6cb9d",
+        "examples/rounded-corner.json": "sha256:9debedfa98ad2cbef3afbd4175ee1c82ee5a9ec3f6e1f02c1d2d916a3f794a93",
+        "examples/run_validation.py": "sha256:0b63f5a1b5ed6b3faded3b2c11a1f128c3e2124e9bd991c51db0ef37a80b7d7a",
+        "examples/tidebank.json": "sha256:f470af5afd93e4e3c9716f909299d34f839303756f0a09f633918a4d5d8ab3b0",
+        "references/book-methods.md": "sha256:7e6016bed0eed99215c47c15211dc0c627166f17a7b334fb96d12b8faca66a8b",
+        "references/construction-presentation.md": "sha256:b2f0f16177ce856a23fff29adfbc7b8b473d2dcb04058ae6d22026f44dd1a57f",
+        "references/element-fusion.md": "sha256:c73e8fdbd57a9e3daa5221bbfd10d922c76f28061231b05a3c64ac892ad552a0",
+        "references/exploration-board-prompt.md": "sha256:ffb9f619cb558252a3685226547ee803c90842f9d1877aff3e283086bc2b7bf6",
+        "references/exploration-board.md": "sha256:40b0ea90b26500473af23acd5f97d1c639f53e385b20d6ba5e69c333ca2c8c6d",
+        "references/generation.md": "sha256:05cf1cfa57d17f8df035f1c0262f4183e25902913cc490538ab3e6c980b529fd",
+        "references/geometric-economy.md": "sha256:e59bc9d11f6bcda8da2e65475aae978b0ab148d6e6446396f735c9a8a5b12653",
+        "references/reconstruction.md": "sha256:21b8e8dae6ffa26167fdf140b4b21c99420ab6f62e064427ae89383c7c2da9bb",
+        "references/regularization.md": "sha256:775c989aaf49211ed3e795fd6bf6d25e9347ee29189cd1482923d44fda0e1a16",
+        "references/review.md": "sha256:dca272be38c20c6f172983037350ad9d85af245a54b2d053338110c3a29dad48",
+        "references/tool-contract.md": "sha256:5384bba3fc60c27728f0e5fdb437f78573da1e2a2357e8d36e73ba910f1673b2",
+        "requirements.txt": "sha256:67a9c15a6fa737b3ea8f2920b6f8cf51cdbbbdaee9ee4545db64e21fa15ae7ac",
+        "scripts/build_sheet.py": "sha256:974db98758e4192098d8eec88cd8d078602b82a19fedebaa2c1eb15055154f51",
+        "scripts/measure.py": "sha256:15dc2d9c6391d15b072b066eaa3298eaa4863285a0c269a70320849c068ead92",
+        "scripts/render_svg.cjs": "sha256:72b14e4d871ed8644432b30eee22a64af6e47e3a072ad108cce3ee2ee6064d50",
+        "scripts/review_rebuild.py": "sha256:ec85abfbacadbb7d4580d1ec1bfd0fcc9b36e3ddcf56d60699fbd0728aee578f",
+        "scripts/round_polygon.py": "sha256:5a7f4439b933ebc9602f823fddf49b270c824a8a1f030b92a0ae8216a5688542",
+        "SKILL.md": "sha256:e4acfb468336b942e39b0f0cffb01710ba99d06929bafd0a411739747fe0d619",
+        "tests/test_geometry.py": "sha256:cc6b3532b302668cf16fdc59991584209da79898302e63648cdcda91021f2cf5",
+        "tests/test_proportion_sheet.py": "sha256:9e410677265184600fb93429dd6887ab4bdb008d7868f23265e12948f9da95b0",
+        "tests/test_review_rebuild.py": "sha256:f5e43cfd0df93f340caa240f71018e15e1d769a64fa05ef01c2719b04535290a",
+        "tests/test_round_polygon.py": "sha256:9a2e9942404c1b63fa791f58d818c0f1829087f57d321c3d6d691e8aaa3e6b35"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-oil-cover",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-oil-cover",
+        "repo": "leishifu666/lsf-oil-cover",
+        "url": "https://github.com/leishifu666/lsf-oil-cover"
+      },
+      "recorded": "2026-12-29",
+      "uses": "制作或修改视频封面、文章封面、连续社交卡片及海报合集",
+      "digest": "sha256:1e665e422e5cc344edba23f401b480d287625ecbb02b6345d2212ccb53790e30",
+      "file_count": 102,
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-relight",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-relight",
+        "repo": "leishifu666/lsf-relight",
+        "url": "https://github.com/leishifu666/lsf-relight"
+      },
+      "recorded": "2026-12-29",
+      "uses": "LSF 2.5D 实时重打光工坊总控入口与命令一：根据场景想法编写适配 2.5D 重打光的中文生图提示词，并调用原生生图工具生成低溢光、高层次的可控底图；若用户已带图进入制作流程，自动衔接命令二 lsf-relight-build 提取四通道贴图并搭建带调节面板的 WebGL 交互网页",
+      "digest": "sha256:f799a9a34f34c5ce0c8168962559fb19b679ba2165ab21d4482b3302de5510b8",
+      "files": {
+        "assets/relight-template.html": "sha256:9dbcf747ecb9b6352abf7b065b47ea19c9ff62b167bd2b9eb8dc3002d173297a",
+        "docs/media/castle-channels.jpg": "sha256:95a27bae82da2296e3f08a3bc7f8afa268b500938285ad8f2709165e5041a49e",
+        "docs/media/castle-demo.gif": "size:5311489",
+        "docs/media/castle-hero.png": "sha256:e53336d17e513b9f831378afb915e97d9ce41e640bd798a7b37a8383b96eb247",
+        "docs/media/castle-panel.png": "sha256:c22889582df2d65f9548a7685d138c60bf194026415da7c301b2e21f5d114fea",
+        "docs/media/sneaker-channels.jpg": "sha256:e78d1c42f854122568efc41faaf48e3447ed1e4e20b9b4be9b5d064f564d4502",
+        "docs/media/sneaker-demo.gif": "size:3660985",
+        "docs/media/sneaker-hero.png": "sha256:5a94e8d3e3629ee6887333594bd03b270bc6ad01d91bc08614f63b43b7677d70",
+        "docs/media/wabi-sabi-channels.jpg": "sha256:5b6230498182e21ee9d65b7d4e5d38b6e300d2d7dc35cbf20621b218db581aab",
+        "docs/media/wabi-sabi-demo.gif": "size:3782864",
+        "docs/media/wabi-sabi-hero.png": "sha256:aac3e1b149897cd817fd8424fc79bb341235f08ce73ccd45668a111d9290b70c",
+        "examples/castle-hall/assets/albedo.jpg": "sha256:c737a2fa157450dd53d71ee3442f0395275f535e276aadee8b72e4bdf1739b42",
+        "examples/castle-hall/assets/depth.jpg": "sha256:a97b827582da6e952cf0ec8ce0f168d3a57ea1efd05fcb6bc29c5cf42d517bde",
+        "examples/castle-hall/assets/metallic.jpg": "sha256:29d5ef8e621e520ab9d897d2ed90fa488654f21da2589197a99d6a125d885016",
+        "examples/castle-hall/assets/normal.jpg": "sha256:b17356a81bc82244d404436bd0533c72e41923135ea86ce0a5cd5216e4849cdc",
+        "examples/castle-hall/assets/roughness.jpg": "sha256:f00fb049a038e6118a80c84e2740edf4c531deb8ca3983e0602deaf824ecd524",
+        "examples/castle-hall/index.html": "sha256:114aa46b2a0ad6cc34a6e86e6c5b1f5df34c186f6071d00692fc2ad018c1dd20",
+        "examples/sneaker-product/assets/albedo.jpg": "sha256:5d74103ca354acd871551bf1b3baf153a5fb2079ba3ac81023231528c5366555",
+        "examples/sneaker-product/assets/depth.jpg": "sha256:411cb1f4e98bc414391d388da7e899fdba2b835857569fa723a4e30a1eb781fa",
+        "examples/sneaker-product/assets/metallic.jpg": "sha256:6fb49256e039e755c62b0e03a2117580faf1fb4a7eec1c94a37310dc8a8ac1fb",
+        "examples/sneaker-product/assets/normal.jpg": "sha256:e0feeb48b595fcad92d38af766c4e62d9d19222a2baf1b4209ed6fb01e954a1a",
+        "examples/sneaker-product/assets/roughness.jpg": "sha256:31f5c9ccff6ce5006fff4c0f771e9b89174d9c6dbebef010b1c1d1fa8c197526",
+        "examples/sneaker-product/index.html": "sha256:f26f4526e3eff44dcf56326c511db93ec17c53b6303f42096a40e3902ec5a089",
+        "examples/wabi-sabi-living/assets/albedo.jpg": "sha256:da4160479a9ecc53cbe399306ded0ff3e6f6aae022bdfb0d1ed6abe343168339",
+        "examples/wabi-sabi-living/assets/depth.jpg": "sha256:f36441901648956f46f3f8d195bb4ac36988ed1b60ba6f2e3d1cbd1fe87a69d6",
+        "examples/wabi-sabi-living/assets/metallic.jpg": "sha256:fefd4b2fb17b5a34282794c783bf6053869d7bcd6af16ebe8545ebd437ca4426",
+        "examples/wabi-sabi-living/assets/normal.jpg": "sha256:b2f1fcf60a3024ba0c35c090dee1f04653b9b9d629e04c11cf7a9ce53d259bdd",
+        "examples/wabi-sabi-living/assets/roughness.jpg": "sha256:65018823b7ebdbbbd6c103eaea4c165af94ad02069bfe3b70cd75cb0f8602412",
+        "examples/wabi-sabi-living/index.html": "sha256:8198e50a3b8d68a57f652e83f5b1c941d5c40be18d2304c8cbb0427fed82ba93",
+        "references/pbr-maps-prompts.md": "sha256:87fb24c594454a2413c571c2f9833ec59afc50883a73d6d82ad089941f0205e1",
+        "references/scene-prompt-guide.md": "sha256:770d79d50d03279ceaa38ec6438c1cb6d647787fe0ac852a20984ef1573b19a1",
+        "SKILL.md": "sha256:a0a095096f7df73877f24a3f29d4f4205700ecfccf276aa29096d66720ebf5c4",
+        "skills/lsf-relight-build/SKILL.md": "sha256:64ae1914f2b381eb1b071d2520d84c8550fa103c7df166b4f97090fedb8510d1"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-relight-build",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-relight-build",
+        "repo": "leishifu666/lsf-relight",
+        "subpath": "skills/lsf-relight-build",
+        "url": "https://github.com/leishifu666/lsf-relight"
+      },
+      "recorded": "2026-12-29",
+      "uses": "LSF 2.5D 实时重打光工坊命令二：基于指定底图并行提取法线、深度、金属度与粗糙度四张 PBR 贴图，核对对齐与极性后，构建配备完整中文调节面板（含 2.5D 轻微视差、屏幕空间光线步进阴影与通道对比视图）的 WebGL 实时交互网页并启动服务实测验收",
+      "digest": "sha256:caac215e771dc3148f1bd98a2ec9bbaa4e52b21e9622988c74f18297b66db01c",
+      "files": {
+        "SKILL.md": "sha256:64ae1914f2b381eb1b071d2520d84c8550fa103c7df166b4f97090fedb8510d1"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-rough-flat-illustration",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-rough-flat-illustration",
+        "repo": "leishifu666/lsf-rough-flat-illustration",
+        "url": "https://github.com/leishifu666/lsf-rough-flat-illustration"
+      },
+      "recorded": "2026-12-29",
+      "uses": "将上传图片的主体重绘为粗笔露白、平面色块、白底的稚拙时装速写插画",
+      "digest": "sha256:0caf1bcb1a652de62852c1c6a0eef008c4325a6684651b77e971d91eaa1d6742",
+      "files": {
+        ".gitattributes": "sha256:a831dcb41e3b11ea0813f8d3e2c89540a599a86a46966901f1d75537fc6a3ba9",
+        "agents/openai.yaml": "sha256:1eff089e3bd2e3b3c596f81a0e242d4d3dcbaf45a104f72830337240408e0b1d",
+        "docs/examples/portrait-01.png": "sha256:f967e71c97481bb189b18f626a87da93abc79063f725f5cf1a29f9f69062e086",
+        "docs/examples/portrait-02.png": "sha256:15c348c4b86443838a110a793e6ce7c47a1f9ecc04ab03a3212a3fc72d6160ff",
+        "NOTICE.md": "sha256:cb71d190e98cfd48fc6f99e8c531710ce698e451018147d1d64cd0fe341cc69d",
+        "references/style-prompt.md": "sha256:0d28593731eac76fe76e3b56d6b3af699885fc3d4a5f82b50209240a582d21e1",
+        "SKILL.md": "sha256:c94c23a8f38fb98f0e93f46692eb4995452c8f428e4e20d91baf456712ce7f21"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-trend-merch-poster",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-trend-merch-poster",
+        "repo": "leishifu666/lsf-trend-merch-poster",
+        "url": "https://github.com/leishifu666/lsf-trend-merch-poster"
+      },
+      "recorded": "2026-12-29",
+      "uses": "将用户图片转译为七种实体造物模态的杂志视觉",
+      "digest": "sha256:6c52d369939ead8512a0af2e42359be7b993d1f90258ee2018a18396cb6bcd89",
+      "files": {
+        ".github/workflows/test.yml": "sha256:e67599f13fd94a097847e65cb79bc8b8290b3b5c5df8c59b86979ee97814dbe3",
+        "agents/openai.yaml": "sha256:18ac1328dcab2abef44807aca90fbff1413e4ff67b8fda9ff1c3fc08e1a1c87c",
+        "examples/example-01.png": "size:3251365",
+        "examples/example-02.png": "size:3070618",
+        "examples/example-03.png": "size:3772641",
+        "examples/example-04.png": "size:3385081",
+        "examples/example-05.png": "size:3502910",
+        "examples/example-06.png": "size:3703170",
+        "examples/example-07.png": "size:2223171",
+        "examples/example-08.png": "size:3510198",
+        "examples/example-09.png": "size:4143107",
+        "examples/example-10.png": "size:3212950",
+        "examples/example-11.png": "size:3428228",
+        "examples/example-12.png": "size:3575633",
+        "examples/example-13.png": "size:3458288",
+        "examples/example-14.png": "size:3749379",
+        "examples/example-15.png": "size:3301670",
+        "examples/example-16.png": "size:3221369",
+        "examples/example-17.png": "size:3784776",
+        "references/prompt-template.md": "sha256:557ac623ec00dc4b4cfb4cb805af0d28d52562f90706066f9240a02d67111ff1",
+        "references/visual-system.md": "sha256:615433f110191d57b5200ea6a39ddadfb457e859266b6775163cd9d5f2ab8f2a",
+        "scripts/draw.py": "sha256:c41d3eaf4c5e1df35f4344843490dc233425ab3d77eb1af7d5059cdbea0b0fb0",
+        "scripts/render_prompt.py": "sha256:1845117c935a2fd1e1a4d97e6379b8dba8d069920ba7fe042ae9556c3ab29683",
+        "SKILL.md": "sha256:2f52003529ddc2ae5f767ed8fbd2ae3aff390f9de5699c27dbbb770e6512a733",
+        "tests/test_scripts.py": "sha256:1561e3a74cd4dcfc201401a71c7df14f5d7c95f97a7bd12c860a0d7883e56058",
+        "TODOS.md": "sha256:1f25721f3e48bed0e3a9dfcbf55f47241964b77e204bb20307442dccd04ff8da",
+        "VERSION": "sha256:8c55023fb5ee318d2c42ada16330777b66827ce3ae64c6a31bd45d41a390eec0"
+      },
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-website-design",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-website-design",
+        "repo": "leishifu666/lsf-website-design",
+        "url": "https://github.com/leishifu666/lsf-website-design"
+      },
+      "recorded": "2026-12-29",
+      "uses": "网站设计总入口，按交付物自动分流基础版九种模式（A/B/C/D/F/G/H/I/J）",
+      "digest": "sha256:72f03a66430d2da9e041fef8d2a8ce23eb5f615435546feab4442943b197b8c2",
+      "file_count": 243,
+      "dependency": "optional"
+    },
+    {
+      "name": "lsf-wechat-editorial-layout",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "lsf-wechat-editorial-layout",
+        "repo": "leishifu666/lsf-wechat-editorial-layout",
+        "url": "https://github.com/leishifu666/lsf-wechat-editorial-layout"
+      },
+      "recorded": "2026-12-29",
+      "uses": "按细字和大留白风格排版微信公众号图文",
+      "digest": "sha256:69ec940768ff9fc90b8642f5f55f6963ee341918394624ab6ec734e7fc64bc4b",
+      "file_count": 604,
+      "dependency": "optional"
+    },
+    {
       "name": "oil-art-landing",
       "mode": "reference",
       "source": {
@@ -228,6 +596,23 @@
           ""
         ]
       }
+    },
+    {
+      "name": "oil-cover",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "oil-cover",
+        "repo": "leishifu666/oil-cover",
+        "url": "https://github.com/leishifu666/oil-cover"
+      },
+      "recorded": "2026-12-29",
+      "uses": "明确点名才用视频证据封面",
+      "digest": "sha256:d1a8eed6c4b222037447eb5af022e81c644a21d0a600bb6f9da64498a48fc0c7",
+      "file_count": 76,
+      "dependency": "optional"
     },
     {
       "name": "oil-frontend",
@@ -436,7 +821,7 @@
       "digest": "sha256:44c3c43bcea009d4731cf98376a2f473a38c6f10a972ea73cdd1918708117198",
       "file_count": 70,
       "observed": {
-        "failed_at": "2026-12-26",
+        "failed_at": "2026-12-29",
         "origin": [
           "commit",
           "oil-oil/oil-ppt",
@@ -683,7 +1068,7 @@
       "file_count": 73,
       "observed": {
         "upstream": "14da9de11aa55bf9411c5a56f6df053f7a9622a9",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-29",
         "origin": [
           "commit",
           "liliMozi/pathfinder",
@@ -711,8 +1096,8 @@
         "SKILL.md": "sha256:9720bfca62cb09c1b27b718ac823d970c39f1f65d3019bb0acb26c6ed9648329"
       },
       "observed": {
-        "upstream": "37a77f767cd0a409a746e00bff005f6a9166d218",
-        "checked_at": "2026-12-20",
+        "upstream": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
+        "checked_at": "2026-12-29",
         "origin": [
           "commit",
           "cursor/plugins",
@@ -830,7 +1215,7 @@
       },
       "observed": {
         "upstream": "260e74549ab2d0415d727a2668de61bf730530ae",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-29",
         "origin": [
           "commit",
           "oil-oil/vibe-hub-skill",
@@ -869,10 +1254,10 @@
         "SKILL.md": "sha256:e8b99dbf12b4dcf5dce6d795a6b42a57ae29d1db041054cfc71f9dd4148aa499"
       },
       "observed": {
-        "installed": "0.0.10",
-        "installed_at": "2026-12-26",
-        "upstream": "1bd989389095d98ad8bcbb4b63847f8020453d8f",
-        "checked_at": "2026-12-26",
+        "installed": "0.0.11",
+        "installed_at": "2026-12-29",
+        "upstream": "d935ad56123bfcaffaa488b587f98ca99c96d2cc",
+        "checked_at": "2026-12-29",
         "origin": [
           "commit",
           "hayou2002/wf-agent-team",
@@ -881,7 +1266,7 @@
       }
     }
   ],
-  "env_digest": "3c80f160262b588b76019450d40b07ddff1341255e1af34cec0a57c4b533dad5",
+  "env_digest": "f6e0bff509c126cde080e8825d21cd678814607705fad0fa09b17ebe9b938e7f",
   "scripts": [
     {
       "name": "design_check",
@@ -1034,6 +1419,26 @@
       "date": "2026-12-27",
       "version": "0.2.18",
       "reason": "整合共享主路由与专业边界，补充回归证据"
+    },
+    {
+      "date": "2026-12-29",
+      "version": "0.2.19",
+      "reason": "接入 LeiBox 与 LSF 设计技能的场景路由和独有方法"
+    },
+    {
+      "date": "2026-12-29",
+      "version": "0.2.20",
+      "reason": "以 Magpie 公共库原技能为唯一引用源，保留任务语境与原技能导航"
+    },
+    {
+      "date": "2026-12-29",
+      "version": "0.2.21",
+      "reason": "更新设计角色模板、同题异法案例和首页视觉"
+    },
+    {
+      "date": "2026-12-29",
+      "version": "0.2.22",
+      "reason": "以小猫设计工作室插画和透明圆角更新首页"
     }
   ],
   "schema": 2,

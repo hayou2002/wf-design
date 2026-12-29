@@ -1,51 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
-  <title id="title">wf-design · 功能设计与美术创作</title>
-  <desc id="desc">以界面设计为例，从探索方向到制作样板，再验证实际操作。</desc>
-  <defs><clipPath id="frame"><rect width="1200" height="340" rx="24"/></clipPath></defs>
-  <g clip-path="url(#frame)">
-  <rect width="1200" height="340" rx="24" fill="#F7F5F0"/>
-  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
-    <text x="64" y="88" font-size="62" font-weight="700" fill="#20231F">wf-design</text>
-    <text x="66" y="128" font-size="23" fill="#62675E">功能设计与美术创作工作流</text>
-    <path d="M66 160H442" stroke="#C8C9C1"/>
-    <text x="66" y="200" font-size="20" fill="#62675E">设计界面，先想清用户要办的事。</text>
-    <text x="66" y="232" font-size="20" fill="#62675E">创作图像，先找到打动人的瞬间。</text>
-    <rect x="66" y="270" width="218" height="30" rx="15" fill="#E2E8D9"/>
-    <text x="84" y="291" font-size="18" fill="#43513B">UI · UX · 动效 · 文案</text>
-  </g>
-  <g transform="translate(520 44)" font-family="Segoe UI, Microsoft YaHei, sans-serif">
-    <text x="0" y="20" font-size="19" fill="#62675E">01 探索方向</text>
-    <g transform="translate(0 38)">
-      <rect width="82" height="82" rx="8" fill="#E3E0D8"/>
-      <rect x="94" width="82" height="82" rx="8" fill="#D7DDD0" stroke="#43513B" stroke-width="3"/>
-      <rect x="188" width="82" height="82" rx="8" fill="#E7E1D5"/>
-      <path d="M12 60L32 40L50 54L70 28" fill="none" stroke="#9B9D94" stroke-width="3"/>
-      <circle cx="135" cy="41" r="22" fill="#89967C"/>
-      <path d="M106 68H164" stroke="#43513B" stroke-width="4"/>
-      <path d="M200 60L222 42L240 52L258 28" fill="none" stroke="#B4A58F" stroke-width="3"/>
-      <circle cx="170" cy="102" r="13" fill="#43513B"/>
-      <path d="M164 102L169 107L177 96" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-    </g>
-    <path d="M282 79H306" stroke="#8A8D84" stroke-width="2"/>
-    <path d="M299 72L307 79L299 86" fill="none" stroke="#8A8D84" stroke-width="2"/>
-    <text x="322" y="20" font-size="19" fill="#62675E">02 制作样板</text>
-    <rect x="322" y="38" width="142" height="82" rx="8" fill="#FFFFFF" stroke="#C8C9C1"/>
-    <rect x="336" y="52" width="56" height="8" rx="4" fill="#43513B"/>
-    <rect x="336" y="70" width="108" height="5" rx="2" fill="#D7D8D1"/>
-    <rect x="336" y="82" width="82" height="5" rx="2" fill="#D7D8D1"/>
-    <rect x="336" y="96" width="44" height="14" rx="7" fill="#89967C"/>
-    <path d="M476 79H500" stroke="#8A8D84" stroke-width="2"/>
-    <path d="M493 72L501 79L493 86" fill="none" stroke="#8A8D84" stroke-width="2"/>
-    <text x="516" y="20" font-size="19" fill="#62675E">03 实际验证</text>
-    <g transform="translate(516 38)">
-      <rect width="100" height="82" rx="8" fill="#43513B"/>
-      <rect x="10" y="12" width="80" height="12" rx="3" fill="#D7DDD0"/>
-      <rect x="10" y="34" width="36" height="36" rx="4" fill="#89967C"/>
-      <path d="M56 40H88M56 51H82M56 62H88" stroke="#AEB9A5" stroke-width="4"/>
-    </g>
-    <path d="M0 154H616" stroke="#C8C9C1"/>
-    <text x="0" y="190" font-size="20" fill="#20231F">以订阅续费页为例</text>
-    <text x="0" y="224" font-size="18" fill="#62675E">付款前能看懂新到期日，付款后能查到续费结果。</text>
-  </g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="2400" height="960" role="img" aria-labelledby="t d">
+<title id="t">wf-design · 让一个想法，拥有不同的可能。</title>
+<desc id="d">戴绿围巾的小猫在设计工作室画鱼。从铅笔草稿、几何构造到网页，一尾小鱼跃出屏幕。</desc>
+<defs><clipPath id="frame"><rect width="1200" height="480" rx="32"/></clipPath></defs>
+<image clip-path="url(#frame)" width="1200" height="480" preserveAspectRatio="none" href="studio.webp"/>
+<g transform="translate(45 0)" fill="#183f38">
+<text x="-3" y="220" font-family="Georgia,serif" font-size="72" font-weight="bold" letter-spacing="-4">wf-design</text>
+<path d="M6 245Q115 238 209 246Q100 244 6 248Z" fill="#cf5935"/>
+<text x="3" y="287" font-family="Microsoft YaHei, sans-serif" font-size="21" letter-spacing="1.1">让一个想法，拥有不同的可能。</text>
+</g></svg>
