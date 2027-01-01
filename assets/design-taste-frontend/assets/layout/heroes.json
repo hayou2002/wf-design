@@ -34,7 +34,7 @@
     "photo"
    ],
    "h1": {
-    "token": "--ly-h1",
+    "cssVariable": "--ly-h1",
     "size": [
      64,
      36
@@ -155,7 +155,7 @@
     "photo|ui|object|art|ground"
    ],
    "h1": {
-    "token": "--ly-h1",
+    "cssVariable": "--ly-h1",
     "size": [
      64,
      36
@@ -256,7 +256,7 @@
     "photo|art|setting"
    ],
    "h1": {
-    "token": "--ly-h1-xl",
+    "cssVariable": "--ly-h1-xl",
     "size": [
      64,
      36
@@ -334,7 +334,7 @@
     "photo|art|object"
    ],
    "h1": {
-    "token": "--ly-h1",
+    "cssVariable": "--ly-h1",
     "size": [
      64,
      36
@@ -428,7 +428,7 @@
     "photo"
    ],
    "h1": {
-    "token": "--ly-h1-mega",
+    "cssVariable": "--ly-h1-mega",
     "size": [
      64,
      36
@@ -504,7 +504,7 @@
     "ui"
    ],
    "h1": {
-    "token": "--ly-h1-col",
+    "cssVariable": "--ly-h1-col",
     "size": [
      64,
      36
@@ -609,7 +609,7 @@
     "ground"
    ],
    "h1": {
-    "token": "--ly-h1-word",
+    "cssVariable": "--ly-h1-word",
     "size": [
      64,
      36
@@ -723,7 +723,7 @@
     "film"
    ],
    "h1": {
-    "token": "--ly-h1",
+    "cssVariable": "--ly-h1",
     "size": [
      64,
      36
@@ -802,7 +802,7 @@
     "ground"
    ],
    "h1": {
-    "token": "--ly-h1-quiet",
+    "cssVariable": "--ly-h1-quiet",
     "size": [
      64,
      36
@@ -926,7 +926,7 @@
     "ui|photo"
    ],
    "h1": {
-    "token": "--ly-h1-side",
+    "cssVariable": "--ly-h1-side",
     "size": [
      64,
      36
@@ -1025,7 +1025,7 @@
     "ui"
    ],
    "h1": {
-    "token": "--ly-h1",
+    "cssVariable": "--ly-h1",
     "size": [
      64,
      36

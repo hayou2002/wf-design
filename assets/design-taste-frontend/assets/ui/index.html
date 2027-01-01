@@ -57,7 +57,7 @@
   const PLACE = {
     window: ['at-corner', 'stage--fade-br', '--ay:56px'],
     chat: ['at-rise to-edge', 'stage--fade-b'],
-    cursor: ['at-over', '', '--bx:24px;--by:24px'],
+    'pointer-approval': ['at-over', '', '--bx:24px;--by:24px'],
     notify: ['at-rise fit', 'stage--fade-b', '--ay:calc(100% - 180px);--ay-sm:calc(100% - 180px);--fit-max:380px'],
     toggles: ['at-right', ''],
     stat: ['at-corner', ''],
@@ -91,7 +91,7 @@
     const w = at === 'at-center' ? '' : ` style="--ax:32px;--ay:40px;${extra}"`;
     const o = opts ? ` data-ui-opts='${opts}'` : '';
     // the cursor is a dialog over a window's edge: the window under it holds still
-    const under = m.name === 'cursor' ? `<div class="at-corner" style="--ax:32px;--ay:40px" data-ui-load="window" data-ui-opts='{"compact":true}' data-ui-still></div>` : '';
+    const under = m.name === 'pointer-approval' ? `<div class="at-corner" style="--ax:32px;--ay:40px" data-ui-load="window" data-ui-opts='{"compact":true}' data-ui-still></div>` : '';
     return `<article class="card card--row"><h3>${m.title}<code>${m.name}</code></h3><p>${m.shows}</p>
       <div class="panel" data-fx="${id}" data-fx-seed="${(i + 1) * 17}" data-fx-params='${JSON.stringify(params)}' data-fx-palette='${pal}' style="--calm-k:0%">
         <div class="stage ${fade}">${under}<div class="${at}"${w}${o} data-ui-load="${m.name}"></div></div></div></article>`;

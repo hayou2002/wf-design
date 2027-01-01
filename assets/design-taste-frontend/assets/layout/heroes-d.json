@@ -19,7 +19,7 @@
     "list"
    ],
    "h1": {
-    "token": "--hd-h1-board",
+    "cssVariable": "--hd-h1-board",
     "size": [
      52,
      36
@@ -93,7 +93,7 @@
     "list"
    ],
    "h1": {
-    "token": "--hd-h1-ask",
+    "cssVariable": "--hd-h1-ask",
     "size": [
      60,
      36
@@ -170,7 +170,7 @@
     "route|site"
    ],
    "h1": {
-    "token": "--hd-h1-map",
+    "cssVariable": "--hd-h1-map",
     "size": [
      56,
      36
@@ -244,7 +244,7 @@
     "figures"
    ],
    "h1": {
-    "token": "--hd-h1-cell",
+    "cssVariable": "--hd-h1-cell",
     "size": [
      50,
      34
@@ -323,7 +323,7 @@
     "photos"
    ],
    "h1": {
-    "token": "--hd-h1-list",
+    "cssVariable": "--hd-h1-list",
     "size": [
      40,
      28
@@ -400,7 +400,7 @@
     "words"
    ],
    "h1": {
-    "token": "--hd-h1-badge",
+    "cssVariable": "--hd-h1-badge",
     "size": [
      40,
      28
@@ -477,7 +477,7 @@
     "photos"
    ],
    "h1": {
-    "token": "--hd-h1-slide",
+    "cssVariable": "--hd-h1-slide",
     "size": [
      60,
      34
@@ -554,7 +554,7 @@
     "list"
    ],
    "h1": {
-    "token": "--hd-h1-wall",
+    "cssVariable": "--hd-h1-wall",
     "size": [
      42,
      28
@@ -629,7 +629,7 @@
     "steps"
    ],
    "h1": {
-    "token": "--hd-h1-doc",
+    "cssVariable": "--hd-h1-doc",
     "size": [
      40,
      28
@@ -704,7 +704,7 @@
     "words"
    ],
    "h1": {
-    "token": "--hd-h1-news",
+    "cssVariable": "--hd-h1-news",
     "size": [
      40,
      24
@@ -778,7 +778,7 @@
     "words"
    ],
    "h1": {
-    "token": "--hd-h1-demo",
+    "cssVariable": "--hd-h1-demo",
     "size": [
      64,
      34
@@ -853,7 +853,7 @@
     "list"
    ],
    "h1": {
-    "token": "--hd-h1-index",
+    "cssVariable": "--hd-h1-index",
     "size": [
      40,
      28
@@ -924,7 +924,7 @@
     "list"
    ],
    "h1": {
-    "token": "--hd-h1-reel",
+    "cssVariable": "--hd-h1-reel",
     "size": [
      72,
      34

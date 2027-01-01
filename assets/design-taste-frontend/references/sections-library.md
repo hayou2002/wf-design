@@ -156,7 +156,7 @@ pictures. What the recipes add:
 - **Pictures** are the work: a photograph of the product in use, the place or the people (product,
   place, service); a phone for an app (a `.device` 280x570 built in page CSS, an 8px bezel, radius
   32, one fragment in its phone layout, `role="img"`); one window for a web app (`.frame--split` with
-  `window` `.at-corner.to-edge` 56/56 and `cursor` or `notify` `.at-over` its lower-right edge); a
+  `window` `.at-corner.to-edge` 56/56 and `pointer-approval` or `notify` `.at-over` its lower-right edge); a
   technical product's object (`<div data-print="print-…">` on the lit ground, tech only). App
   buttons in text ("Download for iPhone"), never store badges beside the system buttons.
 - **Window heroes** (`centred`, `collage`, a split window): the fragments pasted and rewritten to the
@@ -316,7 +316,7 @@ one `--p-h` for the group (336px). Wide card: `window` `.at-corner` (40/48, cut 
 bottom, `.stage--fade-br`), or `files` `.at-corner.wide` (`--w: 680px`). Small cards (panel 347 at
 1440, a `.fit` slot of 256): one fragment cut by the bottom: one that narrows to 256 centred
 `.at-rise.fit` (`chat`, `search` with `.to-edge`, a short stack low); `toggles`
-`.at-right.to-edge`; or a wider one (`stat`, `notify`, `cursor`) at its true width `.at-corner`
+`.at-right.to-edge`; or a wider one (`stat`, `notify`, `pointer-approval`) at its true width `.at-corner`
 (`--ax: 24px; --ay: 40px`), cut by the right and bottom. A `voice` call goes where its `meta.json`
 says and is then the group's loop.
 
@@ -349,7 +349,7 @@ main piece is cut by the bottom, never floating with ground on all four sides:
 - a narrower piece (`doc`, `code`, `chat`, `search`, `checklist`) `.at-rise.to-edge`, centred by
   `--w` and 56px down; a short one (`slider`, `toggles`) `.at-rise.fit` 40px down, cut below its
   second row.
-One small piece that shows the result (`cursor`, `notify`) only over a `window` or screenshot:
+One small piece that shows the result (`pointer-approval`, `notify`) only over a `window` or screenshot:
 `.at-over` its lower-right edge (`--bx: 24px; --by: -40px`), never over its first rows (a
 panel with a small card over the product UI).
 A product or service: the frame holds the photograph of the part or the work the text names
@@ -402,7 +402,7 @@ where neighbours share a layout.
 **At 1440.** `.grid`, top-aligned: the h2 on `span-5`, and on `span-6 start-7` a grey lead
 (22 words at most) with a `.link`. 64px below, `.frame.frame--hero` with a `.stage` (16:7): the area's
 main screen (`window`, `code`, `doc` or `files`) `.at-rise.to-edge` 64px down and the one action
-(`cursor`, `notify`, `stat`, `search`) `.at-over` its right edge. 48px below, four `div.span-3`: a
+(`pointer-approval`, `notify`, `stat`, `search`) `.at-over` its right edge. 48px below, four `div.span-3`: a
 feature name and one grey line.
 
 **At 390.** Text first; the square frame keeps the main screen; the four names as a list.
@@ -476,7 +476,7 @@ CSS (the whole recipe):
 The `window` lays itself out for its pane (rows stacked name over item at 1440, columns on a
 tablet). The fragments keep their natural height: the pane cuts them, never their own box. One box:
 the frame is the window, the panes are its columns, no panel, card or ground behind it (it sits on
-the section's ground; on a `dark-band` the kit's dark surface). A second piece over it (`cursor`,
+the section's ground; on a `dark-band` the kit's dark surface). A second piece over it (`pointer-approval`,
 `notify`) only `.at-over` the open pane's lower-right, never over the list.
 
 **At 1024 to 1279.** The list narrows to 4 columns (its sidebar goes); the open item takes 8.
@@ -501,10 +501,10 @@ steps.
 **At 1440.** `.section-head`, then `.grid` with three `article.card.card--row.span-4`:
 `span.step-num`, the title (a verb and an object, one line), one or two lines in ink, then the
 panel, two boxes deep (336px; a service: a photograph of the step fills it), with one fragment
-placed as in the bento's small cards. Not `calendar`, `files`, `doc` or `cursor`. No arrows or lines
+placed as in the bento's small cards. Not `calendar`, `files`, `doc` or `pointer-approval`. No arrows or lines
 between the cards.
 
-**At 1024 to 1279.** Two cards, then the third across the row. **At 768 and 390.** One column.
+**Step sequence.** Follow the [customer proof row](#customer-proof-row) breakpoints: two steps above the third at 1024–1279, then a single column at 768 and 390.
 
 **Copy.** The heading holds the count. Example, Ledgewick: "Set up Ledgewick in 3 steps"; "Upload
 your receipts" / "Drop in PDFs or phone photos."; "Check the matches" / "You confirm the few it is
@@ -1046,29 +1046,6 @@ Keep a project caption inside its own figure. Use a column sized for both menu n
 
 ## Worked families
 
-[Browse the twenty sections together](../assets/own/gallery-own-c.html) or open a single example below.
-
-| Content and worked example | Layout family | What it needs | Width |
-|---|---|---|---|
-| [Parallel jobs](../assets/own/run-waterfall.html) | Job waterfall | Start, duration, common clock | Wide |
-| [Spread of results](../assets/own/build-distribution.html) | Distribution and figures | Intervals, counts and units | Content |
-| [Failed assertion](../assets/own/failure-excerpt.html) | Code panel | Source, expected and observed value | Reading |
-| [Price choices](../assets/own/runner-plans.html) | Pricing columns | Comparable unit and capacity | Content |
-| [Practical questions](../assets/own/run-questions.html) | Question list | Short independent answers | Reading |
-| [A route](../assets/own/ridge-notebook.html) | Map and facts | Named turns, scale or distance | Wide |
-| [Timed entries](../assets/own/field-observations.html) | Timeline | Time and change at each stop | Reading |
-| [Related walks](../assets/own/trail-editions.html) | Gallery | Distinct pictures and route lengths | Content |
-| [Output formats](../assets/own/walk-export.html) | Feature grid | Example output and its use | Content |
-| [One source excerpt](../assets/own/walk-extract.html) | Single quote | Exact passage and attribution | Reading |
-| [Physical controls](../assets/own/meter-portrait.html) | Annotated object | A whole-object view | Wide |
-| [Equivalent choices](../assets/own/exposure-pairs.html) | Comparison table | Shared conditions and units | Reading |
-| [Physical steps](../assets/own/meter-sequence.html) | Steps | The part touched at each step | Content |
-| [An inventory](../assets/own/meter-contents.html) | Inventory | Part, size or material | Reading |
-| [Two cases](../assets/own/light-studies.html) | Paired cases | Evidence from each case | Content |
-| [Items for sale](../assets/own/coffee-service.html) | Product shelf | Picture, name and price | Content |
-| [A house position](../assets/own/roast-notes.html) | Editorial statement | A specific reason and consequence | Reading |
-| [Upcoming events](../assets/own/counter-calendar.html) | Event list | Date, time and subject | Content |
-| [Related articles](../assets/own/bean-journal.html) | Article list | Distinct subjects and thumbnails | Content |
-| [One service](../assets/own/brew-counter.html) | Service split | A useful picture and serving time | Content |
+[Compare the twenty worked examples](compose.md#worked-families).
 
 [Reference pages and width changes](layouts.md)

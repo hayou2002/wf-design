@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { writeFile } from '../../../scripts/lib/files.mjs';
 
 const UI = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const ORDER = ['window', 'chat', 'cursor', 'notify', 'toggles', 'stat', 'search', 'integrations', 'slider', 'voice', 'files', 'calendar', 'code', 'diff-review', 'terminal-run', 'doc', 'checklist', 'pipeline-board'];
+const ORDER = ['window', 'chat', 'pointer-approval', 'notify', 'toggles', 'stat', 'search', 'integrations', 'slider', 'voice', 'files', 'calendar', 'code', 'diff-review', 'terminal-run', 'doc', 'checklist', 'pipeline-board'];
 const LAST = ['apps'];   // second choices: their meta.json says what to use instead
 
 const names = fs.readdirSync(UI, { withFileTypes: true })

@@ -5,7 +5,7 @@
   phone()              true on a phone: under 640px wide, or a touch screen in landscape under 500px tall
                        (a phone turned sideways). A moment shows its finished state there too, unless
                        its module says `export const phone = true`: every moment but liquid-hover and
-                       cursor-spotlight does, and asks phone() itself to run its lighter phone version.
+                       pointer-spotlight does, and asks phone() itself to run its lighter phone version.
   still()              reduced() || phone(): the one question every moment asks. The loader (moments.js)
                        hands each moment a lib whose reduced() answers still() (only reduced() for a
                        moment that runs on a phone), so a moment written against reduced() is static

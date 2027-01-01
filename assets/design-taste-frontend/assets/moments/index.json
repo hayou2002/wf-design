@@ -253,7 +253,7 @@
     "software",
     "gaming"
    ],
-   "id": "cursor-spotlight",
+   "id": "pointer-spotlight",
    "name": "Cursor spotlight",
    "kind": "hover",
    "fits": [
@@ -757,7 +757,7 @@
    },
    "avoidWith": [
     "picture-develops",
-    "cursor-spotlight",
+    "pointer-spotlight",
     "window-parallax"
    ],
    "states": {
@@ -849,7 +849,7 @@
    },
    "avoidWith": [
     "liquid-hover",
-    "cursor-spotlight"
+    "pointer-spotlight"
    ],
    "states": {
     "start": {

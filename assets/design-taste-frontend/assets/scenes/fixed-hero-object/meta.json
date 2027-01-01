@@ -60,7 +60,7 @@
   },
   "avoidMoments": [
     "headline-arrives",
-    "cursor-spotlight",
+    "pointer-spotlight",
     "liquid-hover"
   ],
   "demoted": true

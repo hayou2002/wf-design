@@ -1,5 +1,5 @@
 {
-  "name": "cursor",
+  "name": "pointer-approval",
   "title": "Approve with a click",
   "shows": "A drafted reply waiting for approval: the text, the action it carries (a refund with its amount) and two buttons. The pointer glides to the main button and clicks; it spins, then reads Sent and the status turns Sent.",
   "useFor": [

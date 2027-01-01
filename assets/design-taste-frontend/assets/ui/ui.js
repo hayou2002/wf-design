@@ -4,7 +4,7 @@
   A fragment is a folder next to this file: <name>/fragment.html, fragment.css, meta.json and,
   when it moves, fragment.js (export default function (root, opts) -> { destroy() }).
 
-  The fragments (FRAGMENTS below, index.json "fragments"): window, chat, cursor, notify, toggles, stat, search,
+  The fragments (FRAGMENTS below, index.json "fragments"): window, chat, pointer-approval, notify, toggles, stat, search,
   integrations, slider, voice, files, calendar, code, diff-review, terminal-run, doc, checklist, pipeline-board, apps.
   data-ui="<another name>" (a page's own view) loads nothing and says so once in the console; mark your own view
   data-ui with no name.
@@ -90,7 +90,7 @@ function uniqueIds(root) {
 // the kit's fragments (index.json "fragments", one folder each). data-ui on a page's own view names nothing to load: a
 // name that is none of these loads nothing and says so once (r8: data-ui="call-clock" asked for
 // assets/ui/call-clock/fragment.css and fragment.js, two failed requests); data-ui with no name is a mark only
-export const FRAGMENTS = new Set(['window', 'chat', 'cursor', 'notify', 'toggles', 'stat', 'search', 'integrations', 'slider', 'voice', 'files', 'calendar', 'code', 'diff-review', 'terminal-run', 'doc', 'checklist', 'pipeline-board', 'apps']);
+export const FRAGMENTS = new Set(['window', 'chat', 'pointer-approval', 'notify', 'toggles', 'stat', 'search', 'integrations', 'slider', 'voice', 'files', 'calendar', 'code', 'diff-review', 'terminal-run', 'doc', 'checklist', 'pipeline-board', 'apps']);
 const told = new Set();
 function known(name) {
   if (FRAGMENTS.has(name)) return true;

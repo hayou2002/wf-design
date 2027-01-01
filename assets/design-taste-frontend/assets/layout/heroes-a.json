@@ -17,7 +17,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--lya-display",
+    "cssVariable": "--lya-display",
     "size": [
      132,
      46
@@ -102,7 +102,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--lya-large",
+    "cssVariable": "--lya-large",
     "size": [
      96,
      40
@@ -188,7 +188,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--lya-large",
+    "cssVariable": "--lya-large",
     "size": [
      96,
      40
@@ -268,7 +268,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--lya-xl",
+    "cssVariable": "--lya-xl",
     "size": [
      112,
      44
@@ -351,7 +351,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--ly-h1-xl",
+    "cssVariable": "--ly-h1-xl",
     "size": [
      80,
      36
@@ -431,7 +431,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--ly-h1-xl",
+    "cssVariable": "--ly-h1-xl",
     "size": [
      63,
      44
@@ -510,7 +510,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--ly-h1",
+    "cssVariable": "--ly-h1",
     "size": [
      64,
      36
@@ -587,7 +587,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--ly-h1",
+    "cssVariable": "--ly-h1",
     "size": [
      64,
      36
@@ -665,7 +665,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--ly-h1-xl",
+    "cssVariable": "--ly-h1-xl",
     "size": [
      80,
      44
@@ -748,7 +748,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--lya-large",
+    "cssVariable": "--lya-large",
     "size": [
      96,
      52
@@ -831,7 +831,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--lya-large",
+    "cssVariable": "--lya-large",
     "size": [
      96,
      40
@@ -914,7 +914,7 @@
    ],
    "avoid": [],
    "h1": {
-    "token": "--lya-display",
+    "cssVariable": "--lya-display",
     "size": [
      165,
      58

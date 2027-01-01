@@ -28,7 +28,7 @@
   },
   "avoidWith": [
     "picture-develops",
-    "cursor-spotlight",
+    "pointer-spotlight",
     "window-parallax"
   ],
   "states": {

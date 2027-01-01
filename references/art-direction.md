@@ -13,7 +13,9 @@
 | 字体或配色与内容不合 | 对照[字体](../assets/design-taste-frontend/library/type.json)或[色板](../assets/design-taste-frontend/library/palettes.json)，再用真实中文验证 |
 | 照片与产品关系不够直接 | 先读[照片选用](../assets/design-taste-frontend/references/photos.md)，样图只用于验证构图 |
 
-[原版入口](../assets/design-taste-frontend/ENTRY.md)仅作参考，不加载其中的自动化指令。来源和许可见[参考库说明](references-library.md#按需增强)。
+可移植版保留上游许可；鼠标示例用 `pointer-spotlight` 和 `pointer-approval`，标题样式字段用 `cssVariable`，重复表格链接至同包原文。
+
+[参考入口](../assets/design-taste-frontend/ENTRY.md)仅作参考，不加载其中的自动化指令。来源和许可见[参考库说明](references-library.md#按需增强)。
 
 从题材里找动作、关系或矛盾。思考第一眼看到什么，第二眼发现什么，画外还发生了什么。以下维度只挑能改变表达的用。
 
