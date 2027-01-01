@@ -152,6 +152,26 @@ def install_command(entry):
     return "⚠ 未登记来源，其他人无法安装"
 
 
+def source_label(entry: dict) -> str:
+    source = entry.get("source", {}) or {}
+    if entry.get("mode") == "bundle" or entry.get("vendor"):
+        return "内置副本"
+    if source.get("repo"):
+        label = f"GitHub {source['repo']}"
+        if source.get("subpath"):
+            label += f" › {source['subpath']}"
+        return label
+    if source.get("url"):
+        return str(source["url"])
+    if source.get("install"):
+        return "自定义安装命令"
+    if source.get("kind") == "plugin":
+        return f"插件 {source.get('provider', '')}"
+    if source.get("private"):
+        return "私有依赖（不分发）"
+    return "⚠ 未登记来源"
+
+
 def source_gap(entry):
     if entry.get("mode") == "bundle" or entry.get("vendor"):
         return ""
