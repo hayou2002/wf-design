@@ -100,7 +100,7 @@ A card holds a picture, and the picture holds the product. That is all:
   - `.at-rise`: starts 24-56px down and leaves through the bottom (chat, voice, a calendar).
   - `.at-right`: anchored top-right; it narrows on a small panel rather than cut its text.
   - A short stack (notify) sits low: `--ay` and `--ay-sm` `calc(100% - 180px)`, its last row cut.
-  - `.at-over`: a second fragment over the first one's lower-right edge. The `pointer-approval` dialog only
+  - `.at-over`: a second fragment over the first one's lower-right edge. The `cursor` dialog only
     ever sits here, over a window: never alone on a ground, never centred.
   - `.at-center`: only a small control (at most about 250 x 130) on a focal tile: the compact
     slider driving its ground (a texture tile). Never a window or a dialog. It never runs

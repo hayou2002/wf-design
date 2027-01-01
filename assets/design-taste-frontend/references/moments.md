@@ -18,7 +18,7 @@ node <skill>/scripts/moments.mjs pick --page service --motion ask --sections 7 -
 
 Headings reveal by line on every page (house rule 5); a loud page may give one heading the larger `lines-rise`.
 
-By name in the brief only: `giant-type-pass`, `letters-assemble`, `iris-opens`, `line-carries-colour`, `liquid-type`, `pointer-spotlight`, `counter-rolls`, `headline-arrives`.
+By name in the brief only: `giant-type-pass`, `letters-assemble`, `iris-opens`, `line-carries-colour`, `liquid-type`, `cursor-spotlight`, `counter-rolls`, `headline-arrives`.
 
 Not dealt (motion-1, the admired sites: 0 of 14 do either): `picture-develops` (a film effect with no beat of the story) and `liquid-hover` (no calm site ripples its pictures; a linked card's picture zooms 1.02 to 1.06 instead). Their folders stay for reference, marked retired like `iris-opens`.
 

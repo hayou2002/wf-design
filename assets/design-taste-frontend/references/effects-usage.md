@@ -122,7 +122,7 @@ Use the printed host and the matching recipe in `moments.md` or `scenes.md`. A s
   a 5/7 or 6/6 split with the visual right, or moves the effect to its own section; an effect as the
   hero's layer (a game's world, a focal ground) keeps the words on its calm part at 4.5:1.
 - **Split frame:** `.frame.frame--split` holding a `.stage`; a window `.at-corner.to-edge` at 56/56,
-  cut by the right and bottom; a second piece (`pointer-approval`, `notify`) only over a window's lower-right
+  cut by the right and bottom; a second piece (`cursor`, `notify`) only over a window's lower-right
   edge (`.at-over`), hidden from 1024 to 1279 and on a phone. Text and UI never share a half.
 - **Card panels:** `cards.md` (the panel, the fragment on it, fades, the lit palettes, the loop).
 - **Text over an effect** only on its quiet part at 4.5:1 or more; a noise or fog ground never holds

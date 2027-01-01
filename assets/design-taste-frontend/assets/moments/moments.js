@@ -61,7 +61,7 @@ export function mount(el) {
     // a moment with a phone version says so in its module (export const phone = true: one picture or one
     // line of words at a time, transform, clip, filter or colour, nothing pinned that a phone cannot hold;
     // it asks lib.phone() for its lighter version): it runs there too, and only reduced motion and a card
-    // keep it still. Every other moment (liquid-hover, pointer-spotlight) is still on a phone
+    // keep it still. Every other moment (liquid-hover, cursor-spotlight) is still on a phone
     const onPhone = mod.phone === true;
     const why = onPhone ? (lib.reduced() ? 'reduced' : '') : lib.stillWhy();
     if (card) { el.dataset.momentStill = 'card'; html.dataset.momentsCard = [html.dataset.momentsCard, id].filter(Boolean).join(' '); console.warn(`moments: ${id} sits in a card; it stays still`); }

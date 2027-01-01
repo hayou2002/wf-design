@@ -976,7 +976,7 @@ function cmdCheck(a) {
     }
   }
   const known = counted.map(f => byId.get(f.id)).filter(Boolean);
-  if (known.length && !known.some(m => m.phoneRuns)) warns.push('no moment on the page runs on a phone: deal again (every moment but liquid-hover and pointer-spotlight runs there)');
+  if (known.length && !known.some(m => m.phoneRuns)) warns.push('no moment on the page runs on a phone: deal again (every moment but liquid-hover and cursor-spotlight runs there)');
   if (known.some(m => m.pointerOnly)) warns.push('a dealt moment must also work without a mouse');
   const ctx = pageContexts({ scene: a.scene && a.scene !== true ? a.scene : null, effects: list(a.effects) || [], contexts: a.contexts });
   for (const f of found) if (ctx.avoid.includes(f.id)) faults.push(`${f.id} is in the avoidMoments of the scene ${a.scene} (assets/scenes/${a.scene}/meta.json)`);

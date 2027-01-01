@@ -34,7 +34,7 @@
   },
   "avoidWith": [
     "liquid-hover",
-    "pointer-spotlight"
+    "cursor-spotlight"
   ],
   "states": {
     "start": {

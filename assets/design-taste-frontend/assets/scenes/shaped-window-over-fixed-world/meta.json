@@ -60,7 +60,7 @@
   },
   "avoidMoments": [
     "headline-arrives",
-    "pointer-spotlight",
+    "cursor-spotlight",
     "window-parallax"
   ]
 }

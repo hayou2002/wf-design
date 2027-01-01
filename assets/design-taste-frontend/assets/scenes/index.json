@@ -570,7 +570,7 @@
    },
    "avoidMoments": [
     "headline-arrives",
-    "pointer-spotlight",
+    "cursor-spotlight",
     "window-parallax"
    ]
   },
@@ -877,7 +877,7 @@
    },
    "avoidMoments": [
     "headline-arrives",
-    "pointer-spotlight",
+    "cursor-spotlight",
     "liquid-hover"
    ],
    "demoted": true
@@ -2238,7 +2238,7 @@
    },
    "avoidMoments": [
     "headline-arrives",
-    "pointer-spotlight"
+    "cursor-spotlight"
    ]
   },
   {
@@ -3211,7 +3211,7 @@
    },
    "avoidMoments": [
     "headline-arrives",
-    "pointer-spotlight",
+    "cursor-spotlight",
     "window-parallax"
    ]
   },

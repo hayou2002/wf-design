@@ -50,7 +50,7 @@
    "loop": "about 2.7 s a cycle: typing dots for 0.8 s, the answer's last sentence written again in place in under 0.8 s (never below 72% ink), its sources back one by one; the finished picture holds for at most 15% of the cycle; restarts when the pointer enters its card"
   },
   {
-   "name": "pointer-approval",
+   "name": "cursor",
    "title": "Approve with a click",
    "shows": "A drafted reply waiting for approval: the text, the action it carries (a refund with its amount) and two buttons. The pointer glides to the main button and clicks; it spins, then reads Sent and the status turns Sent.",
    "useFor": [

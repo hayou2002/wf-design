@@ -1,4 +1,4 @@
-/* pointer-spotlight: a layer under the frame's content with a soft light (the frame's own surface
+/* cursor-spotlight: a layer under the frame's content with a soft light (the frame's own surface
    colour) at --mo-x/--mo-y and a dot grid that shows only inside the light. */
 .mo-cs { --mo-x: 72%; --mo-y: 28%; --mo-r: 420px; position: relative; isolation: isolate; }
 .mo-cs > .mo-cs__light { position: absolute; inset: 0; z-index: 0; pointer-events: none; border-radius: inherit; overflow: hidden;

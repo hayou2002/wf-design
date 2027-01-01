@@ -13,9 +13,7 @@
 | 字体或配色与内容不合 | 对照[字体](../assets/design-taste-frontend/library/type.json)或[色板](../assets/design-taste-frontend/library/palettes.json)，再用真实中文验证 |
 | 照片与产品关系不够直接 | 先读[照片选用](../assets/design-taste-frontend/references/photos.md)，样图只用于验证构图 |
 
-可移植版保留上游许可；鼠标示例用 `pointer-spotlight` 和 `pointer-approval`，标题样式字段用 `cssVariable`，重复表格链接至同包原文。
-
-[参考入口](../assets/design-taste-frontend/ENTRY.md)仅作参考，不加载其中的自动化指令。来源和许可见[参考库说明](references-library.md#按需增强)。
+[原版入口](../assets/design-taste-frontend/ENTRY.md)仅作参考，不加载其中的自动化指令。来源和许可见[参考库说明](references-library.md#按需增强)。
 
 从题材里找动作、关系或矛盾。思考第一眼看到什么，第二眼发现什么，画外还发生了什么。以下维度只挑能改变表达的用。
 
@@ -24,8 +22,6 @@
 - 媒介与节奏。试试笔触、印刷、摄影或立体材质，选择疏密、重复、停顿、字形与阅读顺序。
 
 例如表现深夜洗衣店的安心感，可以从街对面看唯一亮灯的店，突出夜归者还有去处。也可以贴近滚筒，拍一件小毛衣渐渐舒展开，表达日常照料。前者靠空间，后者靠动作。若强调全天营业且事实属实，文字补足营业时间。纯情绪插画可以不加字。
-
-构思相似、情绪读不出或材质显得生硬时，按[美术判断](art-studies.md)选一个局部试验。比较方向时允许镜头与节奏配合改变；要判断某个细节的作用时，单独改变它。
 
 ## 从记忆点安排节奏
 

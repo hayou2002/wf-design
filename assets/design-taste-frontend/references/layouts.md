@@ -25,7 +25,28 @@ Count the hero and close, excluding a links-only footer. These are suggestions d
 
 **Places and shops.** Follow a campaign photograph with the offer or the visit. A shelf works when items share a buying decision. A menu works when the visitor needs a name, size and price. Put the visit information near the front and link to it again in the footer.
 
-[Match the content to a layout family, required material and width](compose.md#worked-families).
+| Content and worked example | Layout family | What it needs | Width |
+|---|---|---|---|
+| [Parallel jobs](../assets/own/run-waterfall.html) | Job waterfall | Start, duration, common clock | Wide |
+| [Spread of results](../assets/own/build-distribution.html) | Distribution and figures | Intervals, counts and units | Content |
+| [Failed assertion](../assets/own/failure-excerpt.html) | Code panel | Source, expected and observed value | Reading |
+| [Price choices](../assets/own/runner-plans.html) | Pricing columns | Comparable unit and capacity | Content |
+| [Practical questions](../assets/own/run-questions.html) | Question list | Short independent answers | Reading |
+| [A route](../assets/own/ridge-notebook.html) | Map and facts | Named turns, scale or distance | Wide |
+| [Timed entries](../assets/own/field-observations.html) | Timeline | Time and change at each stop | Reading |
+| [Related walks](../assets/own/trail-editions.html) | Gallery | Distinct pictures and route lengths | Content |
+| [Output formats](../assets/own/walk-export.html) | Feature grid | Example output and its use | Content |
+| [One source excerpt](../assets/own/walk-extract.html) | Single quote | Exact passage and attribution | Reading |
+| [Physical controls](../assets/own/meter-portrait.html) | Annotated object | A whole-object view | Wide |
+| [Equivalent choices](../assets/own/exposure-pairs.html) | Comparison table | Shared conditions and units | Reading |
+| [Physical steps](../assets/own/meter-sequence.html) | Steps | The part touched at each step | Content |
+| [An inventory](../assets/own/meter-contents.html) | Inventory | Part, size or material | Reading |
+| [Two cases](../assets/own/light-studies.html) | Paired cases | Evidence from each case | Content |
+| [Items for sale](../assets/own/coffee-service.html) | Product shelf | Picture, name and price | Content |
+| [A house position](../assets/own/roast-notes.html) | Editorial statement | A specific reason and consequence | Reading |
+| [Upcoming events](../assets/own/counter-calendar.html) | Event list | Date, time and subject | Content |
+| [Related articles](../assets/own/bean-journal.html) | Article list | Distinct subjects and thumbnails | Content |
+| [One service](../assets/own/brew-counter.html) | Service split | A useful picture and serving time | Content |
 
 The other common forms serve these decisions.
 

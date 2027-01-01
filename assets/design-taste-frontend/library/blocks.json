@@ -12198,7 +12198,7 @@
    "intensity": "lively"
   },
   {
-   "id": "moment:pointer-spotlight",
+   "id": "moment:cursor-spotlight",
    "type": "moment",
    "does": "A soft light on the hero's ground follows the pointer with a short lag and shows a fine dot grid around it.",
    "keywords": [
@@ -12215,7 +12215,7 @@
     "short",
     "fine"
    ],
-   "where": "assets/moments/pointer-spotlight/",
+   "where": "assets/moments/cursor-spotlight/",
    "fits": [
     "software",
     "gaming",

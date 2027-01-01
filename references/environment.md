@@ -56,7 +56,7 @@
 | reframe | optional | 37a77f767cd0a409a746e00bff005f6a9166d218 / 上游 9e278fe4d4ec (2026-12-29) | 引用 | GitHub cursor/plugins › pstack/skills/reframe | npx --yes skills add cursor/plugins --skill reframe | 重新审视做法与目标 |
 | tastemaker | optional | e39f724b0596 / 上游 06ae016a99d4 (2026-12-26) | 引用 | GitHub Thecsiz/tastemaker › skills/tastemaker | npx --yes skills add Thecsiz/tastemaker --skill tastemaker | 界面审美分歧时按需查本地条目 |
 | vibehub | optional | 260e74549ab2d0415d727a2668de61bf730530ae / 上游 260e74549ab2 (2026-12-29) | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx --yes skills add oil-oil/vibe-hub-skill --skill vibehub | 专业术语及 UX 用户表达 |
-| wf-agent-team | optional | 0.0.11 / 上游 d935ad56123b (2026-12-29) | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | 按职责选可用助手，独立审查隔离上下文，不依赖固定角色名 |
+| wf-agent-team | optional | 0.0.3 / 本机 0.0.11 / 上游 d935ad56123b (2026-12-29) | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | 仅复杂分工。按本机 0.0.3 核对，登记、清单和 playbook 与上游有差异 |
 
 ## 自定义配置
 

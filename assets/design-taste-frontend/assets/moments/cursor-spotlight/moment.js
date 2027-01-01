@@ -1,10 +1,10 @@
 /*
-  pointer-spotlight - a soft light on the hero's ground follows the pointer with a short lag and shows
+  cursor-spotlight - a soft light on the hero's ground follows the pointer with a short lag and shows
   a fine dot grid around it; when the pointer leaves, the light drifts back to its resting spot. CSS
   gradients driven by two custom properties, no canvas. On touch screens, under reduced motion and
   without script the light rests at its spot.
 
-    <div class="frame frame--hero" data-moment="pointer-spotlight" data-moment-opts='{"rest": [0.72, 0.28], "radius": 420}'>
+    <div class="frame frame--hero" data-moment="cursor-spotlight" data-moment-opts='{"rest": [0.72, 0.28], "radius": 420}'>
       …the hero's UI window or object…
     </div>
 

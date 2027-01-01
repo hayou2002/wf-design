@@ -10,7 +10,19 @@ Before planning, name what the visitor needs to know before acting and which sup
 
 **Order the sections as a story** (`story.md`): the shape decides their order, the spine in the copy notes names it, and the plan follows it.
 
-[Choose the shape from the brief](story.md#the-brief-has-the-shape). The table includes the distinguishing examples for each structure.
+| The brief has | Shape |
+|---|---|
+| A pain, a rival or an old way it replaces | `problem-turn` |
+| A product used in a sequence, or a service with a process | `work-path` |
+| One object or platform with four to six distinct qualities | `chapters` |
+| Something lived through a day, a stay, a session or a shift | `day-with-it` |
+| A promise in two parts, two products or two audiences | `two-part-promise` |
+| A small team or owner speaking, or a change of course | `letter` |
+| A new version of something that existed | `sequel` |
+| Many items to choose from, a body of work, releases | `catalogue-argued` |
+| Buyers so different that the page should ask first | `question-first` |
+| Makers, merchants or founders who grow with it | `reader-rise` |
+| Real figures, standards or named customers | `claim-proofs` |
 
 Keep the kind and frame in the working plan. Only the section rows go into `sections.txt`. Give each section a row with its id, idea, content, form and picture. The hero is the first row, named by `family hero`; the deal reads a file without one with the hero added before its first row (`#top`, showing what that row shows) and prints a `hero row` line, so the first section never becomes the hero by its place. Include every item the brief names. Mark the hosts for dealt motion and effects. A long menu or list of rooms grows to fit.
 
